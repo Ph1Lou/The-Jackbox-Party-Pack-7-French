@@ -1,0 +1,14 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "thing",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "C'est <article-1> <thing-noun-simple> du genre <thing-adjective-simple>.|Ce truc <thing-verb-simple> <article-2> <thing-noun-simple>.|C'est vraiment <thing-adjective-complex> !|Ce truc <thing-verb-simple> <article-2> <thing-noun-complex>.|Oh, <thing-noun-complex> !|En gros, c'est <article-1> <thing-noun-complex> du genre <thing-adjective-complex>.",
+   "n": "Structures"
+  }
+ ]
+}

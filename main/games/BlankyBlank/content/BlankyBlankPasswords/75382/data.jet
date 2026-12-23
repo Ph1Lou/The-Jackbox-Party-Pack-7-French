@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "True Detective",
+   "v": "Dix pour cent",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "10 pour cent|dix pourcent|10%",
    "n": "AlternateSpellings"
   }
  ]

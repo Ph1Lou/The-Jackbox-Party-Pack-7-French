@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Les Producteurs",
+   "v": "La Cité de la peur",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "the producers|Producteurs",
+   "v": "cité de la peur|La Cite de la peur|cite de la peur",
    "n": "AlternateSpellings"
   }
  ]

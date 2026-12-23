@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Dreamgirls",
+   "v": "Brice de Nice",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "dream girls",
+   "v": "brice",
    "n": "AlternateSpellings"
   }
  ]

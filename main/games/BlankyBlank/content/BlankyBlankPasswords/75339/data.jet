@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Le géant Ferrero",
+   "v": "Le Capitaine Igloo",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "ambassadeur ferrero|géant Ferrero|Le geant Ferrero|geant Ferrero",
+   "v": "capitaine iglo|igloo|Capitaine Igloo",
    "n": "AlternateSpellings"
   }
  ]

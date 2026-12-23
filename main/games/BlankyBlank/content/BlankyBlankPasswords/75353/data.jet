@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "The Book of Mormon",
+   "v": "Les Dix Commandements",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "book of mormon",
+   "v": "10 commandements|dix commandements",
    "n": "AlternateSpellings"
   }
  ]

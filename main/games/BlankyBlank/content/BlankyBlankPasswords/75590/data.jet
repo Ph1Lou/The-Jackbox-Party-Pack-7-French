@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Big Little Lies",
+   "v": "La casa de papel",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "casa de papel",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Alice Détective",
+   "v": "Le commissaire Maigret",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "alice roy|alice|Alice Detective",
+   "v": "maigret|jules maigret|commissaire Maigret",
    "n": "AlternateSpellings"
   }
  ]

@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Metro",
+   "v": "Le métro",
    "n": "Password"
   },
   {
@@ -17,7 +17,7 @@
   },
   {
    "t": "S",
-   "v": "hard",
+   "v": "easy",
    "n": "Difficulty"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "",
+   "v": "metro|métropolitain|métro parisien|métro|Le metro|metropolitain|metro parisien",
    "n": "AlternateSpellings"
   }
  ]

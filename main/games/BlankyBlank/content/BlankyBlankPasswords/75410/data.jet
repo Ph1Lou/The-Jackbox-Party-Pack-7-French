@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Le Cochonou",
+   "v": "Le roi Dagobert",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "cochonou|justin bridou",
+   "v": "dagobert|bon roi dagobert|roi Dagobert",
    "n": "AlternateSpellings"
   }
  ]

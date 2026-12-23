@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "Le Petit Chaperon vert",
+   "v": "Les Trois Mousquetaires",
    "n": "Password"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "t": "S",
-   "v": "petit chaperon vert",
+   "v": "3 mousquetaires|d'artagnan|trois mousquetaires",
    "n": "AlternateSpellings"
   }
  ]

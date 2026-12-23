@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Game of Thrones",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "tv",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "le trône de fer|trône de fer|le trone de fer|trone de fer",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

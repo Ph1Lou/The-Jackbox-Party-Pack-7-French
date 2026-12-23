@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Les Quatre Filles du docteur March",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "boovie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "quatre filles du docteur march",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

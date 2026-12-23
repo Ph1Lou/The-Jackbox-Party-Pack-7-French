@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le village d'Astérix",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "lieu",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "village dasterix|village gaulois|village d'Astérix|Le village d'Asterix|village d'Asterix",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

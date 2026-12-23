@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "OSS 117",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "personne",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "fictional",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "oss117|hubert bonisseur de la bath",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

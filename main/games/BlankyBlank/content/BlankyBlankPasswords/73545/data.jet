@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le Joueur de flûte de Hamelin",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "myth",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "joueur de flute de hamelin|le joueur de flûte|Joueur de flûte de Hamelin|joueur de flûte|Le Joueur de flute de Hamelin|le joueur de flute|joueur de flute",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

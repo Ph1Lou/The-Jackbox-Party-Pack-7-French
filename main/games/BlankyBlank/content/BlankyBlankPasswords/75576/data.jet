@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "La crème solaire",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "chose",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "crème solaire|creme solaire|La creme solaire",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

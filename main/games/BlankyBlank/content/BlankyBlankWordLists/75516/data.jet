@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "response-sentence-thing-edible",
+   "v": "response-sentence-chose-edible",
    "n": "Name"
   },
   {

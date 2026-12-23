@@ -2,7 +2,7 @@
  "fields": [
   {
    "t": "S",
-   "v": "response-sentence-person-actor",
+   "v": "response-sentence-personne-actor",
    "n": "Name"
   },
   {

@@ -5752,7 +5752,7 @@
    "amount": "",
    "id": "73473",
    "maxChoices": "1",
-   "name": "response-sentence-thing",
+   "name": "response-sentence-chose",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -5798,7 +5798,7 @@
    "amount": "",
    "id": "73474",
    "maxChoices": "1",
-   "name": "response-sentence-person",
+   "name": "response-sentence-personne",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -5840,7 +5840,7 @@
    "amount": "",
    "id": "73475",
    "maxChoices": "1",
-   "name": "response-sentence-place",
+   "name": "response-sentence-lieu",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -5886,7 +5886,7 @@
    "amount": "",
    "id": "73476",
    "maxChoices": "1",
-   "name": "response-sentence-story",
+   "name": "response-sentence-histoire",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6270,7 +6270,7 @@
    "amount": "",
    "id": "74472",
    "maxChoices": "1",
-   "name": "response-sentence-person-actor",
+   "name": "response-sentence-personne-actor",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6332,7 +6332,7 @@
    "amount": "",
    "id": "74473",
    "maxChoices": "1",
-   "name": "response-sentence-person-athlete",
+   "name": "response-sentence-personne-athlete",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6390,7 +6390,7 @@
    "amount": "",
    "id": "74474",
    "maxChoices": "1",
-   "name": "response-sentence-person-fictional",
+   "name": "response-sentence-personne-fictional",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6448,7 +6448,7 @@
    "amount": "",
    "id": "74475",
    "maxChoices": "1",
-   "name": "response-sentence-person-historical",
+   "name": "response-sentence-personne-historical",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6510,7 +6510,7 @@
    "amount": "",
    "id": "74476",
    "maxChoices": "1",
-   "name": "response-sentence-story-tv",
+   "name": "response-sentence-histoire-tv",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6556,7 +6556,7 @@
    "amount": "",
    "id": "74477",
    "maxChoices": "1",
-   "name": "response-sentence-story-movie",
+   "name": "response-sentence-histoire-movie",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6602,7 +6602,7 @@
    "amount": "",
    "id": "74478",
    "maxChoices": "1",
-   "name": "response-sentence-story-animation",
+   "name": "response-sentence-histoire-animation",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6644,7 +6644,7 @@
    "amount": "",
    "id": "74479",
    "maxChoices": "1",
-   "name": "response-sentence-story-book",
+   "name": "response-sentence-histoire-book",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6686,7 +6686,7 @@
    "amount": "",
    "id": "74480",
    "maxChoices": "1",
-   "name": "response-sentence-story-comic",
+   "name": "response-sentence-histoire-comic",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6728,7 +6728,7 @@
    "amount": "",
    "id": "74481",
    "maxChoices": "1",
-   "name": "response-sentence-story-musical",
+   "name": "response-sentence-histoire-musical",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6770,7 +6770,7 @@
    "amount": "",
    "id": "74482",
    "maxChoices": "1",
-   "name": "response-sentence-place-state",
+   "name": "response-sentence-lieu-state",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6828,7 +6828,7 @@
    "amount": "",
    "id": "74483",
    "maxChoices": "1",
-   "name": "response-sentence-place-city",
+   "name": "response-sentence-lieu-city",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6886,7 +6886,7 @@
    "amount": "",
    "id": "74484",
    "maxChoices": "1",
-   "name": "response-sentence-place-country",
+   "name": "response-sentence-lieu-country",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6940,7 +6940,7 @@
    "amount": "",
    "id": "74485",
    "maxChoices": "1",
-   "name": "response-sentence-place-cultural",
+   "name": "response-sentence-lieu-cultural",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -6998,7 +6998,7 @@
    "amount": "",
    "id": "74486",
    "maxChoices": "1",
-   "name": "response-sentence-place-brand",
+   "name": "response-sentence-lieu-brand",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7064,7 +7064,7 @@
    "amount": "",
    "id": "74487",
    "maxChoices": "1",
-   "name": "response-sentence-place-nature",
+   "name": "response-sentence-lieu-nature",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7126,7 +7126,7 @@
    "amount": "",
    "id": "74488",
    "maxChoices": "1",
-   "name": "response-sentence-place-fictional",
+   "name": "response-sentence-lieu-fictional",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7314,7 +7314,7 @@
    "amount": "",
    "id": "74586",
    "maxChoices": "1",
-   "name": "response-sentence-person-celebrity",
+   "name": "response-sentence-personne-celebrity",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7356,7 +7356,7 @@
    "amount": "",
    "id": "74587",
    "maxChoices": "1",
-   "name": "response-sentence-person-famous",
+   "name": "response-sentence-personne-famous",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7414,7 +7414,7 @@
    "amount": "",
    "id": "74588",
    "maxChoices": "1",
-   "name": "response-sentence-person-artist",
+   "name": "response-sentence-personne-artist",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7472,7 +7472,7 @@
    "amount": "",
    "id": "74589",
    "maxChoices": "1",
-   "name": "response-sentence-person-musician",
+   "name": "response-sentence-personne-musician",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7534,7 +7534,7 @@
    "amount": "",
    "id": "74590",
    "maxChoices": "1",
-   "name": "response-sentence-story-play",
+   "name": "response-sentence-histoire-play",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7580,7 +7580,7 @@
    "amount": "",
    "id": "74591",
    "maxChoices": "1",
-   "name": "response-sentence-place-water",
+   "name": "response-sentence-lieu-water",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7642,7 +7642,7 @@
    "amount": "",
    "id": "74592",
    "maxChoices": "1",
-   "name": "response-sentence-person-author",
+   "name": "response-sentence-personne-author",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7696,7 +7696,7 @@
    "amount": "",
    "id": "74607",
    "maxChoices": "1",
-   "name": "response-sentence-person-leader",
+   "name": "response-sentence-personne-leader",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7742,7 +7742,7 @@
    "amount": "",
    "id": "75282",
    "maxChoices": "1",
-   "name": "response-sentence-person-mascot",
+   "name": "response-sentence-personne-mascot",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7800,7 +7800,7 @@
    "amount": "",
    "id": "75306",
    "maxChoices": "1",
-   "name": "response-sentence-story-myth",
+   "name": "response-sentence-histoire-myth",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7842,7 +7842,7 @@
    "amount": "",
    "id": "75307",
    "maxChoices": "1",
-   "name": "response-sentence-place-website",
+   "name": "response-sentence-lieu-website",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7896,7 +7896,7 @@
    "amount": "",
    "id": "75513",
    "maxChoices": "1",
-   "name": "response-sentence-story-boovie",
+   "name": "response-sentence-histoire-boovie",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -7950,7 +7950,7 @@
    "amount": "",
    "id": "75514",
    "maxChoices": "1",
-   "name": "response-sentence-thing-toy",
+   "name": "response-sentence-chose-toy",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -8008,7 +8008,7 @@
    "amount": "",
    "id": "75515",
    "maxChoices": "1",
-   "name": "response-sentence-thing-game",
+   "name": "response-sentence-chose-game",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -8062,7 +8062,7 @@
    "amount": "",
    "id": "75516",
    "maxChoices": "1",
-   "name": "response-sentence-thing-edible",
+   "name": "response-sentence-chose-edible",
    "optional": false,
    "placeholder": "bidule",
    "words": [
@@ -8120,7 +8120,7 @@
    "amount": "",
    "id": "75517",
    "maxChoices": "1",
-   "name": "response-sentence-thing-animal",
+   "name": "response-sentence-chose-animal",
    "optional": false,
    "placeholder": "bidule",
    "words": [

@@ -1,7 +1,7 @@
 {
  "content": [
   {
-   "category": "thing",
+   "category": "chose",
    "id": "70571",
    "structures": [
     "C'est <article-1> <thing-noun-simple> du genre <thing-adjective-simple>.",
@@ -13,7 +13,7 @@
    ]
   },
   {
-   "category": "place",
+   "category": "lieu",
    "id": "70714",
    "structures": [
     "C'est <article-1> <place-noun-simple-s1> du genre <place-adjective-simple>.",
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "category": "person",
+   "category": "personne",
    "id": "70743",
    "structures": [
     "C'est <article-1> <person-noun-simple> du genre <person-adjective-simple>.",
@@ -35,7 +35,7 @@
    ]
   },
   {
-   "category": "story",
+   "category": "histoire",
    "id": "70758",
    "structures": [
     "C'est l'histoire avec <article-1> <story-noun-simple> du genre <story-adjective-simple>.",

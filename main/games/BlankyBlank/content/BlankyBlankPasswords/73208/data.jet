@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Un chant de Noël",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "chant de noel|un conte de noël|le drôle de noël de scrooge|chant de Noël|conte de noël|drôle de noël de scrooge|Un chant de Noel|un conte de noel|le drole de noel de scrooge|conte de noel|drole de noel de scrooge",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

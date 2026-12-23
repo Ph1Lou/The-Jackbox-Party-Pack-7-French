@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Banlieues"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Banlieues",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Banlieues",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Fêtez ça dans une chaîne de restos sympa !"
+  },
+  {
+   "t": "S",
+   "v": "Fêtez ça dans une chaîne de restos sympa !",
+   "n": "ResponseText"
+  }
+ ]
+}

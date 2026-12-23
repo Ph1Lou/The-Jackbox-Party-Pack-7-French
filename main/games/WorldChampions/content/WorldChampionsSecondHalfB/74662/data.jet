@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion pour Sentir le Déodorant Axe"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Sentir le Déodorant Axe",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Sentir le Déodorant Axe",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

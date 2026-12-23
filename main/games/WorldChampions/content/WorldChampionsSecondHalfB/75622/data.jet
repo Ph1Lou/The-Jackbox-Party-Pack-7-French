@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de Commander des frites pour 10"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de Commander des frites pour 10 ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de Commander des frites pour 10",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

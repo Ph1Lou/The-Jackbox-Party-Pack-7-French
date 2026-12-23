@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des saveurs"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des saveurs",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des saveurs",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ils mettent le « goût » dans « dégoûtant »."
+  },
+  {
+   "t": "S",
+   "v": "Ils mettent le « goût » dans « dégoûtant ».",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Métaphores Opportunes"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Métaphores Opportunes",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Métaphores Opportunes",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Pousse-toi, Banksy !"
+  },
+  {
+   "t": "S",
+   "v": "Pousse-toi, Banksy !",
+   "n": "ResponseText"
+  }
+ ]
+}

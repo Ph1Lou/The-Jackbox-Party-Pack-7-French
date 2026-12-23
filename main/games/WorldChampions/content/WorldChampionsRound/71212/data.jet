@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'Hédonisme"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Hédonisme ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Hédonisme",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Profite de la vie, bébé."
+  },
+  {
+   "t": "S",
+   "v": "Profite de la vie, bébé.",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Outils"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Outils",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Outils",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Quel outil, celui-là."
+  },
+  {
+   "t": "S",
+   "v": "Quel outil, celui-là.",
+   "n": "ResponseText"
+  }
+ ]
+}

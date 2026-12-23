@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la détente"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la détente",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la détente",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Restons tous calmes !"
+  },
+  {
+   "t": "S",
+   "v": "Restons tous calmes !",
+   "n": "ResponseText"
+  }
+ ]
+}

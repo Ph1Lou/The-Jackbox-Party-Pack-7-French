@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Travailleurs Sous-Estimés"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Travailleurs Sous-Estimés",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Travailleurs Sous-Estimés",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

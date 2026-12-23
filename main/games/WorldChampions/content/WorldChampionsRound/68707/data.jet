@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Likes Instagram"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Likes Instagram",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Likes Instagram",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Hashtag sans filtre !"
+  },
+  {
+   "t": "S",
+   "v": "Hashtag sans filtre !",
+   "n": "ResponseText"
+  }
+ ]
+}

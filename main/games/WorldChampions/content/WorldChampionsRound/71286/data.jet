@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Délits"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Délits",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Délits",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Merci pour vos travaux d'intérêt général."
+  },
+  {
+   "t": "S",
+   "v": "Merci pour vos travaux d'intérêt général.",
+   "n": "ResponseText"
+  }
+ ]
+}

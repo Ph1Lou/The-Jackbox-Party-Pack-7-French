@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Sans-Cœur"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Sans-Cœur",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Sans-Cœur",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça fait du mal, mais du bien !"
+  },
+  {
+   "t": "S",
+   "v": "Ça fait du mal, mais du bien !",
+   "n": "ResponseText"
+  }
+ ]
+}

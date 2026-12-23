@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Voisins"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Voisins",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Voisins",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Salut, voisin !"
+  },
+  {
+   "t": "S",
+   "v": "Salut, voisin !",
+   "n": "ResponseText"
+  }
+ ]
+}

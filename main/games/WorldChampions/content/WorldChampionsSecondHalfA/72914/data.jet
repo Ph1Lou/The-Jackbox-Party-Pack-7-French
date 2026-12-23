@@ -1,0 +1,40 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Macabre"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Macabre",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Macabre",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ResponseText"
+  }
+ ]
+}

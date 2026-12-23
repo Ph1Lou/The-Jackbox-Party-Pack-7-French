@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Pas-de-Calais"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Pas-de-Calais",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Pas-de-Calais",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Quelle classe, ch'ti gars !"
+  },
+  {
+   "t": "S",
+   "v": "Quelle classe, ch'ti gars !",
+   "n": "ResponseText"
+  }
+ ]
+}

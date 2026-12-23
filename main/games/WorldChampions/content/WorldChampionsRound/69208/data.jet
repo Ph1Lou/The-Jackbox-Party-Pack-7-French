@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Piste de Danse"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Piste de Danse",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Piste de Danse",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Personne ne danse la danse du poulet avec plus de groove !"
+  },
+  {
+   "t": "S",
+   "v": "Personne ne danse la danse du poulet avec plus de groove !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du \"Eh Bien, en Fait...\""
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du \"Eh Bien, en Fait...\"",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du \"Eh Bien, en Fait...\"",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Insupportable au plus haut point !"
+  },
+  {
+   "t": "S",
+   "v": "Insupportable au plus haut point !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de Margaritaville"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de Margaritaville",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de Margaritaville",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Perroquets à vie !"
+  },
+  {
+   "t": "S",
+   "v": "Perroquets à vie !",
+   "n": "ResponseText"
+  }
+ ]
+}

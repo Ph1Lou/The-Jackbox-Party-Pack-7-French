@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de Repousser les limites"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de Repousser les limites",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de Repousser les limites",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Les limites ne l'ont pas vu venir !"
+  },
+  {
+   "t": "S",
+   "v": "Les limites ne l'ont pas vu venir !",
+   "n": "ResponseText"
+  }
+ ]
+}

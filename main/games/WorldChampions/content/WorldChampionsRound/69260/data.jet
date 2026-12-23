@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Beaux mecs"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Beaux mecs",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Beaux mecs",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Oh là là !"
+  },
+  {
+   "t": "S",
+   "v": "Oh là là !",
+   "n": "ResponseText"
+  }
+ ]
+}

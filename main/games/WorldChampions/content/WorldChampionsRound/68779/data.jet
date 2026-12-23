@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de 2 heures du matin"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de 2 heures du matin",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de 2 heures du matin",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "On le regrettera demain !"
+  },
+  {
+   "t": "S",
+   "v": "On le regrettera demain !",
+   "n": "ResponseText"
+  }
+ ]
+}

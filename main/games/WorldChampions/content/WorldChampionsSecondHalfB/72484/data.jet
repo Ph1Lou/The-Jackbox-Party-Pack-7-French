@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Spectacle de Fin d'Année de CM2"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Spectacle de Fin d'Année de CM2",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Spectacle de Fin d'Année de CM2",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

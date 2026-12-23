@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Terrifiant <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Terrifiant <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Terrifiant <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Poilu ET flippant !"
+  },
+  {
+   "t": "S",
+   "v": "Poilu ET flippant !",
+   "n": "ResponseText"
+  }
+ ]
+}

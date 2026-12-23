@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Violation du Droit d'Auteur"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Violation du Droit d'Auteur ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Violation du Droit d'Auteur",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Rendez-vous au tribunal !"
+  },
+  {
+   "t": "S",
+   "v": "Rendez-vous au tribunal !",
+   "n": "ResponseText"
+  }
+ ]
+}

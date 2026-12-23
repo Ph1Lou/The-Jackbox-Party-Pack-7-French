@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'avoir l'Air Suspect"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'avoir l'Air Suspect",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'avoir l'Air Suspect",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ne quittez pas la ville !"
+  },
+  {
+   "t": "S",
+   "v": "Ne quittez pas la ville !",
+   "n": "ResponseText"
+  }
+ ]
+}

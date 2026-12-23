@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Trucs Chauds"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Trucs Chauds",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Trucs Chauds",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça alors, celui-là est en feu !"
+  },
+  {
+   "t": "S",
+   "v": "Ça alors, celui-là est en feu !",
+   "n": "ResponseText"
+  }
+ ]
+}

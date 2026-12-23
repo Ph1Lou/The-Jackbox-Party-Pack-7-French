@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'au-delà"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'au-delà",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'au-delà",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "C'est le paradis ou l'enfer ? Qui sait ?!"
+  },
+  {
+   "t": "S",
+   "v": "C'est le paradis ou l'enfer ? Qui sait ?!",
+   "n": "ResponseText"
+  }
+ ]
+}

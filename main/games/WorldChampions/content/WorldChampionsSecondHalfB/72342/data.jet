@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Futurs Étudiants en Théâtre"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Futurs Étudiants en Théâtre",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Futurs Étudiants en Théâtre",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

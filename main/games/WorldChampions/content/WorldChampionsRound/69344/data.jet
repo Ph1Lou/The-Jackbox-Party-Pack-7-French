@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Marionnettes"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Marionnettes",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Marionnettes",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Chapeau bas, les marionnettes !"
+  },
+  {
+   "t": "S",
+   "v": "Chapeau bas, les marionnettes !",
+   "n": "ResponseText"
+  }
+ ]
+}

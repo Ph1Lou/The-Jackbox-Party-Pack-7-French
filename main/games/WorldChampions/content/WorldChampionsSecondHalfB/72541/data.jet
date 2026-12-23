@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion pour Causer l'Extinction de l'Humanité"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Causer l'Extinction de l'Humanité",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Causer l'Extinction de l'Humanité",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

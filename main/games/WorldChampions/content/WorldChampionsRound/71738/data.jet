@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Gourous"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Gourous",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Gourous",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Leur argument est convaincant !"
+  },
+  {
+   "t": "S",
+   "v": "Leur argument est convaincant !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Crushs secrets de <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Crushs secrets de <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Crushs secrets de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Préparez-vous à vous pâmer !"
+  },
+  {
+   "t": "S",
+   "v": "Préparez-vous à vous pâmer !",
+   "n": "ResponseText"
+  }
+ ]
+}

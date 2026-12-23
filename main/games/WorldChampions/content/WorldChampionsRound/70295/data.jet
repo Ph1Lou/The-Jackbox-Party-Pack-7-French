@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Célibataires"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Célibataires ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Célibataires",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Personne ne veut y toucher !"
+  },
+  {
+   "t": "S",
+   "v": "Personne ne veut y toucher !",
+   "n": "ResponseText"
+  }
+ ]
+}

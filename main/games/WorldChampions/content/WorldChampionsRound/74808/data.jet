@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'Alter Ego de <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Alter Ego de <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Alter Ego de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Cette identité n'a rien de secret !"
+  },
+  {
+   "t": "S",
+   "v": "Cette identité n'a rien de secret !",
+   "n": "ResponseText"
+  }
+ ]
+}

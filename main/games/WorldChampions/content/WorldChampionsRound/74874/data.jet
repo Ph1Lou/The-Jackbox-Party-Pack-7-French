@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des séducteurs de <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des séducteurs de <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des séducteurs de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Personne ne pourrait résister à ça !"
+  },
+  {
+   "t": "S",
+   "v": "Personne ne pourrait résister à ça !",
+   "n": "ResponseText"
+  }
+ ]
+}

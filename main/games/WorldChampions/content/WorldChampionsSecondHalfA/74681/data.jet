@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du \"Le Pauvre, Il Fait ce Qu'il Peut\""
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du \"Le Pauvre, Il Fait ce Qu'il Peut\"",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du \"Le Pauvre, Il Fait ce Qu'il Peut\"",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

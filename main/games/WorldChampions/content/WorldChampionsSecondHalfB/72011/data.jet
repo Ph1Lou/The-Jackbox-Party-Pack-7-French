@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion pour Monopoliser la salle de bain"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Monopoliser la salle de bain",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Monopoliser la salle de bain",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

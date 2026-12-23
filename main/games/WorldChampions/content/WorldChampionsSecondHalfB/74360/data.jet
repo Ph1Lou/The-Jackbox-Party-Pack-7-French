@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Liste des Espèces Menacées"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Liste des Espèces Menacées",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Liste des Espèces Menacées",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

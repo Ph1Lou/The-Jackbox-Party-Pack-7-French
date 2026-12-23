@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des mecs mastoc"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des mecs mastoc",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des mecs mastoc",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Du bœuf de premier choix !"
+  },
+  {
+   "t": "S",
+   "v": "Du bœuf de premier choix !",
+   "n": "ResponseText"
+  }
+ ]
+}

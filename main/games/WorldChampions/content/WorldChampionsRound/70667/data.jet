@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Flair"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Flair",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Flair",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Oserez-vous avoir du flair ?"
+  },
+  {
+   "t": "S",
+   "v": "Oserez-vous avoir du flair ?",
+   "n": "ResponseText"
+  }
+ ]
+}

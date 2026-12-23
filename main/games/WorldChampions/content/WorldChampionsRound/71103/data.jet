@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des marais"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des marais",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des marais",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ils règnent sur la vase !"
+  },
+  {
+   "t": "S",
+   "v": "Ils règnent sur la vase !",
+   "n": "ResponseText"
+  }
+ ]
+}

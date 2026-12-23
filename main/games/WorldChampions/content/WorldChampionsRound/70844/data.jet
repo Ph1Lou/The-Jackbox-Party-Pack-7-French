@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Confort"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Confort",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Confort",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Préparez-vous à faire des câlins !"
+  },
+  {
+   "t": "S",
+   "v": "Préparez-vous à faire des câlins !",
+   "n": "ResponseText"
+  }
+ ]
+}

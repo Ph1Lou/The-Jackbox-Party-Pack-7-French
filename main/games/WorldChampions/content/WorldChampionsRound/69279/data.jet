@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des vrais potes"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des vrais potes",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des vrais potes",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Grooos."
+  },
+  {
+   "t": "S",
+   "v": "Grooos.",
+   "n": "ResponseText"
+  }
+ ]
+}

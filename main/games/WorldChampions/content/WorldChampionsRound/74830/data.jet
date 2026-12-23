@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Contacts d'urgence de <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Contacts d'urgence de <ANYPLAYER> ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Contacts d'urgence de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Je crois savoir qui viendra les chercher à l'hôpital..."
+  },
+  {
+   "t": "S",
+   "v": "Je crois savoir qui viendra les chercher à l'hôpital...",
+   "n": "ResponseText"
+  }
+ ]
+}

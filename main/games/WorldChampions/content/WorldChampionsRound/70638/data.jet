@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Futur"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Futur",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Futur",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Le champion de demain, dès aujourd'hui !"
+  },
+  {
+   "t": "S",
+   "v": "Le champion de demain, dès aujourd'hui !",
+   "n": "ResponseText"
+  }
+ ]
+}

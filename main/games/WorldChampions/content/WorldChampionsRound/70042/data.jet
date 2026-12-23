@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Vilains"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Vilains",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Vilains",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Qui est un petit coquin ?!?!"
+  },
+  {
+   "t": "S",
+   "v": "Qui est un petit coquin ?!?!",
+   "n": "ResponseText"
+  }
+ ]
+}

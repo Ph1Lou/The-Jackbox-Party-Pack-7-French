@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Rêves Surréalistes"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Rêves Surréalistes",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Rêves Surréalistes",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Qu'est-ce que ça veut dire !?"
+  },
+  {
+   "t": "S",
+   "v": "Qu'est-ce que ça veut dire !?",
+   "n": "ResponseText"
+  }
+ ]
+}

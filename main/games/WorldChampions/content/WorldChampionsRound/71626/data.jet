@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'Argent Liquide"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Argent Liquide",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Argent Liquide",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Gros billets. Grande victoire !"
+  },
+  {
+   "t": "S",
+   "v": "Gros billets. Grande victoire !",
+   "n": "ResponseText"
+  }
+ ]
+}

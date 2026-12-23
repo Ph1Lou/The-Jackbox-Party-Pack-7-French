@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Lycée"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Lycée",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Lycée",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça vaut plus qu'une bague de promo !"
+  },
+  {
+   "t": "S",
+   "v": "Ça vaut plus qu'une bague de promo !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'Abandon"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Abandon",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Abandon",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "L'échec vers le haut !"
+  },
+  {
+   "t": "S",
+   "v": "L'échec vers le haut !",
+   "n": "ResponseText"
+  }
+ ]
+}

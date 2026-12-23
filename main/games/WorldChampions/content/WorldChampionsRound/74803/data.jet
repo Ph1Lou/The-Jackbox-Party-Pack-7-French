@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de <ANYPLAYER> dans Vingt Ans"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de <ANYPLAYER> dans Vingt Ans",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de <ANYPLAYER> dans Vingt Ans",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Il s'est bonifié comme un grand vin !"
+  },
+  {
+   "t": "S",
+   "v": "Il s'est bonifié comme un grand vin !",
+   "n": "ResponseText"
+  }
+ ]
+}

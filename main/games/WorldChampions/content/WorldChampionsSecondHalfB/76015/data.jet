@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'Appeler Sa Mère Par Son Prénom"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Appeler Sa Mère Par Son Prénom",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Appeler Sa Mère Par Son Prénom",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

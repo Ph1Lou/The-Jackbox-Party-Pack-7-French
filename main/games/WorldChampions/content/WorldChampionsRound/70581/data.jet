@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Collant"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Collant",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Collant",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça ne veut pas partir !"
+  },
+  {
+   "t": "S",
+   "v": "Ça ne veut pas partir !",
+   "n": "ResponseText"
+  }
+ ]
+}

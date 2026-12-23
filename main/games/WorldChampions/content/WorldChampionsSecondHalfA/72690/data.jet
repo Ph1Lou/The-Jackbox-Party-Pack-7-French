@@ -1,0 +1,40 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Toilettes Portatives"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Toilettes Portatives",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Toilettes Portatives",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ResponseText"
+  }
+ ]
+}

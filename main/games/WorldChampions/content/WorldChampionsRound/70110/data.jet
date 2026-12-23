@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Beauté Intemporelle"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Beauté Intemporelle",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Beauté Intemporelle",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Quelle beauté classique !"
+  },
+  {
+   "t": "S",
+   "v": "Quelle beauté classique !",
+   "n": "ResponseText"
+  }
+ ]
+}

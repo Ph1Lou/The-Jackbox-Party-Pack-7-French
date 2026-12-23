@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'Avoir un Corps de Papa"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Avoir un Corps de Papa",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Avoir un Corps de Papa",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

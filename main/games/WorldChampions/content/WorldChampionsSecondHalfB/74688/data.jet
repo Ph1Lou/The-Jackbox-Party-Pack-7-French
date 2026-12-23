@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Pipi dans la Piscine"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Pipi dans la Piscine",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Pipi dans la Piscine",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

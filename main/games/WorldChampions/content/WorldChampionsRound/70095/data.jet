@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Débrouillardise"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Débrouillardise",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Débrouillardise",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Vous devriez être payé en heures supplémentaires !"
+  },
+  {
+   "t": "S",
+   "v": "Vous devriez être payé en heures supplémentaires !",
+   "n": "ResponseText"
+  }
+ ]
+}

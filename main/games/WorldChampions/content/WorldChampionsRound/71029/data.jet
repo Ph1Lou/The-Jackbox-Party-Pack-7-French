@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Fils à Papa"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Fils à Papa",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Fils à Papa",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ils n'ont rien mérité !"
+  },
+  {
+   "t": "S",
+   "v": "Ils n'ont rien mérité !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Bons Samaritains"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Bons Samaritains",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Bons Samaritains",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Vous méritez un trophée !"
+  },
+  {
+   "t": "S",
+   "v": "Vous méritez un trophée !",
+   "n": "ResponseText"
+  }
+ ]
+}

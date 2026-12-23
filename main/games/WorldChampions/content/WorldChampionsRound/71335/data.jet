@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Insinuations"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Insinuations",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Insinuations",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "On SAVAIT très bien ce que vous vouliez dire !"
+  },
+  {
+   "t": "S",
+   "v": "On SAVAIT très bien ce que vous vouliez dire !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des élections"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des élections",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des élections",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ce n'est pas leur premier rodéo !"
+  },
+  {
+   "t": "S",
+   "v": "Ce n'est pas leur premier rodéo !",
+   "n": "ResponseText"
+  }
+ ]
+}

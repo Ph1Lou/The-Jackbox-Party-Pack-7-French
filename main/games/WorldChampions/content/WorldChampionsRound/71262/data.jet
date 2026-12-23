@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'Abandon de Famille"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Abandon de Famille",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Abandon de Famille",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça me rappelle... mon père."
+  },
+  {
+   "t": "S",
+   "v": "Ça me rappelle... mon père.",
+   "n": "ResponseText"
+  }
+ ]
+}

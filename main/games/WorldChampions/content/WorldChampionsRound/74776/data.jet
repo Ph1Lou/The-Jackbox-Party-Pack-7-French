@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Table des Enfants"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Table des Enfants ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Table des Enfants",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Je parie que l'année prochaine, ils mangeront avec les adultes !"
+  },
+  {
+   "t": "S",
+   "v": "Je parie que l'année prochaine, ils mangeront avec les adultes !",
+   "n": "ResponseText"
+  }
+ ]
+}

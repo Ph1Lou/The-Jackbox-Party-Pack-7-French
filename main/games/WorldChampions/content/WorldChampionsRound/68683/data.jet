@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Crise de la Quarantaine"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Crise de la Quarantaine ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Crise de la Quarantaine",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "À partir de maintenant, ça ne fait que descendre."
+  },
+  {
+   "t": "S",
+   "v": "À partir de maintenant, ça ne fait que descendre.",
+   "n": "ResponseText"
+  }
+ ]
+}

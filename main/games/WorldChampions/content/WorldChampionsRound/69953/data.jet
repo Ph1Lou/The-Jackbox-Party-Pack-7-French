@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Grenier"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Grenier",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Grenier",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "En haut de la maison, en haut du monde."
+  },
+  {
+   "t": "S",
+   "v": "En haut de la maison, en haut du monde.",
+   "n": "ResponseText"
+  }
+ ]
+}

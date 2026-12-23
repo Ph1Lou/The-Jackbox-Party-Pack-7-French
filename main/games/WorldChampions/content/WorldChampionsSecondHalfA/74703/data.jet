@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Coureurs de Jupons"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Coureurs de Jupons",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Coureurs de Jupons",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Contenu pour Adultes"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Contenu pour Adultes",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Contenu pour Adultes",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Oh, mes yeux innocents !"
+  },
+  {
+   "t": "S",
+   "v": "Oh, mes yeux innocents !",
+   "n": "ResponseText"
+  }
+ ]
+}

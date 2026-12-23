@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de <ANYPLAYER> dans un Univers Parallèle"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de <ANYPLAYER> dans un Univers Parallèle ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de <ANYPLAYER> dans un Univers Parallèle",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Hmm... il y a quelque chose qui cloche un peu..."
+  },
+  {
+   "t": "S",
+   "v": "Hmm... il y a quelque chose qui cloche un peu...",
+   "n": "ResponseText"
+  }
+ ]
+}

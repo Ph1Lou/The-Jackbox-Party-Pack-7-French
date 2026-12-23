@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Pièges à Soif"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Pièges à Soif",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Pièges à Soif",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Et le public a la gorge sèche !"
+  },
+  {
+   "t": "S",
+   "v": "Et le public a la gorge sèche !",
+   "n": "ResponseText"
+  }
+ ]
+}

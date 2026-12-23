@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Québec"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Québec",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Québec",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça mérite un tabarnak de bravo !"
+  },
+  {
+   "t": "S",
+   "v": "Ça mérite un tabarnak de bravo !",
+   "n": "ResponseText"
+  }
+ ]
+}

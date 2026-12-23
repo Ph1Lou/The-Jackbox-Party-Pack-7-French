@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Personnages de Jeux Vidéo Rejetés"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Personnages de Jeux Vidéo Rejetés ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Personnages de Jeux Vidéo Rejetés",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Pas mal, mais ce n'est pas Gene !"
+  },
+  {
+   "t": "S",
+   "v": "Pas mal, mais ce n'est pas Gene !",
+   "n": "ResponseText"
+  }
+ ]
+}

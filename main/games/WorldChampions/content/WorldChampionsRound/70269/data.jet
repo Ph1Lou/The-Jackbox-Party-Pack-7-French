@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Péché"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Péché",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Péché",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Péché à gogo !"
+  },
+  {
+   "t": "S",
+   "v": "Péché à gogo !",
+   "n": "ResponseText"
+  }
+ ]
+}

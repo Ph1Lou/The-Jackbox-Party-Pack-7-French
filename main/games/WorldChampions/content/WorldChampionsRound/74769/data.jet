@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Pokémon Rejetés"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Pokémon Rejetés ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Pokémon Rejetés",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Pas besoin de tous les attraper."
+  },
+  {
+   "t": "S",
+   "v": "Pas besoin de tous les attraper.",
+   "n": "ResponseText"
+  }
+ ]
+}

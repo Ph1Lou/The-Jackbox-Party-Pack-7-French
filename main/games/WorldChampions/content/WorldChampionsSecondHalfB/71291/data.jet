@@ -1,0 +1,40 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'En Faire des Tonnes"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'En Faire des Tonnes",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'En Faire des Tonnes",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ResponseText"
+  }
+ ]
+}

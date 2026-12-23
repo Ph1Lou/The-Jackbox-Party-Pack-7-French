@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Choix Douteux"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Choix Douteux",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Choix Douteux",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "À quoi ils pensent ?!"
+  },
+  {
+   "t": "S",
+   "v": "À quoi ils pensent ?!",
+   "n": "ResponseText"
+  }
+ ]
+}

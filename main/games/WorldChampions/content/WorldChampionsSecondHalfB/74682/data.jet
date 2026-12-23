@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion pour Posséder des Animaux Exotiques"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Posséder des Animaux Exotiques",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Posséder des Animaux Exotiques",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

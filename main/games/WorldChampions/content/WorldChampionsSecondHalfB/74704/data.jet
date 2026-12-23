@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion pour Finir Sa Vie Avec Gloire et Style"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Finir Sa Vie Avec Gloire et Style",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Finir Sa Vie Avec Gloire et Style",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

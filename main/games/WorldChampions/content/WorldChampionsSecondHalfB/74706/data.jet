@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion pour Traverser en dehors des Passages Piétons"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Traverser en dehors des Passages Piétons ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Traverser en dehors des Passages Piétons",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

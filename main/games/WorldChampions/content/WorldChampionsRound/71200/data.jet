@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Dark Web"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Dark Web",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Dark Web",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Vos gains vous seront versés en Bitcoin."
+  },
+  {
+   "t": "S",
+   "v": "Vos gains vous seront versés en Bitcoin.",
+   "n": "ResponseText"
+  }
+ ]
+}

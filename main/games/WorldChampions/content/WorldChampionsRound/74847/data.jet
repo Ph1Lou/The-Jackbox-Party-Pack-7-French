@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Salé"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Salé",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Salé",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "C'est bon comme du glutamate !"
+  },
+  {
+   "t": "S",
+   "v": "C'est bon comme du glutamate !",
+   "n": "ResponseText"
+  }
+ ]
+}

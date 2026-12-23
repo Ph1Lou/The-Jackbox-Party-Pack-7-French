@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'Être Épuisant"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Être Épuisant",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Être Épuisant",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Tu es littéralement trop !"
+  },
+  {
+   "t": "S",
+   "v": "Tu es littéralement trop !",
+   "n": "ResponseText"
+  }
+ ]
+}

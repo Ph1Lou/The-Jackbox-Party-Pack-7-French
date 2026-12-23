@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Charme"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Charme",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Charme",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Eh bien, je rougis plus qu'une héroïne d'anime !"
+  },
+  {
+   "t": "S",
+   "v": "Eh bien, je rougis plus qu'une héroïne d'anime !",
+   "n": "ResponseText"
+  }
+ ]
+}

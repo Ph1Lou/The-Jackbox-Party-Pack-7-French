@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Vente d'Huiles Essentielles"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Vente d'Huiles Essentielles ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Vente d'Huiles Essentielles",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

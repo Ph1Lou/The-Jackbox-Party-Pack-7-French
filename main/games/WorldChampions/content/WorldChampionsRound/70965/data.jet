@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Mauvaises Premières Impressions"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Mauvaises Premières Impressions",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Mauvaises Premières Impressions",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "C'était quoi, ÇA !?"
+  },
+  {
+   "t": "S",
+   "v": "C'était quoi, ÇA !?",
+   "n": "ResponseText"
+  }
+ ]
+}

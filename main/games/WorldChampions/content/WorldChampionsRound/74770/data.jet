@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'une Galaxie Lointaine"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'une Galaxie Lointaine ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'une Galaxie Lointaine",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Un signe de vie intelligente !"
+  },
+  {
+   "t": "S",
+   "v": "Un signe de vie intelligente !",
+   "n": "ResponseText"
+  }
+ ]
+}

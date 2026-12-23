@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Bons Moments"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Bons Moments",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Bons Moments",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Plutôt les MEILLEURS moments !"
+  },
+  {
+   "t": "S",
+   "v": "Plutôt les MEILLEURS moments !",
+   "n": "ResponseText"
+  }
+ ]
+}

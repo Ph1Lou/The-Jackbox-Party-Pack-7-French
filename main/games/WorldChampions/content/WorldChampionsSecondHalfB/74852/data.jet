@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Voyageurs Longue Distance"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Voyageurs Longue Distance",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Voyageurs Longue Distance",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

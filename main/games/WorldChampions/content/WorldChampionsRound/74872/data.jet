@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'Être le Frère Perdu Depuis Longtemps de <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Être le Frère Perdu Depuis Longtemps de <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Être le Frère Perdu Depuis Longtemps de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "C'est comme se regarder dans un miroir !"
+  },
+  {
+   "t": "S",
+   "v": "C'est comme se regarder dans un miroir !",
+   "n": "ResponseText"
+  }
+ ]
+}

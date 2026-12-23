@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du \"C'est Ça ou Rien\""
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du \"C'est Ça ou Rien\"",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du \"C'est Ça ou Rien\"",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

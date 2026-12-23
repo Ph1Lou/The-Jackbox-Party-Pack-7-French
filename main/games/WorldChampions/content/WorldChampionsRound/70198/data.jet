@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Confiance Injustifiée"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Confiance Injustifiée",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Confiance Injustifiée",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Sorti de nulle part !"
+  },
+  {
+   "t": "S",
+   "v": "Sorti de nulle part !",
+   "n": "ResponseText"
+  }
+ ]
+}

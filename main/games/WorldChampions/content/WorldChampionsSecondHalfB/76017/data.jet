@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Superpuissances Inutiles"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Superpuissances Inutiles ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Superpuissances Inutiles",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  }
+ ]
+}

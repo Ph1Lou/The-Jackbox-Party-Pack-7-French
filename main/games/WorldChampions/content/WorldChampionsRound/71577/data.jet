@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Vie Saine"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Vie Saine",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Vie Saine",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Quel ringard !"
+  },
+  {
+   "t": "S",
+   "v": "Quel ringard !",
+   "n": "ResponseText"
+  }
+ ]
+}

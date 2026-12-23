@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Maison de Grand-Mère"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Maison de Grand-Mère",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Maison de Grand-Mère",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Tu as droit à un bonbon dur !"
+  },
+  {
+   "t": "S",
+   "v": "Tu as droit à un bonbon dur !",
+   "n": "ResponseText"
+  }
+ ]
+}

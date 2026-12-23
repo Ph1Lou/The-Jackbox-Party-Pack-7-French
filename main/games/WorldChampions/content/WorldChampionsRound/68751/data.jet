@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'Échec"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Échec",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Échec",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Dites donc, ils ont fait du bon travail en faisant du mauvais travail !"
+  },
+  {
+   "t": "S",
+   "v": "Dites donc, ils ont fait du bon travail en faisant du mauvais travail !",
+   "n": "ResponseText"
+  }
+ ]
+}

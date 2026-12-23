@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'Être La Troisième Roue"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Être La Troisième Roue ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Être La Troisième Roue",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Personne n'aime les tricycles."
+  },
+  {
+   "t": "S",
+   "v": "Personne n'aime les tricycles.",
+   "n": "ResponseText"
+  }
+ ]
+}

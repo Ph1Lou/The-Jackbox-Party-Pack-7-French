@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Jacuzzi"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Jacuzzi",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Jacuzzi",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Oh, ça devient torride ici !"
+  },
+  {
+   "t": "S",
+   "v": "Oh, ça devient torride ici !",
+   "n": "ResponseText"
+  }
+ ]
+}

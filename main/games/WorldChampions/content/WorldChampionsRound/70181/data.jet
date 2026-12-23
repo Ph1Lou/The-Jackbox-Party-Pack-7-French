@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Mode Bestial"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Mode Bestial",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Mode Bestial",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "La meilleure des bêtes !"
+  },
+  {
+   "t": "S",
+   "v": "La meilleure des bêtes !",
+   "n": "ResponseText"
+  }
+ ]
+}

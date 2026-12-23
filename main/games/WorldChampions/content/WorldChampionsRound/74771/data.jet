@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Voyous Charismatiques"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Voyous Charismatiques",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Voyous Charismatiques",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Je n'arrive pas à t'en vouloir !"
+  },
+  {
+   "t": "S",
+   "v": "Je n'arrive pas à t'en vouloir !",
+   "n": "ResponseText"
+  }
+ ]
+}

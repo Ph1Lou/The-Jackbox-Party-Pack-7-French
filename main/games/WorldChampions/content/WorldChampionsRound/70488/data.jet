@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de l'X-Treme"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'X-Treme ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'X-Treme",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Tout simplement radical !"
+  },
+  {
+   "t": "S",
+   "v": "Tout simplement radical !",
+   "n": "ResponseText"
+  }
+ ]
+}

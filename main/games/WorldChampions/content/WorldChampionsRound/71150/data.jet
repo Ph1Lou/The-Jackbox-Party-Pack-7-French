@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Mauvaises Décisions"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Mauvaises Décisions",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Mauvaises Décisions",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça sent le regret !"
+  },
+  {
+   "t": "S",
+   "v": "Ça sent le regret !",
+   "n": "ResponseText"
+  }
+ ]
+}

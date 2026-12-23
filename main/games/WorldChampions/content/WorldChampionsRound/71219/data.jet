@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des forêts"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des forêts",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des forêts",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Loin de tout et en plein dans le mille."
+  },
+  {
+   "t": "S",
+   "v": "Loin de tout et en plein dans le mille.",
+   "n": "ResponseText"
+  }
+ ]
+}

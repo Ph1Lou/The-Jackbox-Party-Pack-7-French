@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des ringards"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des ringards",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des ringards",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ils ne comprennent rien !"
+  },
+  {
+   "t": "S",
+   "v": "Ils ne comprennent rien !",
+   "n": "ResponseText"
+  }
+ ]
+}

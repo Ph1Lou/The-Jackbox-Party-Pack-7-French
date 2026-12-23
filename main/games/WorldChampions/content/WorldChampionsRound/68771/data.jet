@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion d'Être Sale"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Être Sale",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Être Sale",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Au vainqueur, la crasse !"
+  },
+  {
+   "t": "S",
+   "v": "Au vainqueur, la crasse !",
+   "n": "ResponseText"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du placard de <ANYPLAYER>"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du placard de <ANYPLAYER>",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du placard de <ANYPLAYER>",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Ça, c'est ce que j'appelle une solution de rangement."
+  },
+  {
+   "t": "S",
+   "v": "Ça, c'est ce que j'appelle une solution de rangement.",
+   "n": "ResponseText"
+  }
+ ]
+}

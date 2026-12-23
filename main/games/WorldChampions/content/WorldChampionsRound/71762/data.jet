@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Gros Machos"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Gros Machos",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Gros Machos",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Si fort, mais si bête !"
+  },
+  {
+   "t": "S",
+   "v": "Si fort, mais si bête !",
+   "n": "ResponseText"
+  }
+ ]
+}

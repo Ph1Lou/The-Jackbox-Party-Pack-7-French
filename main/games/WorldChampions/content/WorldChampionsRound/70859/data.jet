@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion du Besoin d'Attention"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion du Besoin d'Attention",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "du Besoin d'Attention",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Eh bien, regardez-les, s'il vous plaît !"
+  },
+  {
+   "t": "S",
+   "v": "Eh bien, regardez-les, s'il vous plaît !",
+   "n": "ResponseText"
+  }
+ ]
+}

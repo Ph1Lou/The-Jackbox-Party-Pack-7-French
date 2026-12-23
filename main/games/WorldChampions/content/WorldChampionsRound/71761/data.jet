@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de la Pitié"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de la Pitié",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de la Pitié",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "C'est d'une tristesse spectaculaire !"
+  },
+  {
+   "t": "S",
+   "v": "C'est d'une tristesse spectaculaire !",
+   "n": "ResponseText"
+  }
+ ]
+}

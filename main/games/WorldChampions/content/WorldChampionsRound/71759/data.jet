@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion de tous les Chad"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de tous les Chad",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de tous les Chad",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Trop mignon !"
+  },
+  {
+   "t": "S",
+   "v": "Trop mignon !",
+   "n": "ResponseText"
+  }
+ ]
+}

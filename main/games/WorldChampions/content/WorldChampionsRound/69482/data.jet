@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Perdants"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Perdants",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Perdants",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Quel oxymore, hein ?"
+  },
+  {
+   "t": "S",
+   "v": "Quel oxymore, hein ?",
+   "n": "ResponseText"
+  }
+ ]
+}

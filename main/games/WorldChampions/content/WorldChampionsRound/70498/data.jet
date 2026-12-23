@@ -1,0 +1,41 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio",
+   "s": "Le Champion des Motels Bon Marché"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Motels Bon Marché",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Motels Bon Marché",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio",
+   "s": "Vous ne voulez pas voir ça sous une lumière noire !"
+  },
+  {
+   "t": "S",
+   "v": "Vous ne voulez pas voir ça sous une lumière noire !",
+   "n": "ResponseText"
+  }
+ ]
+}

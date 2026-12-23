@@ -7,7 +7,7 @@
   },
   {
    "t": "S",
-   "v": "C'est <article-1> <place-noun-simple-s1> du genre <place-adjective-simple>.|C'est là qu'on <place-verb-simple> <article-2> <place-noun-simple-s2>.|Ici, c'est <place-noun-complex> à gogo !|Il y a <article-1> <place-noun-complex> du genre <place-adjective-complex>.|C'est là qu'on <place-verb-simple> <article-2> <place-noun-complex>.",
+   "v": "C'est <article-1> <place-noun-simple-s1> plutôt <place-adjective-simple>.|C'est là qu'on <place-verb-simple> <article-2> <place-noun-simple-s2>.|Ici, c'est <place-noun-complex> à gogo !|Il y a <article-1> <place-noun-complex> plutôt <place-adjective-complex>.|C'est là qu'on <place-verb-simple> <article-2> <place-noun-complex>.",
    "n": "Structures"
   }
  ]

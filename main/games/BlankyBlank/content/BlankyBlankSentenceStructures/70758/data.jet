@@ -7,7 +7,7 @@
   },
   {
    "t": "S",
-   "v": "C'est l'histoire avec <article-1> <story-noun-simple> du genre <story-adjective-simple>.|Et aussi avec <story-noun-simple-s2> du genre <story-adjective-simple>.|Ouah ! <story-noun-complex> vraiment <story-adjective-complex>.|Le héros <story-verb-simple> <article-2> <story-noun-complex>.|Plus tard, il y a <story-noun-complex> du genre <story-adjective-complex>.|À la fin, <article-2> <story-noun-complex> <story-verb-ending>.",
+   "v": "C'est l'histoire avec <article-1> <story-noun-simple> plutôt <story-adjective-simple>.|Et aussi avec <story-noun-simple-s2> plutôt <story-adjective-simple>.|Ouah ! <story-noun-complex> vraiment <story-adjective-complex>.|Le héros <story-verb-simple> <article-2> <story-noun-complex>.|Plus tard, il y a <story-noun-complex> plutôt <story-adjective-complex>.|À la fin, <article-2> <story-noun-complex> <story-verb-ending>.",
    "n": "Structures"
   }
  ]

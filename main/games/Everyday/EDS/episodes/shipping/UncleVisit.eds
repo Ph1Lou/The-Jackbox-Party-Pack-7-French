@@ -2,9 +2,9 @@ DEF EPISODE "UncleVisit"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Oncle un peu encombrant"
-    SET DESCRIPTION "Notre cher <font color='#AF0000'>Oncle Gorbo</font> est en ville ! Le seul problème, c'est qu'il a la réputation de rester trop longtemps à la maison et d'ennuyer tout le monde. La famille pourra-t-elle divertir son invité sans perdre son sang-froid ?"
-    SET SUCCESS_MESSAGE "Si l'on en croit les commentaires en ligne, l'oncle Gorbo a fait une visite merveilleuse dans votre ville. Et comme vous avez réussi à le supporter, il reviendra sûrement l'année prochaine. Quelle chance."
-    SET FAILURE_MESSAGE "Difficile de dire qui a le plus souffert, vous ou l'oncle Gorbo. Il ne reviendra pas chez vous de sitôt. Et même si ça a l'air sympa, vous pouvez dire adieu aux célèbres tartes aux fruits rouges de tante Flemm."
+    SET DESCRIPTION "Notre cher <font color='#AF0000'>oncle Gorbo</font> est en ville ! Le seul problème, c'est qu'il a tendance à s'incruster et à taper sur les nerfs de tout le monde. La famille pourra-t-elle divertir son invité sans perdre son sang-froid ?"
+    SET SUCCESS_MESSAGE "Si l'on en croit ses avis en ligne, l'oncle Gorbo a passé un merveilleux séjour dans votre charmante ville. Et comme vous avez réussi à le supporter, il reviendra sûrement l'année prochaine. Quelle chance."
+    SET FAILURE_MESSAGE "Difficile de dire qui a le plus souffert, vous ou l'oncle Gorbo. Il ne reviendra pas dormir chez vous de sitôt. Et même si ça semble être une bonne nouvelle, vous pouvez dire adieu aux célèbres tartes aux baies de sang de la tante Flemm."
 
 
     REM : ------------------------------
@@ -92,12 +92,12 @@ END
 
 REM : Cook Uncle Gorbo's favorite dinner
 CLONE DEED "GatherID" "GorboMeal"
-    SET INSTRUCTIONS "Préparez le dîner préféré de Oncle Gorbo"
+    SET INSTRUCTIONS "Préparez le dîner préféré d'Oncle Gorbo"
     SET CONTENT_ID "GORBO_CASSEROLE"
 END
 
 DEF TASK "GorboMeal"
-    SET NAME "Préparer le dîner préféré de Oncle Gorbo"
+    SET NAME "Préparer le dîner préféré d'Oncle Gorbo"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -124,7 +124,7 @@ CLONE DEED "Tap4" "GorboMoveDen3"
 END
 
 CLONE DEED "SwipeUp" "GorboMoveDen4"
-    SET INSTRUCTIONS "Accrochez un désodorisant pour neutraliser l'odeur de Oncle Gorbo"
+    SET INSTRUCTIONS "Accrochez un désodorisant pour neutraliser l'odeur d'Oncle Gorbo"
 END
 
 CLONE DEED "SwipeUp" "GorboMoveDen5"
@@ -132,7 +132,7 @@ CLONE DEED "SwipeUp" "GorboMoveDen5"
 END
 
 DEF TASK "GorboMoveDen"
-    SET NAME "Déménager les affaires dans la tanière pour que Oncle Gorbo puisse utiliser la chambre"
+    SET NAME "Déménager vos affaires dans le salon pour laisser la chambre à Oncle Gorbo"
     SET CAPTAIN "YOUNG"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -155,11 +155,11 @@ REM : ---------------------------------------------
 
 REM : Listen to Uncel Gorbo's boring stories
 CLONE DEED "Nothing3" "GorboStory1"
-    SET INSTRUCTIONS "Écoutez une longue histoire sur la corne de pied de Oncle Gorbo"
+    SET INSTRUCTIONS "Écoutez une longue histoire sur la corne aux pieds d'Oncle Gorbo"
 END
 
 CLONE DEED "Nothing3" "GorboStory2"
-    SET INSTRUCTIONS "Écoutez un récit fastidieux sur le renvoi de chaussettes usagées"
+    SET INSTRUCTIONS "Écoutez un récit interminable sur des chaussettes usagées rendues au magasin"
 END
 
 CLONE DEED "Nothing2" "GorboStory3"
@@ -175,7 +175,7 @@ CLONE DEED "SwipeDown" "GorboStory5"
 END
 
 DEF TASK "GorboStory"
-    SET NAME "Écouter les histoires ennuyeuses de Oncle Gorbo"
+    SET NAME "Écouter les histoires ennuyeuses d'Oncle Gorbo"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -201,7 +201,7 @@ CLONE DEED "SearchID" "SearchGorbo"
 END
 
 DEF TASK "SearchGorbo"
-    SET NAME "Chercher des documents importants dans le désordre de Oncle Gorbo"
+    SET NAME "Chercher des documents importants dans le désordre d'Oncle Gorbo"
     SET CAPTAIN "MATURE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -222,11 +222,11 @@ CLONE DEED "Rotate720" "GorboDoc2"
 END
 
 CLONE DEED "Nothing2" "GorboDoc3"
-    SET INSTRUCTIONS "Apprenez des faits à propos de reflux gastriques"
+    SET INSTRUCTIONS "Apprenez tout sur les reflux gastriques"
 END
 
 DEF TASK "GorboDoc"
-    SET NAME "Assister à un documentaire ennuyeux que Oncle Gorbo veut voir"
+    SET NAME "Regarder un documentaire ennuyeux choisi par Oncle Gorbo"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -243,11 +243,11 @@ END
 
 REM : Try to find comfortable sleeping position on den couch
 CLONE DEED "SwipeRight" "SleepDen1"
-    SET INSTRUCTIONS "Balancez-vous"
+    SET INSTRUCTIONS "Tournez-vous"
 END
 
 CLONE DEED "SwipeLeft" "SleepDen2"
-    SET INSTRUCTIONS "Tournez-vous"
+    SET INSTRUCTIONS "Retournez-vous"
 END
 
 CLONE DEED "SwipeDown" "SleepDen3"
@@ -255,7 +255,7 @@ CLONE DEED "SwipeDown" "SleepDen3"
 END
 
 CLONE DEED "Hold2" "SleepDen4"
-    SET INSTRUCTIONS "Restez éveillé à cause des ronflements de Oncle Gorbo"
+    SET INSTRUCTIONS "Restez éveillé à cause des ronflements d'Oncle Gorbo"
 END
 
 DEF TASK "SleepDen"
@@ -308,13 +308,13 @@ DEF TASK "GorboOoze"
 END
 
 CLONE DEED "TravelCategory" "GorboMuseum2"
-    SET INSTRUCTIONS "Conduisez Oncle Gorbo dans un autre musée ennuyeux."
+    SET INSTRUCTIONS "Conduisez Oncle Gorbo dans un autre musée ennuyeux"
     SET CATEGORY "MUSEUM"
 END
 
 DEF TASK "GorboMuseum2"
-    SET NAME "Conduire Oncle Gorbo dans un autre musée ennuyeux."
-    SET ASKER_NAME "Escroquez quelqu'un pour aller dans un autre musée ennuyeux avec vous et Oncle Gorbo"
+    SET NAME "Conduire Oncle Gorbo dans un autre musée ennuyeux"
+    SET ASKER_NAME "Piégez quelqu'un pour qu'il vienne dans un autre musée ennuyeux avec vous et Oncle Gorbo"
     SET HELPER_NAME "Acceptez à contrecœur d'aller dans un autre musée ennuyeux avec <ASKER> et Oncle Gorbo"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
@@ -365,7 +365,7 @@ CLONE DEED "DialogID" "CallFlemm2"
 END
 
 DEF TASK "CallFlemm"
-    SET NAME "Appeler Tante Flemm et suppliez-là de reprendre Oncle Gorbo"
+    SET NAME "Appeler Tante Flemm et la supplier de reprendre Oncle Gorbo"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

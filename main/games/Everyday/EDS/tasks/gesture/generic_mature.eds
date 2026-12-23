@@ -1,18 +1,18 @@
 REM : Deice Freezer
 
 CLONE DEED "Tap5" "IcePick"
-    SET INSTRUCTIONS "Pick"
+    SET INSTRUCTIONS "Piquez"
 END
 
 CLONE DEED "Nothing5" "IceMelt"
-    SET INSTRUCTIONS "Ca fond !"
+    SET INSTRUCTIONS "Ça fond !"
     SET PARTICIPATION "SOLO"
 END
 
 DEF TASK "DeIceFreezer2"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
-    SET NAME "Degivrer le congelateur"
+    SET NAME "Dégivrer le congélateur"
     SET THEME "KITCHEN"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -33,7 +33,7 @@ CLONE DEED "Tap4" "SprayCleaner"
 END
 
 CLONE DEED "ScrubMedium" "ScrubMirror"
-    SET INSTRUCTIONS "Frottez cette tâche"
+    SET INSTRUCTIONS "Frottez cette tache"
 END
 
 CLONE DEED "SwipeDown" "WipeClean"
@@ -43,7 +43,7 @@ END
 DEF TASK "CleanToothpaste"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
-    SET NAME "Nettoyer le dentifrice sur le mirroir"
+    SET NAME "Nettoyer le dentifrice sur le miroir"
     SET THEME "BATHROOM"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -61,7 +61,7 @@ END
 REM : Brew Coffee
 
 CLONE DEED "SwipeUp" "CoffeeOpen"
-    SET INSTRUCTIONS "Ouvrez la boite à café"
+    SET INSTRUCTIONS "Ouvrez la boîte à café"
 END
 
 CLONE DEED "Tap5" "CoffeeScoop"
@@ -69,11 +69,11 @@ CLONE DEED "Tap5" "CoffeeScoop"
 END
 
 CLONE DEED "Hold5" "CoffeeBrew"
-    SET INSTRUCTIONS "Il est l'héure d'infuser !"
+    SET INSTRUCTIONS "Il est l'heure d'infuser !"
 END
 
 CLONE DEED "QuickTap3" "CoffeeBurning"
-    SET INSTRUCTIONS "Oops ! Vous avez oubliez l'eau !"
+    SET INSTRUCTIONS "Oups ! Vous avez oublié l'eau !"
 END
 
 DEF TASK "BrewCoffee"
@@ -104,7 +104,7 @@ END
 
 CLONE DEED "RotateBase" "LookForSmell"
     SET ROTATIONS_IN_DEG 1080
-    SET INSTRUCTIONS "Regardez aux alentours pour voir d'où vient la senteur étrange"
+    SET INSTRUCTIONS "Cherchez d'où vient cette étrange odeur"
 END
 
 CLONE DEED "SwipeUp" "SmellOpenWindow"
@@ -112,7 +112,7 @@ CLONE DEED "SwipeUp" "SmellOpenWindow"
 END
 
 DEF TASK "WeirdSmell"
-    SET NAME "Quelle est cette senteur ?"
+    SET NAME "Trouver d'où vient cette odeur"
     SET THEME "SEARCH_FIND"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -132,7 +132,7 @@ END
 REM : Make Avocado Toast
 
 CLONE DEED "QuickTap5" "MashAvocado"
-    SET INSTRUCTIONS "Mixez les avocats"
+    SET INSTRUCTIONS "Écrasez les avocats"
 END
 
 CLONE DEED "SwipeBase" "SpreadAvocado"
@@ -141,7 +141,7 @@ CLONE DEED "SwipeBase" "SpreadAvocado"
 END
 
 DEF TASK "AvocadoToast"
-    SET NAME "Faire des toasts a l'avocat"
+    SET NAME "Faire des toasts à l'avocat"
     SET THEME "COOKING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -226,7 +226,7 @@ CLONE DEED "SwipeBase" "PastePaper"
 END
 
 CLONE DEED "QuickTap5" "PaperBubbles"
-    SET INSTRUCTIONS "Eclatez les bulles!"
+    SET INSTRUCTIONS "Éclatez les bulles!"
 END
 
 CLONE DEED "Hold5" "HoldPaper"
@@ -256,7 +256,7 @@ END
 REM : Take a Shower
 
 CLONE DEED "Rotate270" "ShowerStep1"
-    SET INSTRUCTIONS "Mettez la douche en marche"
+    SET INSTRUCTIONS "Ouvrez l'eau de la douche"
 END
 
 CLONE DEED "SwipeBase" "ShowerStep2"
@@ -293,7 +293,7 @@ CLONE DEED "SwipeLeft" "TieStep1"
 END
 
 CLONE DEED "Rotate360" "TieStep2"
-    SET INSTRUCTIONS "Faites un noeud Windsor parfait"
+    SET INSTRUCTIONS "Faites un nœud Windsor parfait"
 END
 
 CLONE DEED "SwipeUp" "TieStep3"
@@ -301,7 +301,7 @@ CLONE DEED "SwipeUp" "TieStep3"
 END
 
 DEF TASK "TieaTie"
-    SET NAME "Faire un noeud de cravate"
+    SET NAME "Faire un nœud de cravate"
     SET THEME "CLOTHES"
     SET CAPTAIN "MATURE"
     SET DURATION <3H>
@@ -333,11 +333,11 @@ CLONE DEED "SwipeUp" "GarageOpen"
 END
 
 CLONE DEED "SwipeDown" "GarageClose"
-    SET INSTRUCTIONS "Fermez le. Vous l'avez réparé. Vous êtes un génie"
+    SET INSTRUCTIONS "Fermez-la. Vous l'avez réparée. Vous êtes un génie"
 END
 
 DEF TASK "FixGarageDoor"
-    SET NAME "Reparer la porte du garage"
+    SET NAME "Réparer la porte du garage"
     SET THEME "FIXING"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -399,7 +399,7 @@ CLONE DEED "Rotate720Counter" "DirtyBulb"
 END
 
 CLONE DEED "ScrubMedium" "CleanBulb"
-    SET INSTRUCTIONS "L'ampoule est juste sale. Lavez la !"
+    SET INSTRUCTIONS "L'ampoule est juste sale. Lavez-la !"
 END
 
 CLONE DEED "Rotate720" "ReturnBulb"
@@ -429,11 +429,11 @@ END
 REM : Remove sandwich crusts (RemoveSandwichCrusts)
 
 CLONE DEED "SwipeRight" "CrustSide1"
-    SET INSTRUCTIONS "Les enfants n'aiment pas la croute que leur sandwich. Coupez la"
+    SET INSTRUCTIONS "Les enfants n'aiment pas la croûte de leur sandwich. Coupez-la"
 END
 
 CLONE DEED "SwipeUp" "CrustSide2"
-    SET INSTRUCTIONS "Ca ne fait pas de sens. La croute c'est très bon"
+    SET INSTRUCTIONS "Ça n'a aucun sens. La croûte, c'est très bon"
 END
 
 CLONE DEED "SwipeDown" "CrustSide3"
@@ -441,15 +441,15 @@ CLONE DEED "SwipeDown" "CrustSide3"
 END
 
 CLONE DEED "SwipeLeft" "CrustSide4"
-    SET INSTRUCTIONS "Ca en fera plus pour moi"
+    SET INSTRUCTIONS "Ça en fera plus pour moi"
 END
 
 CLONE DEED "QuickTap4" "EatCrusts"
-    SET INSTRUCTIONS "Mangez la croute"
+    SET INSTRUCTIONS "Mangez la croûte"
 END
 
 DEF TASK "RemoveSandwichCrusts"
-    SET NAME "Enlever la croute des sandwichs"
+    SET NAME "Enlever la croûte des sandwichs"
     SET THEME "COOKING"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -481,7 +481,7 @@ CLONE DEED "Hold5" "LiquidSoap1Step2"
 END
 
 CLONE DEED "ScrubMedium" "LiquidSoap1Step3"
-    SET INSTRUCTIONS "Vous en avez renversé partout. Essuyez le"
+    SET INSTRUCTIONS "Vous en avez renversé partout. Essuyez-le"
 END
 
 CLONE DEED "Rotate360Counter" "LiquidSoap1Step4"
@@ -489,7 +489,7 @@ CLONE DEED "Rotate360Counter" "LiquidSoap1Step4"
 END
 
 CLONE DEED "Tap1" "LiquidSoap1Step5"
-    SET INSTRUCTIONS "Testez le"
+    SET INSTRUCTIONS "Testez-le"
 END
 
 DEF TASK "LiquidSoap1"
@@ -520,7 +520,7 @@ CLONE DEED "Rotate360" "LiquidSoap2Step1"
 END
 
 CLONE DEED "Hold5" "LiquidSoap2Step2"
-    SET INSTRUCTIONS "Remplissez le d'eau"
+    SET INSTRUCTIONS "Remplissez-le d'eau"
 END
 
 CLONE DEED "Rotate360Counter" "LiquidSoap2Step3"
@@ -614,11 +614,11 @@ END
 REM : Fridge is leaking
 
 CLONE DEED "ScrubMedium" "FridgeLeaking1"
-    SET INSTRUCTIONS "Epongez l'eau"
+    SET INSTRUCTIONS "Épongez l'eau"
 END
 
 CLONE DEED "SwipeDown" "FridgeLeaking2"
-    SET INSTRUCTIONS "Enlevez le frigo du mur"
+    SET INSTRUCTIONS "Écartez le frigo du mur"
 END
 
 CLONE DEED "Rotate360" "FridgeLeaking3"
@@ -626,7 +626,7 @@ CLONE DEED "Rotate360" "FridgeLeaking3"
 END
 
 CLONE DEED "Tap1" "FridgeLeaking4"
-    SET INSTRUCTIONS "Mettez des serviettes sous le réfrigirateur"
+    SET INSTRUCTIONS "Mettez des serviettes sous le réfrigérateur"
 END
 
 DEF TASK "FridgeLeaking"
@@ -663,15 +663,15 @@ CLONE DEED "Tap1" "BakeCake3"
 END
 
 CLONE DEED "SwipeUp" "BakeCake4"
-    SET INSTRUCTIONS "Ajoutez-la dans le four"
+    SET INSTRUCTIONS "Mettez-la au four"
 END
 
 CLONE DEED "Rotate270Counter" "BakeCake5"
-    SET INSTRUCTIONS "Régler la minuterie"
+    SET INSTRUCTIONS "Réglez la minuterie"
 END
 
 DEF TASK "BakeCake"
-    SET NAME "Faire un gateau"
+    SET NAME "Faire un gâteau"
     SET CAPTAIN "MATURE"
     SET CATEGORY "MEDIUM"
     SET DURATION <3H>
@@ -704,15 +704,15 @@ CLONE DEED "Rotate720Counter" "ChangeCarOil2"
 END
 
 CLONE DEED "Nothing5" "ChangeCarOil3"
-    SET INSTRUCTIONS "Regardez la vidange d'huile"
+    SET INSTRUCTIONS "Regardez l'huile s'écouler"
 END
 
 CLONE DEED "Hold4" "ChangeCarOil4"
-    SET INSTRUCTIONS "Regardez de plus près... c'est du liquide d'essuie-glace."
+    SET INSTRUCTIONS "Regardez de plus près... c'est du lave-glace."
 END
 
 CLONE DEED "Tap3" "ChangeCarOil5"
-    SET INSTRUCTIONS "Notez d'acheter plus de liquide d'essuie-glace"
+    SET INSTRUCTIONS "Pensez à racheter du lave-glace"
 END
 
 DEF TASK "ChangeCarOil"
@@ -739,11 +739,11 @@ END
 REM : Properly roll the toothpaste tube
 
 CLONE DEED "Hold2" "RollToothpaste1"
-    SET INSTRUCTIONS "Soupirrez d'exaspération à la vue du tube de dentifrice."
+    SET INSTRUCTIONS "Soupirez d'exaspération à la vue du tube de dentifrice."
 END
 
 CLONE DEED "SwipeRight" "RollToothpaste2"
-    SET INSTRUCTIONS "Faites pénétrer le dentifrice dans le haut du tube"
+    SET INSTRUCTIONS "Poussez le dentifrice vers le haut du tube"
 END
 
 CLONE DEED "TapBase" "RollToothpaste3"
@@ -787,11 +787,11 @@ CLONE DEED "SwipeBase" "ShopVac2"
 END
 
 CLONE DEED "Tap1" "ShopVac3"
-    SET INSTRUCTIONS "Activez le réglage de l'aspirateur"
+    SET INSTRUCTIONS "Allumez l'aspirateur"
 END
 
 CLONE DEED "Tap1" "ShopVac4"
-    SET INSTRUCTIONS "OOPS, mauvais côté"
+    SET INSTRUCTIONS "OUPS, mauvais sens"
 END
 
 CLONE DEED "Hold5" "ShopVac5"

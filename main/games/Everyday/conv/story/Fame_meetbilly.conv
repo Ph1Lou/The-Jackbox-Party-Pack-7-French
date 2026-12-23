@@ -5,7 +5,7 @@ MAIN(Billy): À qui dois-je remettre cet autographe ?
 -VOICE-> Désolé, mais vous semblez si différent en personne.
 
 FAN(Billy): Je classe mes fans par ordre numérique
--SUCCESS-> Je le sais!
+-SUCCESS-> Je le sais !
 
 FRIEND(Billy): Vous êtes mon chien Chester ?
 -SUCCESS-> Si vous le voulez!

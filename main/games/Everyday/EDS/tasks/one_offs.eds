@@ -32,7 +32,7 @@ END
 
 DEF TASK "CookBreakfast"
     SET DURATION <3H>
-    SET NAME "Cuisiner le petit-déjeuner"
+    SET NAME "Préparer le petit-déjeuner"
     SET THEME "COOKING"
     SET CAPTAIN "MATURE"
 
@@ -53,7 +53,7 @@ END
 
 DEF TASK "EatBreakfast"
     SET DURATION <5H>
-    SET NAME "Prener le petit-déjeuner avec tout le monde"
+    SET NAME "Prendre le petit-déjeuner avec tout le monde"
     SET THEME "FAMILY_TASK"
     SET CATEGORY "ULTRA"
 
@@ -243,7 +243,7 @@ END
 
 DEF TASK "OrderDinner"
     SET DURATION <3H>
-    SET NAME "La cuisine ne s'est pas bien passée. Commander le diner"
+    SET NAME "La cuisine ne s'est pas bien passée. Commander le dîner"
     SET THEME "TALKING"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -275,7 +275,7 @@ CLONE DEED "Nothing5" "FrostCake3"
 END
 
 DEF TASK "FrostCake"
-    SET NAME "Glacer le gateau"
+    SET NAME "Glacer le gâteau"
     SET CATEGORY "MEDIUM"
     SET DURATION <3H>
     SET THEME "COOKING"

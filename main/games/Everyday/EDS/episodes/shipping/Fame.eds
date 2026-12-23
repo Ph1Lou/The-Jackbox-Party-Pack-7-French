@@ -2,9 +2,9 @@ DEF EPISODE "Fame"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Une bête de scène"
-    SET DESCRIPTION "Hollywood est arrivé dans notre petite ville. Un <font color='#AF0000'>film à gros budget</font> est tourné dans les environs et la famille est déterminée à goûter à la gloire."
-    SET SUCCESS_MESSAGE "Imaginez l'excitation quand on a vu l'un des nôtres étalé sur le grand écran. Vous n'avez pas oublié d'insérer ces messages subliminaux que nous avons demandés, n'est-ce pas ?"
-    SET FAILURE_MESSAGE "Malheureusement, vos 15 minutes de gloire sont terminées. Il s'avère qu'une famille de diables de dessins animés n'est pas le divertissement viable que Jackbox Games pensait être."
+    SET DESCRIPTION "Hollywood débarque dans notre petite ville. Un <font color='#AF0000'>film à gros budget</font> est tourné tout près, et la famille est bien décidée à goûter à la gloire."
+    SET SUCCESS_MESSAGE "Imaginez notre joie, en bas, quand nous avons vu l'un des nôtres sur grand écran. Vous avez bien pensé à glisser les messages subliminaux que nous avions demandés, n'est-ce pas ?"
+    SET FAILURE_MESSAGE "Malheureusement, votre quart d'heure de gloire est terminé. Il s'avère qu'une famille de diables de dessin animé n'est pas la franchise rentable qu'espérait Jackbox Games."
 
 
     REM : ------------------------------
@@ -46,7 +46,7 @@ REM : Define this episode's story tasks below
 
 REM : Audition to play the adorable child sidekick
 CLONE DEED "Hold3" "FameAudition1"
-    SET INSTRUCTIONS "Étudiez vos lignes"
+    SET INSTRUCTIONS "Apprenez votre texte"
 END
 
 CLONE DEED "SwipeRight" "FameAudition2"
@@ -54,7 +54,7 @@ CLONE DEED "SwipeRight" "FameAudition2"
 END
 
 CLONE DEED "Tap3" "FameAudition3"
-    SET INSTRUCTIONS "Balancez quelques phrases d'accroche adorables"
+    SET INSTRUCTIONS "Balancez quelques répliques adorables"
 END
 
 CLONE DEED "Rotate360" "FameAudition4"
@@ -62,7 +62,7 @@ CLONE DEED "Rotate360" "FameAudition4"
 END
 
 DEF TASK "FameAudition"
-    SET NAME "S'inscrire pour jouer l'adorable enfant acolyte"
+    SET NAME "S'inscrire pour jouer l'adorable petit acolyte"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -121,7 +121,7 @@ CLONE DEED "SwipeUp" "SneakFilmSet1"
 END
 
 CLONE DEED "Tap3" "SneakFilmSet2"
-    SET INSTRUCTIONS "Infiltrez-vous à travers les services d'artisanat"
+    SET INSTRUCTIONS "Faufilez-vous par le buffet de l'équipe"
 END
 
 CLONE DEED "Hold2" "SneakFilmSet3"
@@ -154,7 +154,7 @@ REM : ------------------------------------------
 
 REM : Call producer to ask for second audition
 CLONE DEED "PhoneID" "FameCallProducer1"
-    SET INSTRUCTIONS "Appelez Omnipresent Studios"
+    SET INSTRUCTIONS "Appelez les Studios Omniprésents"
     SET CONTENT_ID "OMNI"
 END
 
@@ -197,7 +197,7 @@ END
 
 REM : Show up at producer's hotel room in costume
 CLONE DEED "Nothing3" "FameShowUpHotel1"
-    SET INSTRUCTIONS "Vous êtes arrêté immédiatement"
+    SET INSTRUCTIONS "Vous vous faites arrêter sur-le-champ"
 END
 
 CLONE DEED "Nothing3" "FameShowUpHotel2"
@@ -301,7 +301,7 @@ END
 
 DEF TASK "FilmBigScene"
     SET NAME "Filmer la grande scène"
-    SET ASKER_NAME "Aidez l'enfant à filmer leur grande scène"
+    SET ASKER_NAME "Aidez l'enfant à filmer sa grande scène"
     SET HELPER_NAME "Filmez votre grande scène avec l'aide de <ASKER> "
     SET CAPTAIN "CHILDREN"
     SET PARTICIPANT "MATURE"
@@ -335,7 +335,7 @@ END
 
 REM : Sign autographs at the premiere
 CLONE DEED "ScrubXLong" "SignAutographs"
-    SET INSTRUCTIONS "Signez pour vos fans adorateurs"
+    SET INSTRUCTIONS "Signez pour vos fans en adoration"
 END
 
 DEF TASK "SignAutographs"

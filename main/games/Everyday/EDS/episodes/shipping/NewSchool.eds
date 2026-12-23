@@ -2,8 +2,8 @@ DEF EPISODE "NewSchool"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Assez cool pour l'école"
-    SET DESCRIPTION "Les Devils inscrivent les enfants dans la <font color='#AF0000'>nouvelle école de la ville</font>. Pourront-ils transformer cette Montessori en MONSTRESSORI ?"
-    SET SUCCESS_MESSAGE "D'après l'association des parents d'élèves, vous avez passé la journée et pouvez maintenant identifier les allégories dans la littérature. Ça, c'est une compétence commercialisable !"
+    SET DESCRIPTION "Les Devils inscrivent les enfants dans la <font color='#AF0000'>nouvelle école chic de la ville</font>. Réussiront-ils à transformer cette école Montessori en MONSTRESSORI ?"
+    SET SUCCESS_MESSAGE "D'après l'association des parents d'élèves, vous avez survécu à la journée et vous savez maintenant repérer une allégorie dans un roman. Voilà qui fait bien sur un CV !"
     SET FAILURE_MESSAGE "Tout le monde s'est ridiculisé et personne dans cette école ne l'oubliera jamais. Jamais !"
 
 
@@ -153,7 +153,7 @@ CLONE DEED "SwipeUp" "GiveApple2"
 END
 
 CLONE DEED "ScrubShort" "GiveApple3"
-    SET INSTRUCTIONS "Polissez la pomme sur votre chemise"
+    SET INSTRUCTIONS "Lustrez la pomme sur votre chemise"
 END
 
 CLONE DEED "Tap2" "GiveApple4"
@@ -264,7 +264,7 @@ CLONE DEED "SwipeUp" "ShamePE4"
 END
 
 CLONE DEED "SwipeDown" "ShamePE5"
-    SET INSTRUCTIONS "Glissez sur un échec et obtenez une brûlure de corde"
+    SET INSTRUCTIONS "Glissez et brûlez-vous les mains sur la corde"
 END
 
 DEF TASK "ShamePE"
@@ -327,7 +327,7 @@ END
 
 REM : Embarrass your kids while dropping them off
 CLONE DEED "Instructions4" "EmbarrassKids"
-    SET INSTRUCTIONS "Mettez vos enfants dans l'embarras en les déposant"
+    SET INSTRUCTIONS "Faites honte à vos enfants en les déposant"
 
     SET MECHANIC_0 "SWIPE_UP"
     SET INSTRUCTIONS_0 "Arrêtez-vous à l'école publique Georges Pompidou"
@@ -338,9 +338,9 @@ CLONE DEED "Instructions4" "EmbarrassKids"
 END
 
 DEF TASK "EmbarrassKids"
-    SET NAME "Mettre les enfants dans l'embarras en les déposant"
-    SET ASKER_NAME "Suppliez vos parents de ne pas vous mettre dans l'embarras"
-    SET HELPER_NAME "Mettez <ASKER> dans l'embarras en dehors de l'école"
+    SET NAME "Faire honte aux enfants en les déposant"
+    SET ASKER_NAME "Suppliez vos parents de ne pas vous faire honte"
+    SET HELPER_NAME "Faites honte à <ASKER> devant l'école"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "STORY"
@@ -366,7 +366,7 @@ CLONE DEED "Tap3" "ReminisceSchool3"
 END
 
 CLONE DEED "Hold3" "ReminisceSchool4"
-    SET INSTRUCTIONS "Fixez devant vous d'un air absent"
+    SET INSTRUCTIONS "Regardez dans le vide d'un air absent"
 END
 
 DEF TASK "ReminisceSchool"
@@ -394,8 +394,8 @@ END
 
 DEF TASK "NewSchoolGeographyHomework"
     SET NAME "Faire son devoir de géographie"
-    SET ASKER_NAME "Demandez de l'aide d'un parent pour votre devoir de géographie"
-    SET HELPER_NAME "Aidez <ASKER> avec leur devoir de géographie"
+    SET ASKER_NAME "Demandez de l'aide à un parent pour votre devoir de géographie"
+    SET HELPER_NAME "Aidez <ASKER> avec son devoir de géographie"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "TEENS"
     SET CATEGORY "STORY"

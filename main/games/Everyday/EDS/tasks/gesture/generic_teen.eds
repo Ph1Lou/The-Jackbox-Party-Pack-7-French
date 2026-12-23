@@ -1,15 +1,15 @@
 REM : Try Not To Pop Zit
 
 CLONE DEED "Tap3" "ZitStep1"
-    SET INSTRUCTIONS "Touchez le"
+    SET INSTRUCTIONS "Touchez-le"
 END
 
 CLONE DEED "ScrubMedium" "ZitStep2"
-    SET INSTRUCTIONS "Grattez le"
+    SET INSTRUCTIONS "Grattez-le"
 END
 
 CLONE DEED "Hold3" "ZitStep3"
-    SET INSTRUCTIONS "Whoops, ça saigne. Faites de la pression !"
+    SET INSTRUCTIONS "Oups, ça saigne. Appuyez dessus !"
 END
 
 DEF TASK "DontPopZit"
@@ -136,11 +136,11 @@ CLONE DEED "Hold3" "StandAround"
 END
 
 CLONE DEED "Hold3" "StandAround2"
-    SET INSTRUCTIONS "Tu as l'air tellement désintéressé en ce moment. Génial."
+    SET INSTRUCTIONS "Vous avez l'air tellement blasé. Génial."
 END
 
 DEF TASK "ExudeCool"
-    SET NAME "Etre cool"
+    SET NAME "Être cool"
     SET THEME "MISC"
     SET CAPTAIN "TEENS"
     SET CATEGORY "LOW"
@@ -188,15 +188,15 @@ END
 REM : Rewire the stereo speakers
 
 CLONE DEED "Tap2" "RewireSpeakers1"
-    SET INSTRUCTIONS "Tapez la boite à musique"
+    SET INSTRUCTIONS "Tapez sur la chaîne hi-fi"
 END
 
 CLONE DEED "SwipeRight" "RewireSpeakers2"
-    SET INSTRUCTIONS "Ouvrez la boite à musique"
+    SET INSTRUCTIONS "Ouvrez la chaîne hi-fi"
 END
 
 CLONE DEED "SwipeBase" "RewireSpeakers3"
-    SET INSTRUCTIONS "Chassez les étincelles"
+    SET INSTRUCTIONS "Écartez les étincelles"
     SET DIRECTION "LEFT,RIGHT"
 END
 
@@ -209,7 +209,7 @@ CLONE DEED "Nothing3" "RewireSpeakers5"
 END
 
 DEF TASK "RewireSpeakers"
-    SET NAME "Recabler les haut-parleurs stéréo"
+    SET NAME "Recâbler les haut-parleurs stéréo"
     SET CAPTAIN "TEENS"
     SET CATEGORY "LOW"
     SET THEME "RECREATION"
@@ -239,7 +239,7 @@ CLONE DEED "Hold2" "PartyThrowUp2"
 END
 
 CLONE DEED "QuickTap5" "PartyThrowUp3"
-    SET INSTRUCTIONS "Courrez vers la salle de bain !"
+    SET INSTRUCTIONS "Courez à la salle de bain !"
 END
 
 CLONE DEED "SwipeDown" "PartyThrowUp4"
@@ -281,7 +281,7 @@ CLONE DEED "SwipeDown" "FixVCR3"
 END
 
 CLONE DEED "Rotate360Counter" "FixVCR4"
-    SET INSTRUCTIONS "La bande magnétique est allée partout ! Rembobinez-la !"
+    SET INSTRUCTIONS "Il y a de la bande magnétique partout ! Rembobinez-la !"
 END
 
 DEF TASK "FixVCR"

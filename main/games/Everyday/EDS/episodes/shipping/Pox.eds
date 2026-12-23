@@ -1,10 +1,10 @@
 DEF EPISODE "Pox"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
-    SET NAME "Malade et fatigué"
-    SET DESCRIPTION "Tout le monde est <font color='#AF0000'>malade à la maison</font> avec la variole du démon, mais cela ne veut pas dire que les corvées s'arrêtent. La famille pourra-t-elle faire tourner la maison sans mettre sa santé à rude épreuve ?"
-    SET SUCCESS_MESSAGE "Nous avons été heureux d'apprendre le prompt rétablissement de votre famille. Travailler quand on est bien trop malade pour travailler est un aspect déconcertant mais essentiel de la culture humaine."
-    SET FAILURE_MESSAGE "Le médecin extrêmement séduisant que nous avons envoyé chez vous a diagnostiqué que votre famille était 'en phase terminale'. Les antibiotiques ne guériront pas ce qui vous empêche de travailler ensemble."
+    SET NAME "Malades et fatigués"
+    SET DESCRIPTION "Tout le monde est <font color='#AF0000'>cloué à la maison</font> par la variole démoniaque, mais les corvées n'attendent pas. La famille pourra-t-elle faire tourner la maison sans y laisser sa santé ?"
+    SET SUCCESS_MESSAGE "Nous sommes ravis d'apprendre le prompt rétablissement de votre famille. Travailler quand on est bien trop malade pour travailler est un aspect déroutant, mais essentiel, de la culture humaine."
+    SET FAILURE_MESSAGE "Le médecin terriblement séduisant que nous vous avons envoyé a diagnostiqué un score familial « nul en phase terminale ». Aucun antibiotique ne soignera ce qui vous empêche de travailler ensemble."
 
 
     REM : ------------------------------
@@ -137,7 +137,7 @@ CLONE DEED "DialogID" "TeenCancelPlans"
 END
 
 DEF TASK "TeenCancelPlans"
-    SET NAME "Envoyez un SMS à un ami pour annuler les projets du week-end"
+    SET NAME "Envoyer un SMS à un ami pour annuler les projets du week-end"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -199,7 +199,7 @@ END
 REM : Set up the humidifier
 CLONE DEED "Gizmos3" "Humidifier"
     SET INSTRUCTIONS "Installez l'humidificateur"
-    SET NAME "WetLung Humidifier"
+    SET NAME "Humidificateur PoumonMouillé"
 END
 
 DEF TASK "Humidifier"
@@ -225,7 +225,7 @@ END
 DEF TASK "TravelPharmacy"
     SET NAME "Aller à la pharmacie pour acheter des médicaments"
     SET ASKER_NAME "Faites-vous conduire à la pharmacie pour vous ravitailler en médicaments"
-    SET HELPER_NAME "Conduisez avec <ASKER> à la pharmacie pour acheter des médicaments"
+    SET HELPER_NAME "Conduisez <ASKER> à la pharmacie pour acheter des médicaments"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "STORY"

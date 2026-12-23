@@ -7,7 +7,7 @@ END
 DEF TASK "NeighborAtDoor"
     SET DURATION <5H>
     REM : TALKING TIMEOUT
-    SET NAME "Quelqu'un est a la porte"
+    SET NAME "Quelqu'un est à la porte"
     SET THEME "TALKING"
     SET CATEGORY "MEDIUM"
     
@@ -42,7 +42,7 @@ CLONE DEED "DialogBase" "VeganPizzaDialog"
 END
 
 CLONE DEED "PhoneBase" "PhoneVeganPizza"
-    SET INSTRUCTIONS "Appelez Pepper-Phonies Vegan Pizza"
+    SET INSTRUCTIONS "Appelez Pizza Végé'Teuf"
     SET CONTENT_ID "PEPPER-VEGAN"
 END
 
@@ -67,14 +67,14 @@ CLONE DEED "DialogBase" "FixFridgeDialog"
 END
 
 CLONE DEED "PhoneBase" "PhoneRepairShop"
-    SET INSTRUCTIONS "Appelez Quite-A-Repair"
+    SET INSTRUCTIONS "Appelez Répar'Plutôt Bien"
     SET CONTENT_ID "QUITE-A-REPA"
 END
 
 DEF TASK "FridgeRepair"
     SET DURATION <5H>
     REM : TALKING TIMEOUT
-    SET NAME "Appeler la boutique de réparation pour le réfrégirateur"
+    SET NAME "Appeler la boutique de réparation pour le réfrigérateur"
     SET THEME "TALKING"
     SET CATEGORY "HIGH"
     SET CAPTAIN "MATURE"
@@ -90,7 +90,7 @@ END
 
 REM : Fix the Wifi
 CLONE DEED "PhoneBase" "PhoneISP"
-    SET INSTRUCTIONS "Appelez BigBand Internet Service"
+    SET INSTRUCTIONS "Appelez le fournisseur internet BigBand"
     SET CONTENT_ID "BIGBAND_INTE"
 END
 
@@ -103,15 +103,15 @@ CLONE DEED "SwipeLeft" "Unplug"
 END
 
 CLONE DEED "SwipeRight" "PlugIn"
-    SET INSTRUCTIONS "Maintenant rebranchez le"
+    SET INSTRUCTIONS "Maintenant, rebranchez-le"
 END
 
 CLONE DEED "SwipeDown" "Works"
-    SET INSTRUCTIONS "Ca marche. Raccrochez"
+    SET INSTRUCTIONS "Ça marche. Raccrochez"
 END
 
 DEF TASK "FixWifi"
-    SET NAME "Reparer le Wifi"
+    SET NAME "Réparer le wifi"
     SET THEME "TALKING"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
@@ -208,7 +208,7 @@ END
 REM : Food Prank
 
 CLONE DEED "PhoneCategory" "FoodPrank1"
-    SET INSTRUCTIONS "Faites une farce en commandant de la nourriture pour les voisins."
+    SET INSTRUCTIONS "Faites une farce en commandant à manger pour les voisins."
     SET CATEGORY "FOOD"
 END
 
@@ -217,16 +217,16 @@ CLONE DEED "Nothing3" "ThinkPrank1"
 END
 
 CLONE DEED "PhoneCategory" "FoodPrank2"
-    SET INSTRUCTIONS "Faites une farce en commandant de la nourriture pour les voisins."
+    SET INSTRUCTIONS "Faites une farce en commandant à manger pour les voisins."
     SET CATEGORY "FOOD"
 END
 
 CLONE DEED "Nothing3" "ThinkPrank2"
-    SET INSTRUCTIONS "Juste un autre..."
+    SET INSTRUCTIONS "Allez, encore un..."
 END
 
 CLONE DEED "PhoneCategory" "FoodPrank3"
-    SET INSTRUCTIONS "Faites une farce en commandant de la nourriture pour les voisins."
+    SET INSTRUCTIONS "Faites une farce en commandant à manger pour les voisins."
     SET CATEGORY "FOOD"
 END
 
@@ -294,24 +294,24 @@ END
 REM : Order a cake
 
 CLONE DEED "PhoneBase" "OrderCake1"
-    SET INSTRUCTIONS "Appelez Caked n' Loaded"
+    SET INSTRUCTIONS "Appelez Gâteaux et Gâtés"
     SET CONTENT_ID "CAKED_N_LOAD"
 END
 
 CLONE DEED "Tap1" "OrderCake2"
-    SET INSTRUCTIONS "Commandez un gâteau Sans inscription"
+    SET INSTRUCTIONS "Commandez un gâteau 'sans inscription'"
 END
 
 CLONE DEED "Tap1" "OrderCake3"
-    SET INSTRUCTIONS "Clarifiez, qu'il devrait y avoir d'écrit 'Sans inscription'"
+    SET INSTRUCTIONS "Précisez qu'il faut écrire 'Sans inscription' dessus"
 END
 
 CLONE DEED "Nothing4" "OrderCake4"
-    SET INSTRUCTIONS "Parce que c'est une private joke"
+    SET INSTRUCTIONS "Parce que c'est une blague entre vous"
 END
 
 DEF TASK "OrderCake"
-    SET NAME "Commander un gateau"
+    SET NAME "Commander un gâteau"
     SET CAPTAIN "MATURE"
     SET CATEGORY "HIGH"
     SET THEME "TALKING"
@@ -332,28 +332,28 @@ END
 REM : Negotiate Cable Bundle
 
 CLONE DEED "PhoneBase" "CableBundle1"
-    SET INSTRUCTIONS "Appelez BigBand Internet Service"
+    SET INSTRUCTIONS "Appelez le fournisseur internet BigBand"
     SET CONTENT_ID "BIGBAND_INTE"
 END
 
 CLONE DEED "Nothing3" "CableBundle2"
-    SET INSTRUCTIONS "Vous êtes 1er dans la queue"
+    SET INSTRUCTIONS "Vous êtes 1er dans la file d'attente"
 END
 
 CLONE DEED "Nothing3" "CableBundle3"
-    SET INSTRUCTIONS "Vous êtes 3ème dans la queue"
+    SET INSTRUCTIONS "Vous êtes 3e dans la file d'attente"
 END
 
 CLONE DEED "Nothing3" "CableBundle4"
-    SET INSTRUCTIONS "Vous êtes presque dans la queue"
+    SET INSTRUCTIONS "Vous êtes presque dans la file d'attente"
 END
 
 CLONE DEED "Tap1" "CableBundle5"
-    SET INSTRUCTIONS "Choisissez le bundle premium"
+    SET INSTRUCTIONS "Choisissez le bouquet premium"
 END
 
 DEF TASK "CableBundle"
-    SET NAME "Negocier le prix des chaines télé"
+    SET NAME "Négocier le prix des chaînes télé"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "HIGH"
     SET THEME "RECREATION"
@@ -376,7 +376,7 @@ END
 REM : Cancel dinner plans
 
 CLONE DEED "SwipeUp" "CancelDinner1"
-    SET INSTRUCTIONS "Uh oh, c'est ce soir ? Vérifiez votre calendrier"
+    SET INSTRUCTIONS "Oh oh, c'est ce soir ? Vérifiez votre calendrier"
 END
 
 CLONE DEED "Nothing4" "CancelDinner2"
@@ -384,12 +384,12 @@ CLONE DEED "Nothing4" "CancelDinner2"
 END
 
 CLONE DEED "PhoneCategory" "CancelDinner3"
-    SET INSTRUCTIONS "Appelez vos voisins pour annuler le diner à la dernière minute"
+    SET INSTRUCTIONS "Appelez vos voisins pour annuler le dîner à la dernière minute"
     SET CATEGORY "RESIDENCE"
 END
 
 DEF TASK "CancelDinner"
-    SET NAME "Annuler le diner"
+    SET NAME "Annuler le dîner"
     SET CAPTAIN "MATURE"
     SET CATEGORY "HIGH"
     SET THEME "GUESTS"
@@ -420,12 +420,12 @@ CLONE DEED "SwipeLeft" "AnimalControl3"
 END
 
 CLONE DEED "PhoneBase" "AnimalControl4"
-    SET INSTRUCTIONS "Appelez Animal Control, le plus vite possible !!!"
+    SET INSTRUCTIONS "Appelez la fourrière, le plus vite possible !!!"
     SET CATEGORY "ANIMALCONTROL"
 END
 
 DEF TASK "AnimalControl"
-    SET NAME "Opossum en colère ! Appelez le contrôle des animaux !"
+    SET NAME "Opossum en colère ! Appeler la fourrière !"
     SET CAPTAIN "MATURE"
     SET CATEGORY "HIGH"
     SET THEME "YARD_WORK"
@@ -478,7 +478,7 @@ END
 REM : Make restaurant reservation
 
 CLONE DEED "Hold2" "RestaurantReservation1"
-    SET INSTRUCTIONS "Hm, où devrons nous manger ?"
+    SET INSTRUCTIONS "Hm, où est-ce qu'on mange ?"
 END
 
 CLONE DEED "PhoneCategory" "RestaurantReservation2"
@@ -515,7 +515,7 @@ CLONE DEED "DialogBase" "AnswerPhone"
 END
 
 DEF TASK "AnswerPhone"
-    SET NAME "Le telephone sonne"
+    SET NAME "Le téléphone sonne"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "TALKING"
@@ -551,7 +551,7 @@ CLONE DEED "DialogID" "AddCableChannel"
 END
 
 DEF TASK "AddCableChannel"
-    SET NAME "Appeler Cable Co pour acheter un bouquet tele"
+    SET NAME "Appeler Cable Co pour acheter un bouquet télé"
     SET CAPTAIN "MATURE"
     SET CATEGORY "MEDIUM"
     SET THEME "TALKING"
@@ -564,12 +564,12 @@ END
 
 REM : Pretend action figures are talking
 CLONE DEED "DialogID" "ActionFigures"
-    SET INSTRUCTIONS "Prétendez que les figurines parlent"
+    SET INSTRUCTIONS "Faites parler les figurines"
     SET CONTENT_ID "ACTION_FIGURES"
 END
 
 DEF TASK "ActionFigures"
-    SET NAME "Prétendre que les figurines parlent"
+    SET NAME "Faire parler les figurines"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "MEDIUM"
     SET THEME "TALKING"
@@ -582,12 +582,12 @@ END
 
 REM : Get invited to classmate's birthday
 CLONE DEED "DialogID" "BirthdayInvite"
-    SET INSTRUCTIONS "Jouez la cool"
+    SET INSTRUCTIONS "Jouez-la cool"
     SET CONTENT_ID "BIRTHDAY_INVITE"
 END
 
 DEF TASK "BirthdayInvite"
-    SET NAME "Se faire inviter à un anniversaire d'un camarade de classe"
+    SET NAME "Se faire inviter à l'anniversaire d'un camarade de classe"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "MEDIUM"
     SET THEME "TALKING"

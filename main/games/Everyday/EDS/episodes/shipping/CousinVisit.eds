@@ -2,9 +2,9 @@ DEF EPISODE "CousinVisit"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Cousin du malin"
-    SET DESCRIPTION "Votre <font color='#AF0000'>Cousin Rompo</font> nous a écrit pour nous dire qu'il voulait vous rendre visite. Il a même proposé de vous aider dans vos tâches quotidiennes ! Je suis sûr que les rumeurs selon lesquelles il serait un trouble-fête précoce sont infondées."
-    SET SUCCESS_MESSAGE "Rompo s'est bien amusé ! Il nous a été dit que votre maison était un endroit idéal pour les monstres et les démons en visite. Préparez votre chambre d'amis, car plusieurs esprits malins ont besoin d'un endroit où dormir. Littéralement."
-    SET FAILURE_MESSAGE "Cousin Rompo était un peu maladroit, et nous avons le regret de dire que vous avez échoué. La prochaine fois qu'un cryptique visite la ville, nous vous suggérons de passer plus de temps à répondre à leurs habitudes uniques et moins de temps à prendre des photos floues d'eux pour l'album."
+    SET DESCRIPTION "Votre <font color='#AF0000'>cousin Rompo</font> nous a écrit pour nous dire qu'il voulait vous rendre visite. Il a même proposé de vous aider dans vos tâches quotidiennes ! Je suis sûr que les rumeurs qui en font un fauteur de troubles précoce sont totalement infondées."
+    SET SUCCESS_MESSAGE "Rompo s'est bien amusé ! À ce qu'il paraît, votre maison est idéale pour les monstres et les démons de passage. Alors préparez la chambre d'amis, car plusieurs esprits farceurs cherchent un endroit où s'écraser. Littéralement."
+    SET FAILURE_MESSAGE "Le séjour du cousin Rompo a été monstrueusement raté, et nous avons le regret de dire que c'est votre faute. La prochaine fois qu'une créature légendaire vous rend visite, passez plus de temps à respecter ses petites habitudes, et moins à la prendre en photo floue pour l'album."
 
 
     REM : ------------------------------
@@ -190,7 +190,7 @@ END
 REM : Run kitchen floor cleaner
 CLONE DEED "Gizmos3" "FloorCleaner"
     SET INSTRUCTIONS "Nettoyez le sol de la cuisine"
-    SET NAME "Floor Cleaner"
+    SET NAME "Nettoyeur de sol"
 END
 
 DEF TASK "FloorCleaner"

@@ -1,13 +1,13 @@
 MAIN(Voisin): Bonjour, je n'ai pas eu mes lettres aujourd'hui. Vous les avez ?
 -YES-> Oui, juste ici !
--NO-> Non, j'ai déteste les actualités
+-NO-> Non, je déteste les actualités
 -PAPERBOY-> Ces facteurs ne sont pas très forts !
 -STOLEPAPER-> VOUS avez volé MES lettres !
 
 YES(Voisin): Oh merci !
--SUCCESS-> Bien. Ils n'étaient pas du tout suspects...
+-SUCCESS-> Bon. Personne ne se doute de rien...
 
-NO(Voisin): Alors qu'est ce que c'est que ça ?
+NO(Voisin): Alors qu'est-ce que c'est que ça ?
 -SUCCESS-> Mon chapeau avec un journal plié m'a trahi
 
 PAPERBOY(Voisin): Je les déteste aussi !

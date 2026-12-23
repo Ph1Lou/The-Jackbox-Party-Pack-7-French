@@ -1,11 +1,11 @@
 MAIN(Riley): Salut, je suis Riley.
 -COMEIN-> Entrez, s'il vous plaît !
--DISH-> Vous avez apporté un plat à faire passer, non ?
--DONTSEE-> Je ne vois pas le charme.
+-DISH-> Vous avez apporté un plat à partager, non ?
+-DONTSEE-> Je ne vois pas ce qu'on vous trouve.
 
 COMEIN(Riley): Vous avez une si belle maison!
--THANKS-> Merci, c'était fourni par des démons!
--THANKS-> Descendez d'un cran, Riley.
+-THANKS-> Merci, elle est fournie par des démons !
+-THANKS-> On se calme, Riley.
 
 THANKS(Riley): Je suis extrêmement nerveux.
 -SUCCESS-> C'est agréable de se sentir supérieur à un adolescent pour une fois.

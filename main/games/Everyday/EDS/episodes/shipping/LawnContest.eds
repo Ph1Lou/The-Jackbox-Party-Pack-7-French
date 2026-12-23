@@ -2,9 +2,9 @@ DEF EPISODE "LawnContest"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Tout le beau monde"
-    SET DESCRIPTION "C'est l'heure du <font color='#AF0000'>concours de pelouse</font> annuel du quartier. Qui gagnera de l'estime pour son jardin étoilé, et qui sera jeté avec les blettes gâchées ?"
-    SET SUCCESS_MESSAGE "Malgré quelques blessures résiduelles de la vigne, la pelouse est superbe. Nous sommes heureux d'annoncer que vous avez gagné le concours et le respect de vos pairs humains !"
-    SET FAILURE_MESSAGE "Selon l'imagerie satellite, votre jardin envahi par la végétation a pris le contrôle de toute la propriété. Impressionnant pour les biologistes, mais pas pour les juges du concours."
+    SET DESCRIPTION "C'est l'heure du grand <font color='#AF0000'>concours annuel de pelouses</font> du quartier. Qui sera couronné pour son beau gazon, et qui finira sur le compost avec les vieux potirons ?"
+    SET SUCCESS_MESSAGE "Malgré quelques bleus laissés par les lianes, la pelouse est superbe. Nous avons le plaisir de vous annoncer que vous avez gagné le concours, ainsi que le respect réticent de vos semblables humains !"
+    SET FAILURE_MESSAGE "D'après les images satellite, votre jardin en friche a englouti toute la propriété. Impressionnant pour des biologistes, mais pas pour les juges du concours."
 
 
     REM : ------------------------------
@@ -66,7 +66,7 @@ END
 REM : Soup up the lawn mower
 CLONE DEED "Gizmos3" "SoupUpMower"
     SET INSTRUCTIONS "Démarrez la tondeuse"
-    SET NAME "John Doe Lawnmower"
+    SET NAME "Tondeuse Jean Dupont"
 END
 
 DEF TASK "SoupUpMower"
@@ -179,7 +179,7 @@ DEF TASK "BuyMulch"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET ASKER_NAME "Accompagnez un parent en ville pour acheter du paillis"
-    SET HELPER_NAME "Conduisez avec <ASKER> an ville pour acheter du paillis"
+    SET HELPER_NAME "Allez en ville avec <ASKER> pour acheter du paillis"
     SET CATEGORY "STORY"
     SET THEME "STORY"
     SET DURATION <8H>
@@ -227,7 +227,7 @@ CLONE DEED "Tap3" "BuildKissingBench2"
 END
 
 CLONE DEED "Rotate1080" "BuildKissingBench3"
-    SET INSTRUCTIONS "Slather on paint"
+    SET INSTRUCTIONS "Étalez la peinture"
 END
 
 CLONE DEED "Nothing2" "BuildKissingBench4"
@@ -258,7 +258,7 @@ CLONE DEED "Hold2" "WaterLawn1"
 END
 
 CLONE DEED "Nothing3" "WaterLawn2"
-    SET INSTRUCTIONS "Réalisez que vous avez dépassé les bornes"
+    SET INSTRUCTIONS "Réalisez que vous y êtes allé trop fort"
 END
 
 CLONE DEED "Tap3" "WaterLawn3"
@@ -266,7 +266,7 @@ CLONE DEED "Tap3" "WaterLawn3"
 END
 
 DEF TASK "WaterLawn"
-    SET NAME "Water the lawn"
+    SET NAME "Arroser la pelouse"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -283,19 +283,19 @@ END
 
 REM : Chill out in the rock garden
 CLONE DEED "Nothing2" "RockGarden1"
-    SET INSTRUCTIONS "Lay on the grass"
+    SET INSTRUCTIONS "Allongez-vous dans l'herbe"
 END
 
 CLONE DEED "Nothing3" "RockGarden2"
-    SET INSTRUCTIONS "Let the sun wash over you"
+    SET INSTRUCTIONS "Laissez le soleil vous réchauffer"
 END
 
 CLONE DEED "ScrubShort" "RockGarden3"
-    SET INSTRUCTIONS "Scratch all your fresh bug bites"
+    SET INSTRUCTIONS "Grattez toutes vos piqûres d'insectes toutes fraîches"
 END
 
 DEF TASK "RockGarden"
-    SET NAME "Chill out in the rock garden"
+    SET NAME "Se détendre dans le jardin de rocaille"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -312,11 +312,11 @@ END
 
 REM : One of the exotic flowers has mutated!
 CLONE DEED "TapAll" "MutantFlower"
-    SET INSTRUCTIONS "It's attacking! Beat it back!"
+    SET INSTRUCTIONS "Elle attaque ! Repoussez-la !"
 END
 
 DEF TASK "MutantFlower"
-    SET NAME "One of the exotic flowers has mutated!"
+    SET NAME "Une des fleurs exotiques a muté !"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

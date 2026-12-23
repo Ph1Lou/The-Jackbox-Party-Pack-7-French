@@ -2,9 +2,9 @@ DEF EPISODE "BeachDay"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Serviette de plage Belzébuth"
-    SET DESCRIPTION "La climatisation est en panne et la famille est à 4000 km de la côte la plus proche. Ils décident donc de se faire une <font color='#AF0000'>journée plage à la maison</font>. Pourront-ils rester à l'heure de l'île tout en accomplissant les tâches ménagères ?"
-    SET SUCCESS_MESSAGE "Levez les palmes, démons ! On a entendu une rumeur selon laquelle vous avez réussi à passer la journée avec un bronzage uniforme et une ambiance détendue. Vous avez même inspiré vos voisins à créer leurs propres écosystèmes à la maison. Ne manquez pas la forêt de feuillus dans la cuisine de Margaret !"
-    SET FAILURE_MESSAGE "Mauvaise nouvelle : certaines personnes ne sont pas prêtes à assumer la responsabilité de 'trouver leur plage'. Il est temps de soigner ces coups de soleil, et de s'occuper de cette infestation de rats mangeurs de crabes."
+    SET DESCRIPTION "La clim est en panne et la famille est à 6 000 kilomètres de la côte la plus proche. Elle décide donc de se faire une <font color='#AF0000'>journée plage à la maison</font>. Pourra-t-elle vivre au rythme des îles sans négliger les corvées ?"
+    SET SUCCESS_MESSAGE "Haut les palmes, démons ! Le bruit court que vous avez passé la journée au calme, avec un bronzage bien uniforme. Vous avez même inspiré vos voisins, qui créent leur propre écosystème à domicile. Ne manquez pas la forêt de feuillus dans la cuisine de Margaret !"
+    SET FAILURE_MESSAGE "Mauvaise nouvelle : tout le monde n'est pas prêt à gérer sa propre plage. Il est temps de soigner ces coups de soleil, et de vous occuper de cette invasion de rats-crabes."
 
 
     REM : ------------------------------
@@ -154,7 +154,7 @@ CLONE DEED "Nothing4" "PourSand"
 END
 
 DEF TASK "PourSand"
-    SET NAME "Remplir entièrement la pièce familiale de sable"
+    SET NAME "Remplir le salon de sable"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -214,7 +214,7 @@ CLONE DEED "Tap3" "TropicalBeverage1"
 END
 
 CLONE DEED "Hold3" "TropicalBeverage2"
-    SET INSTRUCTIONS "Mixez!"
+    SET INSTRUCTIONS "Mixez !"
 END
 
 CLONE DEED "QuickTap5" "TropicalBeverage3"

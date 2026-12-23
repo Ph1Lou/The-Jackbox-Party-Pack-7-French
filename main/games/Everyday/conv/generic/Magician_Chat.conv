@@ -1,7 +1,7 @@
-Main(Magicien): Bonjour, je suis un magicien voyageur. Choisissez une carte !
+MAIN(Magicien): Bonjour, je suis un magicien voyageur. Choisissez une carte !
 -YES-> Oui, j'adore choisir des choses
 -NO-> Non merci, ma vie est déjà assez magique comme ça.
--REVERSE-> Oui, mais en premier je vais sortir quelque chose de mon chapeau...
+-REVERSE-> Oui, mais d'abord je vais sortir quelque chose de mon chapeau...
 -NOTSURE-> Je ne sais pas...
 
 
@@ -13,10 +13,10 @@ NO(Magicien): Vous avez raison, je devrais retourner à mon travail à la banque
 -SUCCESS-> Un succès pour l'équilibre financier
 
 
-REVERSE(Magicien): C'était magnifique !! Vous pouvez m'apprendre ? Je l'apprécierai énormément !
+REVERSE(Magicien): C'était magnifique !! Vous pouvez m'apprendre ? Ça me ferait tellement plaisir !
 -FAILURE-> Maintenant je suis bloqué à faire des leçons de magie
 
 
-NOTSURE(Magicien): Et si je vous donne 10€ ?
--SUCCESS-> Mon attention ne peut pas être acheté. Au revoir.
--YES-> 10€ ? Oui !
+NOTSURE(Magicien): Et si je vous donne 10 € ?
+-SUCCESS-> Mon attention n'est pas à vendre. Au revoir.
+-YES-> 10 € ? Oui !

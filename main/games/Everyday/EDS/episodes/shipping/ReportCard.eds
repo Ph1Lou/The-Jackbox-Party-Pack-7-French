@@ -2,9 +2,9 @@ DEF EPISODE "ReportCard"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Réussir/Échouer"
-    SET DESCRIPTION "<font color='#AF0000'>Les bulletins de notes</font> sont dans le courrier. Certains sont bons. D'autres sont mauvais. La famille pourra-t-elle survivre à ces aléas scolaires ?"
-    SET SUCCESS_MESSAGE "Les bonnes notes étaient récompensées, les mauvaises étaient corrigées, et tous les Devils obtiennent un 'A' en 'Dynamique familiale adéquate'. Mais aussi une vraie note en lettre."
-    SET FAILURE_MESSAGE "La famille a échoué, et devra répéter ces interactions sociales cet été. Vous pouvez commencer par écrire 100 fois 'J'ai échoué à un jeu familial' sur le tableau noir le plus proche."
+    SET DESCRIPTION "<font color='#AF0000'>Les bulletins de notes</font> sont arrivés par la poste. Certains sont bons. D'autres sont mauvais. La famille survivra-t-elle à ces hauts et ces bas scolaires ?"
+    SET SUCCESS_MESSAGE "Les bonnes notes ont été récompensées, les mauvaises ont été recadrées, et tous les Devils obtiennent un A comme « Ambiance familiale acceptable ». Mais aussi une vraie note."
+    SET FAILURE_MESSAGE "La famille a échoué, et devra passer l'été en cours de rattrapage d'interactions sociales. Commencez par écrire 100 fois « J'ai raté un jeu de société » sur le tableau noir le plus proche."
 
 
     REM : ------------------------------
@@ -171,7 +171,7 @@ END
 
 REM : Redeem good grades for pizza
 CLONE DEED "TravelID" "TravelPizzaRedeem"
-    SET INSTRUCTIONS "Conduisez à Pizza Fun Time"
+    SET INSTRUCTIONS "Conduisez à Pizza Récré"
     SET CONTENT_ID "PIZZA_FUN_TI"
 END
 
@@ -311,7 +311,7 @@ CLONE DEED "Nothing4" "EduGame"
 END
 
 DEF TASK "EduGame"
-    SET NAME "Jouez à un jeu de société éducatif en famille"
+    SET NAME "Jouer à un jeu de société éducatif en famille"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

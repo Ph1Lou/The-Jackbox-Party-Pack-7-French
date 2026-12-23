@@ -1,4 +1,4 @@
-MAIN(Président du club de jogging): Bonjour ! Je suis le président du club de jogging, est ce que vous voulez vous joindre à nous ce matin ? 
+MAIN(Président du club de jogging): Bonjour ! Je suis le président du club de jogging, vous voulez vous joindre à nous ce matin ? 
 -POLITENO-> Non merci, j'ai déjà fait du jogging une fois dans l'année.
 -RUDENO-> Marchez ou courez mais ne faites pas les deux !
 -JOGYES-> J'ai toujours eu envie de sortir ce vieux jogging...
@@ -6,14 +6,14 @@ MAIN(Président du club de jogging): Bonjour ! Je suis le président du club de 
 
 
 POLITENO(Président du club de jogging): C'est génial, une fois dans l'année c'est déjà beaucoup !
--SUCCESS-> Mentir est la manière la plus simple de faire du jogging
+-SUCCESS-> Mentir, c'est la façon la plus simple de faire du jogging
 
 
 RUDENO(Président du club de jogging): Vous allez venir faire du jogging avec nous ! On va vérifier tous les jours jusqu'à ce que vous nous rejoigniez.
 -SUCCESS-> Il est temps de déménager.
 
 
-JOGYES(Président du club de jogging): MAINTENANT on parle ! Allons-y !
+JOGYES(Président du club de jogging): Ah, VOILÀ qui est parlé ! Allons-y !
 -SUCCESS-> Vous êtes un rêve en satin
 
 NOTHANKS(Président du club de jogging): Je ne suis pas un étranger en sueur, je suis un ami en sueur ! 

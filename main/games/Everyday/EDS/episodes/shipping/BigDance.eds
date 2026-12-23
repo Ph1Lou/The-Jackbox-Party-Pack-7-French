@@ -2,9 +2,9 @@ DEF EPISODE "BigDance"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Bal nécessaire"
-    SET DESCRIPTION "C'est l'heure de la <font color='#AF0000'>Danse Printanière</font>! Soyez présent ou restez à l'écart pour le reste de votre carrière au lycée."
-    SET SUCCESS_MESSAGE "Joli travail sur ce numéro de claquettes. La danse était tout ce qu'une danse est censée être : sûre, maladroite, un peu malicieuse, et surtout, pleine de sueur."
-    SET FAILURE_MESSAGE "Nous n'avons pas vu un événement se dérouler aussi mal depuis le Masque de la Mort Rouge. Nous espérons que vous avez apprécié votre retour en voiture en silence, car personne ne signera vos almanachs pour la prochaine décennie."
+    SET DESCRIPTION "C'est l'heure du <font color='#AF0000'>bal de printemps</font> ! Venez, ou soyez rejetés jusqu'à la fin du lycée."
+    SET SUCCESS_MESSAGE "Félicitations, vous avez mis le feu à la piste. Ce bal avait tout ce qu'un bal doit avoir : de la prudence, du malaise, un brin de malice et, surtout, beaucoup de sueur."
+    SET FAILURE_MESSAGE "Nous n'avions pas vu une soirée tourner aussi mal depuis le Masque de la Mort rouge. Nous espérons que vous avez apprécié le trajet du retour en silence, parce que plus personne ne vous adressera la parole au lycée pendant dix ans."
 
 
     REM : ------------------------------
@@ -64,7 +64,7 @@ CLONE DEED "Nothing2" "AdmireArch"
 END
 
 DEF TASK "PickOutBalloons"
-    SET NAME "Prendre des ballons pour le bal"
+    SET NAME "Gonfler des ballons pour le bal"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -84,7 +84,7 @@ END
 REM : Ask someone to dance
 
 CLONE DEED "DialogID" "AskDateDance"
-    SET INSTRUCTIONS "Obtenez un rendez-vous !"
+    SET INSTRUCTIONS "Décrochez un rendez-vous !"
     SET CONTENT_ID "BIGDANCE_GETDATE"
 END
 
@@ -102,7 +102,7 @@ END
 
 REM : Chaperone supplies
 CLONE DEED "PhoneID" "CallChaperoneStore"
-    SET INSTRUCTIONS "Appelez 'Chaperone supply store'"
+    SET INSTRUCTIONS "Appelez Chap-Pier-Un, la boutique du chaperon"
     SET CONTENT_ID "CHAP_PIER"
 END
 
@@ -238,13 +238,13 @@ END
 
 REM : Gather corsage
 CLONE DEED "GatherBase" "GatherCorsage"
-    SET INSTRUCTIONS "Rassemblez les ingrédients pour le corsage"
+    SET INSTRUCTIONS "Rassemblez de quoi faire un bracelet de fleurs"
     SET CONTENT_ID "PROM_CORSAGE"
 END
 
 DEF TASK "GatherCorsage"
     SET DURATION <3H>
-    SET NAME "Rassembler des éléments pour un corsage"
+    SET NAME "Rassembler de quoi faire un bracelet de fleurs"
     SET CATEGORY "STORY"
     SET THEME "STORY"
     SET CAPTAINLESS_BEHAVIOR "KICK_ALL"
@@ -263,11 +263,11 @@ CLONE DEED "SwipeUp" "ReadTut"
 END
 
 CLONE DEED "Rotate180" "InspectFlower"
-    SET INSTRUCTIONS "Contrôlez la fleur parfaite"
+    SET INSTRUCTIONS "Trouvez la fleur parfaite"
 END
 
 CLONE DEED "SwipeBase" "BabyBreath"
-    SET INSTRUCTIONS "Maintenant, un peu de gysophiles..."
+    SET INSTRUCTIONS "Maintenant, un peu de gypsophile..."
     SET DIRECTION "LEFT,RIGHT"
 END
 
@@ -276,7 +276,7 @@ CLONE DEED "Hold1" "Dashing"
 END
 
 DEF TASK "ArrangeCorsage"
-    SET NAME "Arranger votre propre corsage"
+    SET NAME "Composer votre propre bracelet de fleurs"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -296,14 +296,14 @@ END
 
 REM : Pick up date
 CLONE DEED "TravelCategory" "PickUpDate"
-    SET INSTRUCTIONS "Prenez votre rendez-vous"
+    SET INSTRUCTIONS "Passez prendre votre cavalier ou cavalière"
     SET CATEGORY "RESIDENCE"
 END
 
 DEF TASK "PickUpDate"
-    SET NAME "Conduire pour aller chercher le rendez-vous"
-    SET ASKER_NAME "Faites-vous conduire pour aller chercher votre rendez-vous"
-    SET HELPER_NAME "Conduisez <ASKER> pour chercher le rendez-vous"
+    SET NAME "Aller chercher votre cavalier ou cavalière"
+    SET ASKER_NAME "Faites-vous conduire pour aller chercher votre cavalier ou cavalière"
+    SET HELPER_NAME "Conduisez <ASKER> chercher son cavalier ou sa cavalière"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "TEENS"
     SET CATEGORY "STORY"
@@ -389,7 +389,7 @@ END
 REM : ----------------------------------------
 
 CLONE DEED "SwipeBase" "ShakeStink"
-    SET INSTRUCTIONS "Secouez la bombe puante"
+    SET INSTRUCTIONS "Secouez la boule puante"
     SET DIRECTION "UP,DOWN"
 END
 
@@ -406,7 +406,7 @@ CLONE DEED "Tap3" "CheeseIt"
 END
 
 DEF TASK "StinkBomb"
-    SET NAME "Faire une blague à la bombe puante"
+    SET NAME "Faire une farce à la boule puante"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -427,13 +427,13 @@ END
 
 REM : Defuse stink bomb
 CLONE DEED "Gizmos3" "DefuseStinkBomb"
-    SET INSTRUCTIONS "Désamorcez la blague de la bombe puante"
+    SET INSTRUCTIONS "Désamorcez la boule puante"
 END
 
 DEF TASK "DefuseStinkBomb"
-    SET NAME "Désamorcer la blague de la bombe puante"
-    SET ASKER_NAME "Obtenez de l'aide pour désamorcer la bombe puante"
-    SET HELPER_NAME "Aidez <ASKER> à désamorcer la bombe puante"
+    SET NAME "Désamorcer la boule puante"
+    SET ASKER_NAME "Obtenez de l'aide pour désamorcer la boule puante"
+    SET HELPER_NAME "Aidez <ASKER> à désamorcer la boule puante"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "STORY"
@@ -495,11 +495,11 @@ CLONE DEED "Tap3" "LipsFire"
 END
 
 CLONE DEED "Nothing3" "BracesLocked"
-    SET INSTRUCTIONS "Les bagues sont bloquées ! Appelez l'infirmière !"
+    SET INSTRUCTIONS "Vos appareils dentaires sont coincés ! Appelez l'infirmière !"
 END
 
 DEF TASK "SmoochTime"
-    SET NAME "Go in for the smooch"
+    SET NAME "Tenter le bisou"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"

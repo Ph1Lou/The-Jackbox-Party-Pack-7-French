@@ -1,10 +1,10 @@
 DEF EPISODE "Mystery"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
-    SET NAME "Le cas de la banlieue hantée"
-    SET DESCRIPTION "Le quartier est en suspens après de multiples rapports faisant état <font color='#AF0000'>d'un vieux capitaine de mer fantômatique</font> hantant les rues la nuit. C'est à la famille de <font color='#AF0000'>résoudre ce mystère</font>. Surtout parce que personne d'autre ne veut le faire."
-    SET SUCCESS_MESSAGE "Nous sommes heureux de lire que vous avez mis fin au règne de terreur du faux fantôme. Le monde humain a un vieil homme grincheux de moins à gérer."
-    SET FAILURE_MESSAGE "On n'avait pas vu une fin aussi insatisfaisante à un mystère depuis la dernière saison de Paradise Lost. Nous avons spécifiquement demandé si vous vouliez le Cerbère parlant qui résout les crimes, mais non, vous deviez avoir un chat."
+    SET NAME "L'affaire de la banlieue hantée"
+    SET DESCRIPTION "Le quartier est sur les dents : plusieurs témoins ont vu le fantôme d'un vieux capitaine hanter les rues la nuit. C'est à la famille de <font color='#AF0000'>résoudre ce mystère</font>. Surtout parce que personne d'autre n'en a envie."
+    SET SUCCESS_MESSAGE "Nous sommes ravis d'apprendre que vous avez mis fin au règne de terreur du faux fantôme. Ça fait un vieux grincheux de moins à supporter pour les humains."
+    SET FAILURE_MESSAGE "Nous n'avions pas vu une enquête finir aussi mal depuis la dernière saison de Paradise Lost. Nous vous avions pourtant proposé un Cerbère parlant qui résout des crimes, mais non, il vous fallait un chat."
 
 
     REM : ------------------------------
@@ -83,7 +83,7 @@ END
 REM : Set up ghost hutner equipment
 CLONE DEED "Gizmos3" "GhostHunterEquip"
     SET INSTRUCTIONS "Mettez en place l'équipement"
-    SET NAME "Spectral Locator"
+    SET NAME "Localisateur spectral"
 END
 
 DEF TASK "GhostHunterEquip"
@@ -183,7 +183,7 @@ END
 
 REM : Get into wacky chase with the ghost
 CLONE DEED "TapAll" "WackyGhostChase"
-    SET INSTRUCTIONS "Les pieds ne nous font pas défaut maintenant !"
+    SET INSTRUCTIONS "À toutes jambes !"
 END
 
 DEF TASK "WackyGhostChase"

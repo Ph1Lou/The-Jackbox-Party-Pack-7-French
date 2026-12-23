@@ -2,9 +2,9 @@ DEF EPISODE "SkipDay"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Faire le mur"
-    SET DESCRIPTION "Après deux longs mois, tous les membres de la famille décident d'avoir leur propre petit <font color='#AF0000'>skip day</font>. Pour une fois dans leur vie, pourront-ils profiter d'un moment d'intimité ?"
-    SET SUCCESS_MESSAGE "Nos petits oiseaux nous ont dit que vous sembliez reposé, détendu et avez récupéré le lendemain de vos mystérieuses 'maladies'. NOUS NE SOMMES certainement pas soupçonneux de ceci."
-    SET FAILURE_MESSAGE "Bien tenté, ex-las. Non seulement vous avez été pris en flagrant délit de fuite de vos responsabilités, mais vous avez été malade pour de bon à cause du stress."
+    SET DESCRIPTION "Ces derniers mois ont été longs, alors chaque membre de la famille décide de <font color='#AF0000'>sécher la journée</font> dans son coin. Pourront-ils, pour une fois dans leur vie, profiter d'un seul moment d'intimité ?"
+    SET SUCCESS_MESSAGE "Mon petit doigt m'a dit que vous aviez l'air reposés, détendus et requinqués au lendemain de vos mystérieuses « maladies ». Loin de NOUS l'idée de vous soupçonner."
+    SET FAILURE_MESSAGE "Bien joué, les génies. Non seulement on vous a surpris en train de fuir vos responsabilités, mais en plus, le stress vous a rendus malades pour de VRAI."
 
 
     REM : ------------------------------
@@ -101,11 +101,11 @@ END
 
 REM : Make dummy
 CLONE DEED "Tap3" "SkipDummy1"
-    SET INSTRUCTIONS "Trouvez la bonne taille de balle"
+    SET INSTRUCTIONS "Trouvez une balle de la bonne taille"
 END
 
 CLONE DEED "SwipeDown" "SkipDummy2"
-    SET INSTRUCTIONS "Remplissez vos vêtements"
+    SET INSTRUCTIONS "Rembourrez vos vêtements"
 END
 
 CLONE DEED "SwipeRight" "SkipDummy3"
@@ -174,7 +174,7 @@ END
 REM : Build a cardboard particle collider
 CLONE DEED "Gizmos6" "BuildCard"
     SET INSTRUCTIONS "Construisez un collisionneur de particules en carton"
-    SET NAME "Particle Collider"
+    SET NAME "Collisionneur de particules"
 END
 
 DEF TASK "BuildCard"
@@ -230,7 +230,7 @@ CLONE DEED "DialogID" "DialogSkipSchool"
 END
 
 DEF TASK "DialogSkipSchool"
-    SET NAME "Répondre à l'appel de l'école"
+    SET NAME "Répondre au coup de fil de l'école"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -259,7 +259,7 @@ CLONE DEED "Hold3" "ColliderFuel4"
 END
 
 DEF TASK "ColliderFuel"
-    SET NAME "Fabriquer du combustible pour le collisionneur de votre jardin"
+    SET NAME "Fabriquer du carburant pour le collisionneur de votre jardin"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"

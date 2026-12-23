@@ -1,6 +1,6 @@
 REM : Find Marble
 CLONE DEED "FindBase" "FindMarble"
-    SET INSTRUCTIONS "Find marble"
+    SET INSTRUCTIONS "Trouvez la bille"
     SET CATEGORY "MARBLES"
 END
 
@@ -22,7 +22,7 @@ END
 
 REM : Find Socks
 CLONE DEED "FindBase" "FindSocks"
-    SET INSTRUCTIONS "Find the right socket"
+    SET INSTRUCTIONS "Trouvez la bonne chaussette"
     SET CATEGORY "SOCKS"
 END
 
@@ -44,7 +44,7 @@ END
 
 REM : Find Wrench
 CLONE DEED "FindBase" "FindWrench"
-    SET INSTRUCTIONS "Find the right part"
+    SET INSTRUCTIONS "Trouvez la bonne pièce"
     SET CATEGORY "SOCKET_WRENCH"
 END
 
@@ -53,7 +53,7 @@ DEF TASK "FindWrench"
     REM : TEAM TIMEOUT
     SET NAME "Trouver la pièce requise"
     SET ASKER_NAME "Demande de l'aide pour trouver la pièce dont tu as besoin"
-    SET HELPER_NAME "Aide <ASKER> à trouver la pièce qu'il a besoin"
+    SET HELPER_NAME "Aide <ASKER> à trouver la pièce qu'il lui faut"
     SET THEME "SEARCH_FIND"
     SET CAPTAIN "YOUNG"
     SET PARTICIPANT "MATURE"
@@ -66,7 +66,7 @@ END
 
 REM : Find Drawing
 CLONE DEED "FindBase" "FindDrawing"
-    SET INSTRUCTIONS "Can't you tell which one is supposed to be you?"
+    SET INSTRUCTIONS "Tu ne vois pas lequel est censé être toi ?"
     SET CATEGORY "DRAWINGS"
 END
 
@@ -75,7 +75,7 @@ DEF TASK "FindDrawing"
     REM : TEAM TIMEOUT
     SET NAME "J'ai dessiné un portrait !"
     SET ASKER_NAME "Montre aux autres ce magnifique portrait"
-    SET HELPER_NAME "Identifie quel dessin de <ASKER>'s te représente"
+    SET HELPER_NAME "Devine quel dessin de <ASKER> te représente"
     SET THEME "SEARCH_FIND"
     SET CAPTAIN "TEENS"
     SET PARTICIPANT "CHILDREN"
@@ -88,7 +88,7 @@ END
 
 REM : Find Shirt
 CLONE DEED "FindBase" "FindShirt"
-    SET INSTRUCTIONS "Find t-shirt" 
+    SET INSTRUCTIONS "Trouvez le tee-shirt" 
     SET CATEGORY "SHIRTS"
 END 
 
@@ -108,16 +108,16 @@ END
 
 REM : Find Animal
 CLONE DEED "FindBase" "FindAnimal"
-    SET INSTRUCTIONS "I need Mr. Clawface!" 
+    SET INSTRUCTIONS "Il me faut M. Griffu !" 
     SET CATEGORY "ANIMALS"
 END 
 
 DEF TASK "FindAnimal"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouver Mr. Clawface"
-    SET ASKER_NAME "Demande de l'aide à quelqu'un plus grand pour trouver Mr. Clawface"
-    SET HELPER_NAME "Aide <ASKER> à trouver Mr.Clawface"
+    SET NAME "Trouver M. Griffu"
+    SET ASKER_NAME "Demande de l'aide à quelqu'un de plus grand pour trouver M. Griffu"
+    SET HELPER_NAME "Aide <ASKER> à trouver M. Griffu"
     SET THEME "SEARCH_FIND"
     SET CATEGORY "HIGH"
     SET PARTICIPANT "CHILDREN"
@@ -130,16 +130,16 @@ END
 
 REM : Find Noodle
 CLONE DEED "FindBase" "FindNoodle"
-    SET INSTRUCTIONS "Find preferred noodle" 
+    SET INSTRUCTIONS "Trouvez les pâtes préférées" 
     SET CATEGORY "NOODLE"
 END 
 
 DEF TASK "FindNoodle"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouver des pâtes pour le diner"
+    SET NAME "Trouver des pâtes pour le dîner"
     SET ASKER_NAME "Demande de l'aide pour trouver des pâtes"
-    SET HELPER_NAME "Demande à <ASKER> de prendre des pâtes pour le diner"
+    SET HELPER_NAME "Aide <ASKER> à trouver des pâtes pour le dîner"
     SET THEME "SEARCH_FIND"
     SET CATEGORY "HIGH"
     
@@ -150,7 +150,7 @@ END
 
 REM : Find Keys
 CLONE DEED "FindBase" "FindKeys"
-    SET INSTRUCTIONS "Find your keys" 
+    SET INSTRUCTIONS "Trouvez vos clés" 
     SET CATEGORY "KEYS"
 END 
 
@@ -173,16 +173,16 @@ END
 
 REM : Find Tools
 CLONE DEED "FindBase" "FindTools"
-    SET INSTRUCTIONS "Search your toolbox" 
+    SET INSTRUCTIONS "Fouillez votre boîte à outils" 
     SET CATEGORY "TOOLS"
 END 
 
 DEF TASK "FindTools"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouver le bon outil dans la boite à outils"
+    SET NAME "Trouver le bon outil dans la boîte à outils"
     SET ASKER_NAME "Demande de l'aide pour trouver le bon outil"
-    SET HELPER_NAME "Aide <ASKER> à trouver le bon outil dans la boite à outils"
+    SET HELPER_NAME "Aide <ASKER> à trouver le bon outil dans la boîte à outils"
     SET THEME "SEARCH_FIND"
     SET PARTICIPANT "ADULTS"
     SET CAPTAIN "EVERYONE"
@@ -196,7 +196,7 @@ END
 
 REM : Find Birds
 CLONE DEED "FindBase" "FindBirds"
-    SET INSTRUCTIONS "Find the cool bird" 
+    SET INSTRUCTIONS "Trouvez l'oiseau trop cool" 
     SET CATEGORY "BIRDS"
 END 
 
@@ -204,7 +204,7 @@ DEF TASK "FindBirds"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Trouver un oiseau cool"
-    SET ASKER_NAME "Trouve de l'aide pour trouver un oiseau cool"
+    SET ASKER_NAME "Demande de l'aide pour trouver un oiseau cool"
     SET HELPER_NAME "Aide <ASKER> à trouver un oiseau cool"
     SET THEME "SEARCH_FIND"
     SET CATEGORY "HIGH"
@@ -217,16 +217,16 @@ END
 
 REM : Find Nice Shirt
 CLONE DEED "FindBase" "FindNiceShirt"
-    SET INSTRUCTIONS "Put on the nice top that fits well!" 
+    SET INSTRUCTIONS "Mettez le joli haut qui vous va bien !" 
     SET CATEGORY "NICE_SHIRT"
 END 
 
 DEF TASK "FindNiceShirt"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouver ton super tee-shirt"
-    SET ASKER_NAME "Trouve de l'aide pour trouver ton super tee-shirt"
-    SET HELPER_NAME "Aide <ASKER> à trouver son super tee-shirt"
+    SET NAME "Trouver votre super haut"
+    SET ASKER_NAME "Demande de l'aide pour trouver ton super haut"
+    SET HELPER_NAME "Aide <ASKER> à trouver son super haut"
     SET THEME "SEARCH_FIND"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "YOUNG"
@@ -240,7 +240,7 @@ END
 
 REM : Find Poster 
 CLONE DEED "FindBase" "FindPoster"
-    SET INSTRUCTIONS "Which one of these is most rebellious" 
+    SET INSTRUCTIONS "Lequel est le plus rebelle ?" 
     SET CATEGORY "POSTER"
 END 
 
@@ -263,16 +263,16 @@ END
 
 REM : Find Club 
 CLONE DEED "FindBase" "FindClub"
-    SET INSTRUCTIONS "Find the right club in a bag full of clubs" 
+    SET INSTRUCTIONS "Trouvez le bon club dans un sac plein de clubs" 
     SET CATEGORY "CLUB"
 END 
 
 DEF TASK "FindClub"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Choisir le club de gold parfait"
+    SET NAME "Choisir le club de golf parfait"
     SET ASKER_NAME "Demande de l'aide pour trouver le club de golf parfait"
-    SET HELPER_NAME "Aide <ASKER> pour trouver le club de golf parfait"
+    SET HELPER_NAME "Aide <ASKER> à trouver le club de golf parfait"
     SET THEME "SEARCH_FIND"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "ADULTS"
@@ -286,15 +286,15 @@ END
 
 REM : Find Hat 
 CLONE DEED "FindBase" "FindHat"
-    SET INSTRUCTIONS "Find the fanciest hat" 
+    SET INSTRUCTIONS "Trouvez le chapeau le plus chic" 
     SET CATEGORY "HAT"
 END 
 
 DEF TASK "FindHat"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouver un chapeau pour sortir dehors"
-    SET ASKER_NAME "Trouve de l'aide pour trouver ton chapeau"
+    SET NAME "Trouver un chapeau pour sortir"
+    SET ASKER_NAME "Demande de l'aide pour trouver ton chapeau"
     SET HELPER_NAME "Aide <ASKER> à trouver son chapeau"
     SET THEME "SEARCH_FIND"
     SET CATEGORY "HIGH"
@@ -307,7 +307,7 @@ END
 
 REM : Find Book 
 CLONE DEED "FindBase" "FindBook"
-    SET INSTRUCTIONS "Find the right book" 
+    SET INSTRUCTIONS "Trouvez le bon livre" 
     SET CATEGORY "BOOK"
 END 
 
@@ -328,7 +328,7 @@ END
 
 REM : Find Shoes 
 CLONE DEED "FindBase" "FindShoes"
-    SET INSTRUCTIONS "Find the missing shoes" 
+    SET INSTRUCTIONS "Trouvez les chaussures perdues" 
     SET CATEGORY "SHOES"
 END 
 
@@ -349,16 +349,16 @@ END
 
 REM : Find Batteries
 CLONE DEED "FindBase" "FindBatteries"
-    SET INSTRUCTIONS "Find the right batteries" 
+    SET INSTRUCTIONS "Trouvez les bonnes piles" 
     SET CATEGORY "BATTERIES"
 END 
 
 DEF TASK "FindBatteries"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouver la bonne batterie"
-    SET ASKER_NAME "Demande de l'aide pour trouver la bonne batterie"
-    SET HELPER_NAME "Aide <ASKER> à trouver la bonne batterie"
+    SET NAME "Trouver les bonnes piles"
+    SET ASKER_NAME "Demande de l'aide pour trouver les bonnes piles"
+    SET HELPER_NAME "Aide <ASKER> à trouver les bonnes piles"
     SET THEME "SEARCH_FIND"
     SET CATEGORY "HIGH"
     
@@ -370,14 +370,14 @@ END
 
 REM : Find Earrings
 CLONE DEED "FindBase" "FindEarrings"
-    SET INSTRUCTIONS "Find the right earrings" 
+    SET INSTRUCTIONS "Trouvez les bonnes boucles d'oreilles" 
     SET CATEGORY "EARRINGS"
 END 
 
 DEF TASK "FindEarrings"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Trouve tes boucles d'oreilles"
+    SET NAME "Trouver vos boucles d'oreilles"
     SET ASKER_NAME "Demande de l'aide pour trouver tes boucles d'oreilles"
     SET HELPER_NAME "Aide <ASKER> à trouver ses boucles d'oreilles"
     SET THEME "SEARCH_FIND"
@@ -393,7 +393,7 @@ END
 
 REM : Find Controller
 CLONE DEED "FindBase" "FindController"
-    SET INSTRUCTIONS "Find the right game controller" 
+    SET INSTRUCTIONS "Trouvez la bonne manette" 
     SET CATEGORY "CONTROLLER"
 END 
 
@@ -415,7 +415,7 @@ END
 
 REM : Find the extra chair
 CLONE DEED "FindBase" "FindChair1"
-    SET INSTRUCTIONS "Company's coming. Find the extra chair."
+    SET INSTRUCTIONS "On a de la visite. Trouvez la chaise en plus."
     SET CATEGORY "CHAIRS"
 END
 
@@ -437,7 +437,7 @@ END
 
 REM : Find the Remote
 CLONE DEED "FindBase" "FindRemote1"
-    SET INSTRUCTIONS "Hurry! We're missing our shows"
+    SET INSTRUCTIONS "Vite ! On rate nos émissions"
     SET CATEGORY "REMOTES"
 END
 
@@ -459,7 +459,7 @@ END
 
 REM : Find light bulb
 CLONE DEED "FindBase" "FindLightBulb1"
-    SET INSTRUCTIONS "Hmm... which bulb do we need?"
+    SET INSTRUCTIONS "Hmm... il nous faut quelle ampoule ?"
     SET CATEGORY "LIGHT_BULBS"
 END
 
@@ -481,7 +481,7 @@ END
 
 REM : Find the aspirin
 CLONE DEED "FindBase" "FindAspirin1"
-    SET INSTRUCTIONS "Hmm... which one was it?"
+    SET INSTRUCTIONS "Hmm... c'était lequel déjà ?"
     SET CATEGORY "ASPRIN"
 END
 
@@ -503,7 +503,7 @@ END
 
 REM : Find credit card
 CLONE DEED "FindBase" "FindCreditCard1"
-    SET INSTRUCTIONS "Lotta junk in this wallet"
+    SET INSTRUCTIONS "Que de bazar dans ce portefeuille"
     SET CATEGORY "WALLET_CARDS"
 END
 
@@ -526,7 +526,7 @@ END
 
 REM : Find tie
 CLONE DEED "FindBase" "FindTie"
-    SET INSTRUCTIONS "Find the right tie"
+    SET INSTRUCTIONS "Trouvez la bonne cravate"
     SET CATEGORY "TIES"
 END
 
@@ -548,15 +548,15 @@ END
 
 REM : Gizmos Cappuccino
 CLONE DEED "Gizmos3" "GizmosCappuccino"
-    SET INSTRUCTIONS "Figure out the new cappuccino machine" 
-    SET NAME "Caffeine Machine"
+    SET INSTRUCTIONS "Apprenez à utiliser la nouvelle machine à cappuccino" 
+    SET NAME "Machine à caféine"
 END
 
 DEF TASK "GizmosCappuccino"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Trouver comment marche la nouvelle machine à café"
-    SET ASKER_NAME "Trouve de l'aide pour voir comment marche la nouvelle machine à café"
+    SET ASKER_NAME "Demande de l'aide pour voir comment marche la nouvelle machine à café"
     SET HELPER_NAME "Aide <ASKER> à trouver comment marche la nouvelle machine à café"
     SET THEME "FIXING"
     SET CATEGORY "ULTRA"
@@ -569,8 +569,8 @@ END
 
 REM : Gizmos Calculator
 CLONE DEED "Gizmos3" "GizmosCalculator"
-    SET INSTRUCTIONS "Math's not worth this." 
-    SET NAME "TX666 Graphing Calculator"
+    SET INSTRUCTIONS "Les maths n'en valent pas la peine." 
+    SET NAME "Calculatrice graphique TX666"
 END
 
 DEF TASK "GizmosCalculator"
@@ -592,8 +592,8 @@ END
 
 REM : Gizmos Security
 CLONE DEED "Gizmos3" "GizmosSecurity"
-    SET INSTRUCTIONS "Safe and secure! Hopefully!" 
-    SET NAME "Dwellsafe X2000"
+    SET INSTRUCTIONS "Sûr et sécurisé ! Normalement !" 
+    SET NAME "Habitasûr X2000"
 END
 
 DEF TASK "GizmosSecurity"
@@ -615,17 +615,17 @@ END
 
 REM : Gizmos Game
 CLONE DEED "Gizmos3" "GizmosGame"
-    SET INSTRUCTIONS "You're still an elite gamer!" 
-    SET NAME "Video Game"
+    SET INSTRUCTIONS "Vous êtes toujours un gamer d'élite !" 
+    SET NAME "Jeu vidéo"
 END
 
 
 DEF TASK "GizmosGame"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Battre un niveau compliqué de jeu-vidéo"
-    SET ASKER_NAME "Trouve de l'aide de quelqu'un plus grand pour terminer un niveau compliqué"
-    SET HELPER_NAME "Aide <ASKER> à battre ce niveau compliqué"
+    SET NAME "Finir un niveau difficile de jeu vidéo"
+    SET ASKER_NAME "Demande à quelqu'un de plus grand de t'aider à finir un niveau difficile"
+    SET HELPER_NAME "Aide <ASKER> à finir ce niveau difficile"
     SET THEME "RECREATION"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "YOUNG"
@@ -639,8 +639,8 @@ END
 
 REM : Gizmos Time Machine
 CLONE DEED "Gizmos3" "GizmosTimeMachine"
-    SET INSTRUCTIONS "Let's just tell them we saw dinosaurs or something." 
-    SET NAME "Time Machine"
+    SET INSTRUCTIONS "On n'a qu'à leur dire qu'on a vu des dinosaures ou un truc du genre." 
+    SET NAME "Machine à remonter le temps"
 END
 
 DEF TASK "GizmosTimeMachine"
@@ -662,8 +662,8 @@ END
 
 REM : Gizmos DJ
 CLONE DEED "Gizmos3" "GizmosDJ"
-    SET INSTRUCTIONS "Drop the beat!" 
-    SET NAME "Party DJ Controller"
+    SET INSTRUCTIONS "Balance le son !" 
+    SET NAME "Platine de DJ"
 END
 
 DEF TASK "GizmosDJ"
@@ -685,8 +685,8 @@ END
 
 REM : Gizmos ATM
 CLONE DEED "Gizmos3" "GizmosATM"
-    SET INSTRUCTIONS "Learn how to use the ATM" 
-    SET NAME "Cash Machine"
+    SET INSTRUCTIONS "Apprenez à utiliser le distributeur" 
+    SET NAME "Distributeur de billets"
 END
 
 DEF TASK "GizmosATM"
@@ -708,8 +708,8 @@ END
 
 REM : Gizmos Laundry
 CLONE DEED "Gizmos3" "GizmosLaundry"
-    SET INSTRUCTIONS "Turn on Washing Machine" 
-    SET NAME "Turbowash 3000"
+    SET INSTRUCTIONS "Allumez la machine à laver" 
+    SET NAME "Turbolav 3000"
 END
 
 DEF TASK "GizmosLaundry"
@@ -731,15 +731,15 @@ END
 
 REM : Gizmos Sprinkler
 CLONE DEED "Gizmos3" "GizmosSprinkler"
-    SET INSTRUCTIONS "Let's make sure not to flood the lawn again" 
-    SET NAME "Lawn-O-Matic Sprinkler"
+    SET INSTRUCTIONS "Faisons en sorte de ne pas inonder la pelouse cette fois" 
+    SET NAME "Arroseur Gazon-O-Matic"
 END
 
 DEF TASK "GizmosSprinkler"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Programmer les arroseurs automatiques"
-    SET ASKER_NAME "Reçoit de l'aide pour programmer les arroseurs automatiques"
+    SET ASKER_NAME "Demande de l'aide pour programmer les arroseurs automatiques"
     SET HELPER_NAME "Aide <ASKER> à programmer les arroseurs automatiques"
     SET THEME "YARD_WORK"
     SET CATEGORY "ULTRA"
@@ -752,16 +752,16 @@ END
 
 REM : Gizmos Air Conditioner
 CLONE DEED "Gizmos3" "GizmosAirConditioner"
-    SET INSTRUCTIONS "Set the air conditioner" 
-    SET NAME "Air Conditioner"
+    SET INSTRUCTIONS "Réglez la clim" 
+    SET NAME "Climatiseur"
 END
 
 DEF TASK "GizmosAirConditioner"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Mettre en place le climatiseur"
-    SET ASKER_NAME "Reçoit de l'aide pour mettre en place le climatiseur"
-    SET HELPER_NAME "Aide <ASKER> à mettre place le climatiseur"
+    SET NAME "Régler le climatiseur"
+    SET ASKER_NAME "Demande de l'aide pour régler le climatiseur"
+    SET HELPER_NAME "Aide <ASKER> à régler le climatiseur"
     SET THEME "MISC"
     SET CATEGORY "ULTRA"
     
@@ -773,16 +773,16 @@ END
 
 REM : Gizmos Massage Chair 
 CLONE DEED "Gizmos3" "GizmosMassageChair"
-    SET INSTRUCTIONS "Program the massage chair" 
-    SET NAME "Massage Chair"
+    SET INSTRUCTIONS "Programmez le fauteuil de massage" 
+    SET NAME "Fauteuil de massage"
 END
 
 DEF TASK "GizmosMassageChair"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Programmer la chaise de message"
-    SET ASKER_NAME "Reçoit de l'aide pour programmer la chaise de massage"
-    SET HELPER_NAME "Aide <ASKER> à programmer la chaise de massage"
+    SET NAME "Programmer le fauteuil de massage"
+    SET ASKER_NAME "Demande de l'aide pour programmer le fauteuil de massage"
+    SET HELPER_NAME "Aide <ASKER> à programmer le fauteuil de massage"
     SET THEME "MISC"
     SET CATEGORY "ULTRA"
     
@@ -794,16 +794,16 @@ END
 
 REM : Gizmos Preheat
 CLONE DEED "Gizmos3" "GizmosPreheat"
-    SET INSTRUCTIONS "Preheat the oven" 
-    SET NAME "Oven"
+    SET INSTRUCTIONS "Préchauffez le four" 
+    SET NAME "Four"
 END
 
 DEF TASK "GizmosPreheat"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Pré-chauffer le four"
-    SET ASKER_NAME "Demande de l'aide pour pré-chauffer le four"
-    SET HELPER_NAME "Aide <ASKER> à pré-chauffer le four"
+    SET NAME "Préchauffer le four"
+    SET ASKER_NAME "Demande de l'aide pour préchauffer le four"
+    SET HELPER_NAME "Aide <ASKER> à préchauffer le four"
     SET THEME "KITCHEN"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "TEENS"
@@ -817,8 +817,8 @@ END
 
 REM : Gizmos Microwave 
 CLONE DEED "Gizmos3" "GizmosMicrowave"
-    SET INSTRUCTIONS "Microwave chicken nuggets" 
-    SET NAME "Microwave"
+    SET INSTRUCTIONS "Mettez des nuggets au micro-ondes" 
+    SET NAME "Micro-ondes"
 END
 
 DEF TASK "GizmosMicrowave"
@@ -839,8 +839,8 @@ END
 
 REM : Gizmos Reboot
 CLONE DEED "Gizmos3" "GizmosReboot"
-    SET INSTRUCTIONS "Reboot the computer" 
-    SET NAME "Computer"
+    SET INSTRUCTIONS "Redémarrez l'ordinateur" 
+    SET NAME "Ordinateur"
 END
 
 DEF TASK "GizmosReboot"
@@ -862,8 +862,8 @@ DEF TASK "TextWifi"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Récupérer le mot de passe wifi"
-    SET ASKER_NAME "Demande aux enfant le mot de passe de la wifi"
-    SET HELPER_NAME "Aide <ASKER> à se rappeler le mot de passe de la wifi"
+    SET ASKER_NAME "Demande aux enfants le mot de passe du wifi"
+    SET HELPER_NAME "Aide <ASKER> à se rappeler le mot de passe du wifi"
     SET THEME "MISC"
     SET CAPTAIN "YOUNG"
     SET PARTICIPANT "ADULTS"
@@ -879,9 +879,9 @@ REM : Text Stuff
 DEF TASK "TextStuff"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Ajouter des ingrédients à la liste de course"
-    SET ASKER_NAME "Demande ce qu'il faut ajouter à la liste de course"
-    SET HELPER_NAME "Dis à <ASKER> ce qu'il faut ajouter à la liste de course"
+    SET NAME "Ajouter des ingrédients à la liste de courses"
+    SET ASKER_NAME "Demande ce qu'il faut ajouter à la liste de courses"
+    SET HELPER_NAME "Dis à <ASKER> ce qu'il faut ajouter à la liste de courses"
     SET THEME "PAPERWORK"
     SET CATEGORY "ULTRA"
     
@@ -901,8 +901,8 @@ END
 
 DEF TASK "PayHOADues"
     SET NAME "Payer l'HOA"
-    SET ASKER_NAME "Demande de l'aide pour écrire un cheque pour l'HOA"
-    SET HELPER_NAME "Aide <ASKER> à écrire un cheque pour l'HOA"
+    SET ASKER_NAME "Demande de l'aide pour faire un chèque à l'HOA"
+    SET HELPER_NAME "Aide <ASKER> à faire un chèque à l'HOA"
     SET PARTICIPANT "ADULTS"
     SET CAPTAIN "YOUNG"
     SET CATEGORY "ULTRA"
@@ -1012,7 +1012,7 @@ DEF TASK "InstructionsBike"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Monter un nouveau vélo"
-    SET ASKER_NAME "Demande de l'aide à quelqu'un plus vieux pour monter ton nouveau vélo"
+    SET ASKER_NAME "Demande de l'aide à quelqu'un de plus vieux pour monter ton nouveau vélo"
     SET HELPER_NAME "Aide <ASKER> à monter son nouveau vélo"
     SET THEME "FIXING"
     SET CAPTAIN "MATURE"
@@ -1136,7 +1136,7 @@ END
 REM : Teach teen how to tie bowtie
 
 CLONE DEED "InstructionsBase" "TieBowtie1"
-    SET INSTRUCTIONS "Faire un noeud de cravate"
+    SET INSTRUCTIONS "Faire un nœud de cravate"
 
     SET MECHANIC_0 "SWIPE_RIGHT"
     SET INSTRUCTIONS_0 "Séparer les deux côté de la cravate" 
@@ -1152,9 +1152,9 @@ CLONE DEED "InstructionsBase" "TieBowtie1"
 END
 
 DEF TASK "TieBowtie"
-    SET NAME "Faire un noeud de cravate"
-    SET ASKER_NAME "Apprends aux adolescents comment faire un noeud de cravate"
-    SET HELPER_NAME "Apprends à faire un noeud de cravate grâce à <ASKER>" 
+    SET NAME "Faire un nœud de cravate"
+    SET ASKER_NAME "Apprends aux adolescents à faire un nœud de cravate"
+    SET HELPER_NAME "Apprends à faire un nœud de cravate grâce à <ASKER>" 
     SET PARTICIPANT "ADULTS"
     SET CAPTAIN "TEENS"
     SET CATEGORY "HIGH"
@@ -1168,7 +1168,7 @@ END
 
 REM : Make grandma's brimstone stew
 CLONE DEED "Instructions6" "BrimstoneStew"
-    SET INSTRUCTIONS "Faire le ragoût de souffre de grand-mère"
+    SET INSTRUCTIONS "Faire le ragoût au soufre de grand-mère"
 
     SET MECHANIC_0 "TAP_HOLD"
     SET INSTRUCTIONS_0 "Trouver le souffre"
@@ -1185,9 +1185,9 @@ CLONE DEED "Instructions6" "BrimstoneStew"
 END
 
 DEF TASK "BrimstoneStew"
-    SET NAME "Faire le ragout de souffre de grand-mère"
-    SET ASKER_NAME "Demande de l'aide pour faire le ragout de souffre de grand-mère"
-    SET HELPER_NAME "Aide <ASKER> à faire le ragout de souffre de grand-mère"
+    SET NAME "Faire le ragoût au soufre de grand-mère"
+    SET ASKER_NAME "Demande de l'aide pour faire le ragoût au soufre de grand-mère"
+    SET HELPER_NAME "Aide <ASKER> à faire le ragoût au soufre de grand-mère"
     SET CAPTAIN "ADULTS"
     SET CAPTAIN "YOUNG"
     SET CATEGORY "HIGH"
@@ -1204,8 +1204,8 @@ END
 REM : Adjust TV Brightness
 
 CLONE DEED "Gizmos3" "TVBrightness1"
-    SET INSTRUCTIONS "Select screen display options" 
-    SET NAME "Display Options"
+    SET INSTRUCTIONS "Choisissez les options d'affichage de l'écran" 
+    SET NAME "Options d'affichage"
 END
 
 CLONE DEED "InstructionsBase" "TVBrightness2"
@@ -1277,7 +1277,7 @@ END
 REM : Install bird feeder
 
 CLONE DEED "InstructionsBase" "InstallBirdFeeder1"
-    SET INSTRUCTIONS "Installer le mangeoire pour les oiseaux"
+    SET INSTRUCTIONS "Installer la mangeoire à oiseaux"
 
     SET MECHANIC_0 "SWIPE_DOWN"
     SET INSTRUCTIONS_0 "Faisons manger les oiseaux ! Placez ce mangeoire dans le jardin" 
@@ -1293,9 +1293,9 @@ CLONE DEED "InstructionsBase" "InstallBirdFeeder1"
 END
 
 DEF TASK "InstallBirdFeeder"
-    SET NAME "Installer le mangeoire pour les oiseaux"
-    SET ASKER_NAME "Demander de l'aide pour installer le mangeoire pour oiseaux"
-    SET HELPER_NAME "Aide <ASKER> à installer un mangeoire pour oiseaux"
+    SET NAME "Installer la mangeoire à oiseaux"
+    SET ASKER_NAME "Demande de l'aide pour installer la mangeoire à oiseaux"
+    SET HELPER_NAME "Aide <ASKER> à installer la mangeoire à oiseaux"
     SET PARTICIPANT "ADULTS"
     SET CAPTAIN "YOUNG"
     SET CATEGORY "HIGH"
@@ -1310,7 +1310,7 @@ END
 REM : Assemble patio furniture
 
 CLONE DEED "InstructionsBase" "AssemblePatioFurniture1"
-    SET INSTRUCTIONS "Installer un patio"
+    SET INSTRUCTIONS "Installer une terrasse"
 
     SET MECHANIC_0 "TAP_HOLD"
     SET INSTRUCTIONS_0 "Bougez les pièces sur le mur" 
@@ -1330,9 +1330,9 @@ CLONE DEED "InstructionsBase" "AssemblePatioFurniture1"
 END
 
 DEF TASK "AssemblePatioFurniture"
-    SET NAME "Installer un patio"
-    SET ASKER_NAME "Reçoit de l'aide pour installer un patio"
-    SET HELPER_NAME "Aide <ASKER> à assembler un patio"
+    SET NAME "Installer une terrasse"
+    SET ASKER_NAME "Demande de l'aide pour installer une terrasse"
+    SET HELPER_NAME "Aide <ASKER> à installer une terrasse"
     SET PARTICIPANT "ADULTS"
     SET CAPTAIN "YOUNG"
     SET CATEGORY "HIGH"
@@ -1347,7 +1347,7 @@ END
 REM : Have a tea party
 
 CLONE DEED "InstructionsBase" "TeaParty1"
-    SET INSTRUCTIONS "Gérer un salon de thé"
+    SET INSTRUCTIONS "Organiser une dînette"
 
     SET MECHANIC_0 "SWIPE_DOWN"
     SET INSTRUCTIONS_0 "Versez le thé, il ne faut pas faire attendre les invités" 
@@ -1364,9 +1364,9 @@ CLONE DEED "InstructionsBase" "TeaParty1"
 END
 
 DEF TASK "TeaParty"
-    SET NAME "Gérer un salon de thé"
-    SET ASKER_NAME "Demande de l'aide pour gérer un salon de thé"
-    SET HELPER_NAME "Aide <ASKER>'s pour gérer son salon de thé"
+    SET NAME "Organiser une dînette"
+    SET ASKER_NAME "Trouve des invités pour ta dînette"
+    SET HELPER_NAME "Participe à la dînette de <ASKER>"
     SET PARTICIPANT "CHILDREN"
     SET CAPTAIN "MATURE"
     SET CATEGORY "HIGH"
@@ -1381,7 +1381,7 @@ END
 REM : Play pretend
 
 CLONE DEED "InstructionsBase" "PlayPretend1"
-    SET INSTRUCTIONS "Jouer à prétendre quelque chose"
+    SET INSTRUCTIONS "Jouer à faire semblant"
 
     SET MECHANIC_0 "TAP"
     SET INSTRUCTIONS_0 "Danse comme une ballerine" 
@@ -1395,9 +1395,9 @@ CLONE DEED "InstructionsBase" "PlayPretend1"
 END
 
 DEF TASK "PlayPretend"
-    SET NAME "Jouer à prétendre quelque chose"
-    SET ASKER_NAME "Recherche quelqu'un pour jouer à prétendre quelque chose"
-    SET HELPER_NAME "Jouer à prétendre quelque chose avec <ASKER>"
+    SET NAME "Jouer à faire semblant"
+    SET ASKER_NAME "Trouve quelqu'un pour jouer à faire semblant"
+    SET HELPER_NAME "Joue à faire semblant avec <ASKER>"
     SET PARTICIPANT "CHILDREN"
     SET CAPTAIN "MATURE"
     SET CATEGORY "HIGH"
@@ -1412,7 +1412,7 @@ END
 REM : Pay out allowance
 
 CLONE DEED "InstructionsBase" "PayAllowance1"
-    SET INSTRUCTIONS "Verser une allocation"
+    SET INSTRUCTIONS "Donner l'argent de poche"
 
     SET MECHANIC_0 "SWIPE_DOWN"
     SET INSTRUCTIONS_0 "Ouvre ton porte-monnaie" 
@@ -1429,9 +1429,9 @@ CLONE DEED "InstructionsBase" "PayAllowance1"
 END
 
 DEF TASK "PayAllowance"
-    SET NAME "Verser une allocation"
-    SET ASKER_NAME "Demander une allocation"
-    SET HELPER_NAME "Donner à <ASKER> son allocation"
+    SET NAME "Donner l'argent de poche"
+    SET ASKER_NAME "Demande ton argent de poche"
+    SET HELPER_NAME "Donne à <ASKER> son argent de poche"
     SET PARTICIPANT "YOUNG"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "HIGH"
@@ -1446,12 +1446,12 @@ END
 REM : Open the demonic puzzle box
 
 CLONE DEED "Gizmos3" "DemonicPuzzle1"
-    SET INSTRUCTIONS "Solve the demonic puzzle box" 
-    SET NAME "Demonic Puzzle Box"
+    SET INSTRUCTIONS "Résolvez la boîte à énigme démoniaque" 
+    SET NAME "Boîte à énigme démoniaque"
 END
 
 CLONE DEED "InstructionsBase" "DemonicPuzzle2"
-    SET INSTRUCTIONS "Ouvre la boite à puzzle démoniaque"
+    SET INSTRUCTIONS "Ouvrir la boîte à énigme démoniaque"
 
     SET MECHANIC_0 "TAP_HOLD"
     SET INSTRUCTIONS_0 "Protège tes yeux du portail" 
@@ -1461,9 +1461,9 @@ CLONE DEED "InstructionsBase" "DemonicPuzzle2"
 END
 
 DEF TASK "DemonicPuzzle"
-    SET NAME "Ouvrir la boite à puzzle démoniaque"
-    SET ASKER_NAME "Demander de l'aide pour ouvre la boite à puzzle démoniaque"
-    SET HELPER_NAME "Aide <ASKER> à ouvrir la boite à puzzle démoniaque"
+    SET NAME "Ouvrir la boîte à énigme démoniaque"
+    SET ASKER_NAME "Demande de l'aide pour ouvrir la boîte à énigme démoniaque"
+    SET HELPER_NAME "Aide <ASKER> à ouvrir la boîte à énigme démoniaque"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "EVERYONE"
     SET CATEGORY "ULTRA"
@@ -1479,7 +1479,7 @@ END
 
 REM : What was that one guy's name again?
 CLONE DEED "TextBase" "TextGuyName1"
-    SET INSTRUCTIONS "Remember that one guy's name"
+    SET INSTRUCTIONS "Retenez le nom de ce type"
     SET CATEGORY "NAME"
 END
 
@@ -1487,8 +1487,8 @@ DEF TASK "TextGuyName"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Quel est le nom de cette personne déjà ?"
-    SET ASKER_NAME "Demande de l'aide pour se rappeler du nom de cette personne"
-    SET HELPER_NAME "Aide <ASKER> à se rappeler du nom de cette personne"
+    SET ASKER_NAME "Demande de l'aide pour te rappeler le nom de cette personne"
+    SET HELPER_NAME "Aide <ASKER> à se rappeler le nom de cette personne"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "EVERYONE"
     SET CATEGORY "ULTRA"
@@ -1501,16 +1501,16 @@ END
 
 REM : Study for Spelling Test
 CLONE DEED "TextBase" "TextSpellingTest1"
-    SET INSTRUCTIONS "Study for the spelling test"
+    SET INSTRUCTIONS "Révisez la dictée"
     SET CATEGORY "SPELLING"
 END
 
 DEF TASK "TextSpellingTest"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Étudies pour le test d'orthographe"
-    SET ASKER_NAME "Étudies pour ton test d'orthographe avec quelqu'un de plus vieux"
-    SET HELPER_NAME "Aide <ASKER> à étudier pour son test d'orthographe"
+    SET NAME "Réviser la dictée"
+    SET ASKER_NAME "Révise ta dictée avec quelqu'un de plus vieux"
+    SET HELPER_NAME "Aide <ASKER> à réviser sa dictée"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "CHILDREN"
     SET CATEGORY "ULTRA"
@@ -1523,7 +1523,7 @@ END
 
 REM : Teach parent an internet dance
 CLONE DEED "InstructionsBase" "InstructionsDance1"
-    SET INSTRUCTIONS "Apprendre aux parents comment faire une danse tik-tok"
+    SET INSTRUCTIONS "Apprendre une danse TikTok aux parents"
 
     SET MECHANIC_0 "SWIPE_LEFT"
     SET INSTRUCTIONS_0 "Bouge ton corps" 
@@ -1541,9 +1541,9 @@ END
 DEF TASK "InstructionsDance"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Apprendre aux parents comment faire une danse tik-tok"
-    SET ASKER_NAME "Apprends à tes parents comment faire une danse tik-tok"
-    SET HELPER_NAME "Apprends une danse tik-tok grâce à <ASKER>"
+    SET NAME "Apprendre une danse TikTok aux parents"
+    SET ASKER_NAME "Apprends une danse TikTok à tes parents"
+    SET HELPER_NAME "Apprends une danse TikTok grâce à <ASKER>"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1589,7 +1589,7 @@ END
 
 REM : Fix the garbage disposal
 CLONE DEED "InstructionsBase" "InstructionsGarbageDisposal1"
-    SET INSTRUCTIONS "Réparer le broyeur d'ordure"
+    SET INSTRUCTIONS "Réparer le broyeur à déchets"
 
     SET MECHANIC_0 "TAP"
     SET INSTRUCTIONS_0 "Éteindre le broyeur" 
@@ -1610,9 +1610,9 @@ END
 DEF TASK "InstructionsGarbageDisposal"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Réparer le broyeur à ordure"
-    SET ASKER_NAME "Demande de l'aide pour réparer le broyeur à ordure"
-    SET HELPER_NAME "Aide <ASKER> à réparer le broyeur à ordure"
+    SET NAME "Réparer le broyeur à déchets"
+    SET ASKER_NAME "Demande de l'aide pour réparer le broyeur à déchets"
+    SET HELPER_NAME "Aide <ASKER> à réparer le broyeur à déchets"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "EVERYONE"
     SET CATEGORY "HIGH"
@@ -1646,8 +1646,8 @@ END
 DEF TASK "InstructionsHair"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Lissage de cheveux"
-    SET ASKER_NAME "Aide votre enfant à lisser ses cheveux"
+    SET NAME "Lisser ses cheveux"
+    SET ASKER_NAME "Aide ton enfant à lisser ses cheveux"
     SET HELPER_NAME "Lisse tes cheveux grâce à <ASKER>"
     SET CAPTAIN "TEENS"
     SET PARTICIPANT "CHILDREN"
@@ -1661,7 +1661,7 @@ END
 
 REM : Humor a painting hobby
 CLONE DEED "InstructionsBase" "InstructionsPaint1"
-    SET INSTRUCTIONS "Démarre un nouvel hobby"
+    SET INSTRUCTIONS "Se lancer dans un nouveau passe-temps"
 
     SET MECHANIC_0 "TAP"
     SET INSTRUCTIONS_0 "Fais une pause pour ton artiste" 
@@ -1682,9 +1682,9 @@ END
 DEF TASK "InstructionsPaint"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Démarre un nouvel hobby"
-    SET ASKER_NAME "Demander à quelqu'un de poser pour une peinture"
-    SET HELPER_NAME "Faire une pose pour la peinture de <ASKER>"
+    SET NAME "Se lancer dans un nouveau passe-temps"
+    SET ASKER_NAME "Demande à quelqu'un de poser pour ton tableau"
+    SET HELPER_NAME "Prends la pose pour le tableau de <ASKER>"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "EVERYONE"
     SET CATEGORY "HIGH"
@@ -1727,16 +1727,16 @@ END
 
 REM : Travel Orthodontist
 CLONE DEED "TravelCategory" "TravelOrthoStep"
-    SET INSTRUCTIONS "Conduire jusqu'à l'orthodontiste"
+    SET INSTRUCTIONS "Aller chez l'orthodontiste"
     SET CATEGORY "DENTIST"
 END
 
 DEF TASK "TravelOrtho"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Conduire jusqu'à l'orthodontiste"
-    SET ASKER_NAME "Fais toi conduire à l'orthodontiste"
-    SET HELPER_NAME "Conduis <ASKER> à l'orthodontiste"
+    SET NAME "Aller chez l'orthodontiste"
+    SET ASKER_NAME "Fais-toi conduire chez l'orthodontiste"
+    SET HELPER_NAME "Conduis <ASKER> chez l'orthodontiste"
     SET THEME "ERRAND"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
@@ -1750,16 +1750,16 @@ END
 
 REM : Travel Kid's friend
 CLONE DEED "TravelCategory" "TravelKidFriendStep"
-    SET INSTRUCTIONS "Drive to kid's jerk friend's house"
+    SET INSTRUCTIONS "Conduisez chez l'ami pénible de l'enfant"
     SET CATEGORY "RESIDENCE"
 END
 
 DEF TASK "TravelKidFriend"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Conduire jusqu'à la maison de ton ami cool"
-    SET ASKER_NAME "Fais toi jusqu'à la maison de ton ami cool"
-    SET HELPER_NAME "Conduis <ASKER> jusqu'à la maison de son ami cool"
+    SET NAME "Aller chez l'ami cool"
+    SET ASKER_NAME "Fais-toi conduire chez ton ami cool"
+    SET HELPER_NAME "Conduis <ASKER> chez son ami cool"
     SET THEME "ERRAND"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
@@ -1772,16 +1772,16 @@ END
 
 REM : Travel After School Activity
 CLONE DEED "TravelCategory" "TravelActivityStep"
-    SET INSTRUCTIONS "Drive to after-school activity"
+    SET INSTRUCTIONS "Conduisez à l'activité extrascolaire"
     SET CATEGORY "ACTIVITY"
 END
 
 DEF TASK "TravelActivity"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Conduire jusqu'à une activité péri-scolaire"
-    SET ASKER_NAME "Fais toi conduire à ton activité péri-scolaire"
-    SET HELPER_NAME "Conduis <ASKER> à son activité péri-scolaire"
+    SET NAME "Aller à une activité extrascolaire"
+    SET ASKER_NAME "Fais-toi conduire à ton activité extrascolaire"
+    SET HELPER_NAME "Conduis <ASKER> à son activité extrascolaire"
     SET THEME "ERRAND"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
@@ -1794,7 +1794,7 @@ END
 
 REM : Travel Errand
 CLONE DEED "TravelCategory" "TravelErrandStep"
-    SET INSTRUCTIONS "Go run some errands"
+    SET INSTRUCTIONS "Allez faire quelques courses"
     SET CATEGORY "ERRAND"
 END
 
@@ -1802,8 +1802,8 @@ DEF TASK "TravelErrand"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Aller faire des courses"
-    SET ASKER_NAME "Allez avec quelqu'un de plus grand faire des courses"
-    SET HELPER_NAME "Allez faire des courses avec <ASKER>"
+    SET ASKER_NAME "Va faire des courses avec quelqu'un de plus grand"
+    SET HELPER_NAME "Va faire des courses avec <ASKER>"
     SET THEME "ERRAND"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
@@ -1816,7 +1816,7 @@ END
 
 REM : Pick up dry cleaning
 CLONE DEED "TravelBase" "TravelDryCleaning1"
-    SET INSTRUCTIONS "Drive to Shirt-Outta-Luck Dry Cleaners"
+    SET INSTRUCTIONS "Conduisez au pressing Pressé Comme un Citron"
     SET CONTENT_ID "SHIRT-OUTTA-"
 END
 
@@ -1824,8 +1824,8 @@ DEF TASK "TravelDryCleaning"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Aller au pressing"
-    SET ASKER_NAME "Allez avec quelqu'un plus grand pour aller récupérer des vêtements au pressing"
-    SET HELPER_NAME "Conduire avec <ASKER> pour aller récupérer des vêtements au pressing"
+    SET ASKER_NAME "Va avec quelqu'un de plus grand récupérer des vêtements au pressing"
+    SET HELPER_NAME "Va au pressing avec <ASKER> récupérer des vêtements"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1838,16 +1838,16 @@ END
 
 REM : Travel Barber
 CLONE DEED "TravelBase" "TravelBarber"
-    SET INSTRUCTIONS "Drive to the stylist"
+    SET INSTRUCTIONS "Conduisez chez le coiffeur"
     SET CATEGORY "BARBER"
 END
 
 DEF TASK "TravelBarber"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Aller au coiffeur"
-    SET ASKER_NAME "Fais toi conduire au coiffeur"
-    SET HELPER_NAME "Conduis <ASKER> au coiffeur"
+    SET NAME "Aller chez le coiffeur"
+    SET ASKER_NAME "Fais-toi conduire chez le coiffeur"
+    SET HELPER_NAME "Conduis <ASKER> chez le coiffeur"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1860,16 +1860,16 @@ END
 
 REM : Travel Ice Cream
 CLONE DEED "TravelBase" "TravelIceCream"
-    SET INSTRUCTIONS "Drive to All-Is-Frost Ice Cream"
+    SET INSTRUCTIONS "Conduisez au glacier Tout Givré"
     SET CONTENT_ID "ALL-IS-FROST"
 END
 
 DEF TASK "TravelIceCream"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Aller prendre un gateau glacé"
-    SET ASKER_NAME "Allez avec une personne plus grande prendre un gateau glacé"
-    SET HELPER_NAME "Conduire <ASKER> pour prendre un gateau glacé"
+    SET NAME "Aller chercher un gâteau glacé"
+    SET ASKER_NAME "Va chercher un gâteau glacé avec quelqu'un de plus grand"
+    SET HELPER_NAME "Emmène <ASKER> chercher un gâteau glacé"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1882,7 +1882,7 @@ END
 
 REM : Travel License
 CLONE DEED "TravelBase" "TravelLicense"
-    SET INSTRUCTIONS "Show off your new driver's license to your crush"
+    SET INSTRUCTIONS "Montrez votre nouveau permis à votre crush"
     SET CATEGORY "RESIDENCE"
 END
 
@@ -1904,7 +1904,7 @@ END
 
 REM : Travel Park
 CLONE DEED "TravelBase" "TravelPark"
-    SET INSTRUCTIONS "Go to the park and pick a fight with some geese"
+    SET INSTRUCTIONS "Allez au parc chercher la bagarre avec des oies"
     SET CATEGORY "PARK"
 END
 
@@ -1912,8 +1912,8 @@ DEF TASK "TravelPark"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Aller dans un parc pour se battre avec des oies"
-    SET ASKER_NAME "Allez dans un parc pour se battre avec des oies"
-    SET HELPER_NAME "Conduire <ASKER> au parc pour aller se battre avec des oies"
+    SET ASKER_NAME "Fais-toi conduire au parc pour te battre avec des oies"
+    SET HELPER_NAME "Conduis <ASKER> au parc pour vous battre avec des oies"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1926,16 +1926,16 @@ END
 
 REM : Travel Gift
 CLONE DEED "TravelBase" "TravelGift"
-    SET INSTRUCTIONS "Return unwanted gift"
+    SET INSTRUCTIONS "Rendez le cadeau dont personne ne veut"
     SET CATEGORY "SHOPPING"
 END
 
 DEF TASK "TravelGift"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Retourner un cadeau non voulu"
-    SET ASKER_NAME "Fais toi conduire pour revendre un cadeau non voulu"
-    SET HELPER_NAME "Conduis <ASKER> pour revendre un cadeau non voulu"
+    SET NAME "Rendre un cadeau dont personne ne veut"
+    SET ASKER_NAME "Fais-toi conduire pour rendre un cadeau dont personne ne veut"
+    SET HELPER_NAME "Conduis <ASKER> pour rendre un cadeau dont personne ne veut"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1948,16 +1948,16 @@ END
 
 REM : Travel Anniversary
 CLONE DEED "TravelBase" "TravelAnniversary"
-    SET INSTRUCTIONS "Get a last-minute anniversary present"
+    SET INSTRUCTIONS "Trouvez un cadeau d'anniversaire de mariage de dernière minute"
     SET CATEGORY "SHOPPING"
 END
 
 DEF TASK "TravelAnniversary"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Récupérer un cadeau d'anniversaire de dernière minute"
-    SET ASKER_NAME "Se faire conduire en ville pour acheter un cadeau d'anniversaire de dernière minute"
-    SET HELPER_NAME "Conduis <ASKER> en ville pour acheter un cadeau d'anniversaire de dernière minute"
+    SET NAME "Trouver un cadeau d'anniversaire de mariage de dernière minute"
+    SET ASKER_NAME "Fais-toi conduire en ville pour acheter un cadeau d'anniversaire de mariage de dernière minute"
+    SET HELPER_NAME "Conduis <ASKER> en ville pour acheter un cadeau d'anniversaire de mariage de dernière minute"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -1970,16 +1970,16 @@ END
 
 REM : Travel Toy
 CLONE DEED "TravelBase" "TravelToy"
-    SET INSTRUCTIONS "Drive to We 'R Toys"
+    SET INSTRUCTIONS "Conduisez chez Jouets 'R' Nous"
     SET CONTENT_ID "WE_R_TOYS"
 END
 
 DEF TASK "TravelToy"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Emmenez les enfants au magasin de jouet"
-    SET ASKER_NAME "Se faire emmener au magasin de jouet"
-    SET HELPER_NAME "Conduis <ASKER> au magasin de jouet"
+    SET NAME "Emmener les enfants au magasin de jouets"
+    SET ASKER_NAME "Fais-toi emmener au magasin de jouets"
+    SET HELPER_NAME "Conduis <ASKER> au magasin de jouets"
     SET CAPTAIN "TEENS"
     SET PARTICIPANT "CHILDREN"
     SET CATEGORY "HIGH"
@@ -1992,7 +1992,7 @@ END
 
 REM : Travel Bank
 CLONE DEED "TravelBase" "TravelBank"
-    SET INSTRUCTIONS "Welcome to financial responsibility"
+    SET INSTRUCTIONS "Bienvenue dans le monde des responsabilités financières"
     SET CONTENT_ID "RIVERS_BANK"
 END
 
@@ -2000,7 +2000,7 @@ DEF TASK "TravelBank"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Aller à la banque pour ouvrir un compte courant"
-    SET ASKER_NAME "Se faire emmener à la banque pour ouvrir un compte courant"
+    SET ASKER_NAME "Fais-toi emmener à la banque pour ouvrir un compte courant"
     SET HELPER_NAME "Conduis <ASKER> à la banque pour ouvrir un compte courant"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "TEENS"
@@ -2014,16 +2014,16 @@ END
 
 REM : Travel Pizza
 CLONE DEED "TravelBase" "TravelPizza"
-    SET INSTRUCTIONS "Drive to Pepper-Phonies"
+    SET INSTRUCTIONS "Conduisez chez Pizza Végé'Teuf"
     SET CONTENT_ID "PEPPER-VEGAN"
 END
 
 DEF TASK "TravelPizza"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Prendre une pizza végan"
-    SET ASKER_NAME "Allez avec quelqu'un plus vieux prendre une pizza végan"
-    SET HELPER_NAME "Conduis <ASKER> pour prendre une pizza végan"
+    SET NAME "Aller chercher une pizza végane"
+    SET ASKER_NAME "Va chercher une pizza végane avec quelqu'un de plus vieux"
+    SET HELPER_NAME "Emmène <ASKER> chercher une pizza végane"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -2036,7 +2036,7 @@ END
 
 REM : Travel Sleepover
 CLONE DEED "TravelBase" "TravelSleepover"
-    SET INSTRUCTIONS "Get dropped off at Amy's house"
+    SET INSTRUCTIONS "Faites-vous déposer chez Amy"
     SET CONTENT_ID "AMELIA_SMELT"
 END
 
@@ -2044,8 +2044,8 @@ DEF TASK "TravelSleepover"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Se faire déposer pour une soirée pyjama"
-    SET ASKER_NAME "Se faire emmener pour une soirée pyjama"
-    SET HELPER_NAME "Conduis <ASKER> pour une soirée pyjama"
+    SET ASKER_NAME "Fais-toi emmener à une soirée pyjama"
+    SET HELPER_NAME "Conduis <ASKER> à une soirée pyjama"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "CHILDREN"
     SET CATEGORY "HIGH"
@@ -2060,16 +2060,16 @@ END
 
 REM : Travel TP
 CLONE DEED "TravelBase" "TravelTP"
-    SET INSTRUCTIONS "We're Out of Toilet Paper"
+    SET INSTRUCTIONS "On n'a plus de papier toilette"
     SET CATEGORY "GROCERY"
 END
 
 DEF TASK "TravelTP"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "A cours de papier toilette"
-    SET ASKER_NAME "Allez avec quelqu'un pour acheter du papier toilette"
-    SET HELPER_NAME "Allez avec <ASKER> pour acheter du papier toilette"
+    SET NAME "À court de papier toilette"
+    SET ASKER_NAME "Va acheter du papier toilette avec quelqu'un"
+    SET HELPER_NAME "Va acheter du papier toilette avec <ASKER>"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -2084,16 +2084,16 @@ END
 
 REM : Travel HOA 
 CLONE DEED "TravelBase" "TravelHOA"
-    SET INSTRUCTIONS "Take HOA check to post office"
+    SET INSTRUCTIONS "Apportez le chèque de l'HOA à la poste"
     SET CATEGORY "POSTOFFICE"
 END
 
 DEF TASK "TravelHOA"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Emmener un chèque pour HOA à la poste"
-    SET ASKER_NAME "Se faire conduire à la poste pour déposer un chèque HOA"
-    SET HELPER_NAME "Conduire avec <ASKER> à la poste pour déposer un chèque HOA"
+    SET NAME "Apporter le chèque de l'HOA à la poste"
+    SET ASKER_NAME "Fais-toi conduire à la poste pour déposer le chèque de l'HOA"
+    SET HELPER_NAME "Conduis <ASKER> à la poste pour déposer le chèque de l'HOA"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "ULTRA"
@@ -2106,7 +2106,7 @@ END
 
 REM : Travel Delivery
 CLONE DEED "TravelBase" "TravelDelivery"
-    SET INSTRUCTIONS "Newspaper delivery route"
+    SET INSTRUCTIONS "Tournée de livraison des journaux"
     SET CATEGORY "RESIDENCE"
 END
 
@@ -2114,8 +2114,8 @@ DEF TASK "TravelDelivery"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
     SET NAME "Livrer des journaux"
-    SET ASKER_NAME "Suivre l'itinéraire de livraison de ton colis"
-    SET HELPER_NAME "Conduis <ASKER> à l'endroit où est déposé son colis"
+    SET ASKER_NAME "Fais-toi conduire pour ta tournée de journaux"
+    SET HELPER_NAME "Conduis <ASKER> pour sa tournée de journaux"
     SET CAPTAIN "TEENS"
     SET PARTICIPANT "CHILDREN"
     SET CATEGORY "HIGH"
@@ -2128,16 +2128,16 @@ END
 
 REM : Travel Gas
 CLONE DEED "TravelBase" "TravelGas"
-    SET INSTRUCTIONS "Get gas for the family car"
+    SET INSTRUCTIONS "Faites le plein de la voiture familiale"
     SET CONTENT_ID "GAS_N_SUSHI"
 END
 
 DEF TASK "TravelGas"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Récupérer du gas pour la voiture familiale"
-    SET ASKER_NAME "Partir avec quelqu'un plus grand chercher du gas pour la voiture"
-    SET HELPER_NAME "Conduis avec <ASKER> pour aller chercher du gas pour la voiture"
+    SET NAME "Faire le plein de la voiture familiale"
+    SET ASKER_NAME "Va faire le plein avec quelqu'un de plus grand"
+    SET HELPER_NAME "Emmène <ASKER> faire le plein de la voiture"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -2150,16 +2150,16 @@ END
 
 REM : Travel Ennui
 CLONE DEED "TravelBase" "TravelEnnui"
-    SET INSTRUCTIONS "Relieve your ennui with frivolous entertainment"
+    SET INSTRUCTIONS "Chassez votre ennui avec un divertissement futile"
     SET CATEGORY "ENTERTAINMENT"
 END
 
 DEF TASK "TravelEnnui"
     SET DURATION <5H>
     REM : TEAM TIMEOUT
-    SET NAME "Soulager son ennui en partant à un parc d'attractions"
-    SET ASKER_NAME "Soulage ton ennui en partant dans un parc d'attraction"
-    SET HELPER_NAME "Conduis <ASKER> à un parc d'attraction"
+    SET NAME "Tromper son ennui au parc d'attractions"
+    SET ASKER_NAME "Fais-toi emmener au parc d'attractions pour tromper ton ennui"
+    SET HELPER_NAME "Conduis <ASKER> au parc d'attractions"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"
@@ -2172,15 +2172,15 @@ END
 
 REM : Find recalled toy
 CLONE DEED "FindCategory" "FindToyRecalled"
-    SET INSTRUCTIONS "Find toy that's been recalled"
+    SET INSTRUCTIONS "Trouvez le jouet rappelé par le fabricant"
     SET CATEGORY "TOYS"
 END
 
 DEF TASK "FindToyRecalled"
-    SET NAME "Retourner un jouet rappelé"
+    SET NAME "Rendre un jouet rappelé par le fabricant"
     SET CAPTAIN "EVERYONE"
-    SET ASKER_NAME "Demande de l'aide pour retourner un objet rappelé"
-    SET HELPER_NAME "Aide <ASKER> à retourner un objet rappelé"
+    SET ASKER_NAME "Demande de l'aide pour trouver le jouet rappelé par le fabricant"
+    SET HELPER_NAME "Aide <ASKER> à trouver le jouet rappelé par le fabricant"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
     SET DURATION <5H>
@@ -2192,14 +2192,14 @@ END
 
 REM : Ew! Find the backpack you left an egg sandwich in last week (find backpack) 
 CLONE DEED "FindCategory" "FindEggBag"
-    SET INSTRUCTIONS "Find the gross bag"
+    SET INSTRUCTIONS "Trouvez le sac dégoûtant"
     SET CATEGORY "BAGS"
 END
 
 DEF TASK "FindEggBag"
-    SET NAME "Trouver le sac ayant un sandwich à l'oeuf pourris à l'intérieur depuis 1 semaine"
-    SET ASKER_NAME "Heu... Demande de l'aide pour trouver le sac ayant un sandwich à l'oeuf pourris à l'intérieur depuis 1 semaine."
-    SET HELPER_NAME "Heu... Aide <ASKER> à trouver le sac ayant un sandwich à l'oeuf pourris à l'intérieur depuis 1 semaine."
+    SET NAME "Trouver le sac où un sandwich à l'œuf pourrit depuis une semaine"
+    SET ASKER_NAME "Heu... Demande de l'aide pour trouver le sac où un sandwich à l'œuf pourrit depuis une semaine."
+    SET HELPER_NAME "Heu... Aide <ASKER> à trouver le sac où un sandwich à l'œuf pourrit depuis une semaine."
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2212,7 +2212,7 @@ END
 
 REM : Find that gift card you got for Christmas from Mr. Big's Big Box Box o' Big Boxes (Find credit card repurposed)
 CLONE DEED "FindCategory" "FindGiftCard"
-    SET INSTRUCTIONS "Find the gift card"
+    SET INSTRUCTIONS "Trouvez la carte cadeau"
     SET CATEGORY "WALLET_CARDS"
 END
 
@@ -2232,14 +2232,14 @@ END
 
 REM : Find the boring book that will put Parent to sleep immediately (Find book)
 CLONE DEED "FindCategory" "FindBoringBook"
-    SET INSTRUCTIONS "Find the boring book"
+    SET INSTRUCTIONS "Trouvez le livre ennuyeux"
     SET CATEGORY "BOOK"
 END
 
 DEF TASK "FindBoringBook"
-    SET NAME "Trouver le livre ennuyant qui fait endormir tout le monde"
-    SET ASKER_NAME "Reçois de l'aide pour trouver le livre ennuyant qui te fait dormir à chaque fois"
-    SET HELPER_NAME "Aide <ASKER> à trouver le livre ennuyant qui le fait dormir à chaque fois"
+    SET NAME "Trouver le livre ennuyeux qui endort tout le monde"
+    SET ASKER_NAME "Demande de l'aide pour trouver le livre ennuyeux qui t'endort à chaque fois"
+    SET HELPER_NAME "Aide <ASKER> à trouver le livre ennuyeux qui l'endort à chaque fois"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "ADULTS"
     SET CATEGORY "HIGH"
@@ -2254,14 +2254,14 @@ END
 
 REM : Find the best shoe for squashing that big bug (Find the most solid shoe)
 CLONE DEED "FindCategory" "FindBugShoe"
-    SET INSTRUCTIONS "Find bug-squashing shoe"
+    SET INSTRUCTIONS "Trouvez la chaussure pour écraser l'insecte"
     SET CATEGORY "SHOES"
 END
 
 DEF TASK "FindBugShoe"
-    SET NAME "Trouver la tapette à mouche"
-    SET ASKER_NAME "Demande de l'aide pour trouver la tapette à mouche"
-    SET HELPER_NAME "Aide <ASKER> à trouver la tapette à mouche"
+    SET NAME "Trouver la chaussure pour écraser l'insecte"
+    SET ASKER_NAME "Demande de l'aide pour trouver la chaussure qui écrasera l'insecte"
+    SET HELPER_NAME "Aide <ASKER> à trouver la chaussure qui écrasera l'insecte"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2275,14 +2275,14 @@ END
 
 REM : Find the best dry pasta for your weird little art project (Find noodle)
 CLONE DEED "FindCategory" "FindArtNoodle"
-    SET INSTRUCTIONS "Find the right pasta"
+    SET INSTRUCTIONS "Trouvez les bonnes pâtes"
     SET CATEGORY "NOODLE"
 END
 
 DEF TASK "FindArtNoodle"
-    SET NAME "Trouver la meilleure boite de pâte sèche pour un projet d'art bizarre"
-    SET ASKER_NAME "Demande de l'aide pour trouver la meilleure boite de pâte sèche pour un projet d'art bizarre"
-    SET HELPER_NAME "Aide <ASKER> à trouver la meilleure boite de pâte sèche pour un projet d'art bizarre"
+    SET NAME "Trouver les meilleures pâtes sèches pour un projet d'art bizarre"
+    SET ASKER_NAME "Demande de l'aide pour trouver les meilleures pâtes sèches pour un projet d'art bizarre"
+    SET HELPER_NAME "Aide <ASKER> à trouver les meilleures pâtes sèches pour un projet d'art bizarre"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "CHILDREN"
     SET CATEGORY "HIGH"
@@ -2296,13 +2296,13 @@ END
 
 REM : Whoops, lost the key to the handcuffs. Don't ask why we were using handcuffs, just find the key, will you? (Find key)
 CLONE DEED "FindCategory" "FindHandcuffKeys"
-    SET INSTRUCTIONS "Find the handcuff keys"
+    SET INSTRUCTIONS "Trouvez les clés des menottes"
     SET CATEGORY "KEYS"
 END
 
 DEF TASK "FindHandcuffKeys"
-    SET NAME "Whoops, j'ai perdu les clés de ces menottes..."
-    SET ASKER_NAME "Whoops, j'ai besoin d'aide pour trouver les clés de ces menottes..."
+    SET NAME "Oups, j'ai perdu les clés de ces menottes..."
+    SET ASKER_NAME "Oups, j'ai besoin d'aide pour trouver les clés de ces menottes..."
     SET HELPER_NAME "Aide <ASKER> à trouver les clés de ces menottes. Pourquoi il utilisait ces menottes ? Ne parlons pas de ça."
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "ADULTS"
@@ -2318,14 +2318,14 @@ END
 
 REM : Find the batteries you took out of that annoying toy (Find batteries)
 CLONE DEED "FindCategory" "FindToyBatteries"
-    SET INSTRUCTIONS "Find the annoying toy's batteries"
+    SET INSTRUCTIONS "Trouvez les piles du jouet énervant"
     SET CATEGORY "BATTERIES"
 END
 
 DEF TASK "FindToyBatteries"
-    SET NAME "Trouver la batterie que vous avez enlevé de ce jouet"
-    SET ASKER_NAME "Demande de l'aide pour trouver la batterie que vous avez enlevé de ce jouet"
-    SET HELPER_NAME "Aide <ASKER> à trouver la batterie qu'il a enlevé de ce jouet"
+    SET NAME "Trouver les piles que vous avez enlevées de ce jouet"
+    SET ASKER_NAME "Demande de l'aide pour trouver les piles que tu as enlevées de ce jouet"
+    SET HELPER_NAME "Aide <ASKER> à trouver les piles enlevées de ce jouet"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "ADULTS"
     SET CATEGORY "HIGH"
@@ -2339,14 +2339,14 @@ END
 
 REM : Find your lucky marble (Find marble)
 CLONE DEED "FindCategory" "FindLuckyMarble"
-    SET INSTRUCTIONS "Find the lucky marble"
+    SET INSTRUCTIONS "Trouvez la bille porte-bonheur"
     SET CATEGORY "MARBLES"
 END
 
 DEF TASK "FindLuckyMarble"
-    SET NAME "Trouver la bille de la chance"
-    SET ASKER_NAME "Demande de l'aide à quelqu'un pour trouver ta bille chanceuse"
-    SET HELPER_NAME "Aide <ASKER> à trouver sa bille chanceuse"
+    SET NAME "Trouver la bille porte-bonheur"
+    SET ASKER_NAME "Demande de l'aide pour trouver ta bille porte-bonheur"
+    SET HELPER_NAME "Aide <ASKER> à trouver sa bille porte-bonheur"
     SET CAPTAIN "EVERYONE"
     SET PARTICIPANT "CHILDREN"
     SET CATEGORY "HIGH"
@@ -2360,14 +2360,14 @@ END
 
 REM : Which pasta should you make for the school potluck? (find pasta)
 CLONE DEED "FindCategory" "FindPotluckNoodle"
-    SET INSTRUCTIONS "Find the right noodle"
+    SET INSTRUCTIONS "Trouvez les bonnes pâtes"
     SET CATEGORY "NOODLE"
 END
 
 DEF TASK "FindPotluckNoodle"
     SET NAME "Trouver les bonnes pâtes pour le repas de l'école"
     SET ASKER_NAME "Demande de l'aide pour trouver les meilleures pâtes pour le repas de l'école"
-    SET HELPER_NAME "Aide <ASKER> à trouver les meilleurs pâtes pour le repas de l'école"
+    SET HELPER_NAME "Aide <ASKER> à trouver les meilleures pâtes pour le repas de l'école"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2380,14 +2380,14 @@ END
 
 REM : Decide which old book you'll use to prop up a wobbly table (find book)
 CLONE DEED "FindCategory" "FindPropUpBook"
-    SET INSTRUCTIONS "Find the book"
+    SET INSTRUCTIONS "Trouvez le livre"
     SET CATEGORY "BOOK"
 END
 
 DEF TASK "FindPropUpBook"
-    SET NAME "Récupérer un vieux livre pour la table bancale"
-    SET ASKER_NAME "Demander de l'aide pour récupérer un vieux livre pour la table bancale"
-    SET HELPER_NAME "Aide <ASKER> à récupérer un vieux livre pour la table bancale"
+    SET NAME "Trouver un vieux livre pour caler la table bancale"
+    SET ASKER_NAME "Demande de l'aide pour trouver un vieux livre pour caler la table bancale"
+    SET HELPER_NAME "Aide <ASKER> à trouver un vieux livre pour caler la table bancale"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2401,13 +2401,13 @@ END
 
 REM : You have to reach a high shelf. Which chair is strong enough to support your weight? (find chair)
 CLONE DEED "FindCategory" "FindSturdyChair"
-    SET INSTRUCTIONS "Find sturdy chair"
+    SET INSTRUCTIONS "Trouvez une chaise solide"
     SET CATEGORY "CHAIRS"
 END
 
 DEF TASK "FindSturdyChair"
     SET NAME "Trouver une chaise assez résistante pour prendre un objet en hauteur"
-    SET ASKER_NAME "Demander de l'aide pour trouver une chaise assez résistante pour prendre un objet en hauteur"
+    SET ASKER_NAME "Demande de l'aide pour trouver une chaise assez résistante pour prendre un objet en hauteur"
     SET HELPER_NAME "Aide <ASKER> à trouver une chaise assez résistante pour prendre un objet en hauteur"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
@@ -2421,12 +2421,12 @@ END
 
 REM : Search for wallet
 CLONE DEED "SearchID" "SearchWallet"
-    SET INSTRUCTIONS "Search for parent's wallet"
+    SET INSTRUCTIONS "Cherchez le portefeuille de votre parent"
     SET CONTENT_ID "WALLET"
 END
 
 DEF TASK "SearchWallet"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2439,12 +2439,12 @@ END
 
 REM : Search for lip balm
 CLONE DEED "SearchID" "SearchLipBalm"
-    SET INSTRUCTIONS "Search for lost lip balm"
+    SET INSTRUCTIONS "Cherchez le baume à lèvres perdu"
     SET CONTENT_ID "LIPBALM"
 END
 
 DEF TASK "SearchLipBalm"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2457,12 +2457,12 @@ END
 
 REM : Search for insoles
 CLONE DEED "SearchID" "SearchInsoles"
-    SET INSTRUCTIONS "Search for parent's orthotic insoles"
+    SET INSTRUCTIONS "Cherchez les semelles orthopédiques de votre parent"
     SET CONTENT_ID "INSOLES"
 END
 
 DEF TASK "SearchInsoles"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2475,12 +2475,12 @@ END
 
 REM : Search for promise ring
 CLONE DEED "SearchID" "SearchPromiseRing"
-    SET INSTRUCTIONS "Search for teen's promise ring"
+    SET INSTRUCTIONS "Cherchez la bague de promesse de l'ado"
     SET CONTENT_ID "PROMISERING"
 END
 
 DEF TASK "SearchPromiseRing"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2493,12 +2493,12 @@ END
 
 REM : Search for birthday candles
 CLONE DEED "SearchID" "SearchBirthdayCandles"
-    SET INSTRUCTIONS "Search for birthday candles"
+    SET INSTRUCTIONS "Cherchez les bougies d'anniversaire"
     SET CONTENT_ID "CANDLES"
 END
 
 DEF TASK "SearchBirthdayCandles"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2511,12 +2511,12 @@ END
 
 REM : Search for lucky rabbit's foot
 CLONE DEED "SearchID" "SearchRabbitFoot"
-    SET INSTRUCTIONS "Search for lucky rabbit's foot"
+    SET INSTRUCTIONS "Cherchez la patte de lapin porte-bonheur"
     SET CONTENT_ID "RABBITFOOT"
 END
 
 DEF TASK "SearchRabbitFoot"
-    SET NAME "Chercher pour le pied du lapin chanceux"
+    SET NAME "Chercher la patte de lapin porte-bonheur"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2529,12 +2529,12 @@ END
 
 REM : Search for driver's license
 CLONE DEED "SearchID" "SearchDriversLicense"
-    SET INSTRUCTIONS "Search for driver's license"
+    SET INSTRUCTIONS "Cherchez le permis de conduire"
     SET CONTENT_ID "DRIVERSLICENSE"
 END
 
 DEF TASK "SearchDriversLicense"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2547,12 +2547,12 @@ END
 
 REM : Search for student ID
 CLONE DEED "SearchID" "SearchStudentID"
-    SET INSTRUCTIONS "Search for student ID"
+    SET INSTRUCTIONS "Cherchez la carte d'étudiant"
     SET CONTENT_ID "STUDENTID"
 END
 
 DEF TASK "SearchStudentID"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2566,12 +2566,12 @@ END
 
 REM : Search for hair tie
 CLONE DEED "SearchID" "SearchHairTie"
-    SET INSTRUCTIONS "Search for hair tie"
+    SET INSTRUCTIONS "Cherchez l'élastique à cheveux"
     SET CONTENT_ID "HAIRTIE"
 END
 
 DEF TASK "SearchHairTie"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2584,12 +2584,12 @@ END
 
 REM : Search for lost baseball
 CLONE DEED "SearchID" "SearchBaseball"
-    SET INSTRUCTIONS "Search for lost baseball"
+    SET INSTRUCTIONS "Cherchez la balle de baseball perdue"
     SET CONTENT_ID "BASEBALL"
 END
 
 DEF TASK "SearchBaseball"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2602,12 +2602,12 @@ END
 
 REM : Search for Grampa's dentures
 CLONE DEED "SearchID" "SearchDentures"
-    SET INSTRUCTIONS "Search for Grampa's dentures"
+    SET INSTRUCTIONS "Cherchez le dentier de papy"
     SET CONTENT_ID "DENTURES"
 END
 
 DEF TASK "SearchDentures"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2620,7 +2620,7 @@ END
 
 REM : Search for beeping
 CLONE DEED "SearchID" "SearchBeeping"
-    SET INSTRUCTIONS "Search for whatever's making that beeping noise"
+    SET INSTRUCTIONS "Cherchez ce qui fait ce bip"
     SET CONTENT_ID "BEEPING"
 END
 
@@ -2638,12 +2638,12 @@ END
 
 REM : Search for ink cartridge
 CLONE DEED "SearchID" "SearchInkCartridge"
-    SET INSTRUCTIONS "Search for cyan ink cartridge"
+    SET INSTRUCTIONS "Cherchez la cartouche d'encre cyan"
     SET CONTENT_ID "INKCARTRIDGE"
 END
 
 DEF TASK "SearchInkCartridge"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2656,12 +2656,12 @@ END
 
 REM : Search for glass eye
 CLONE DEED "SearchID" "SearchGlassEye"
-    SET INSTRUCTIONS "Search for Grandma's glass eye"
+    SET INSTRUCTIONS "Cherchez l'œil de verre de mamie"
     SET CONTENT_ID "GLASSEYE"
 END
 
 DEF TASK "SearchGlassEye"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2674,12 +2674,12 @@ END
 
 REM : Search word jumble
 CLONE DEED "SearchID" "SearchWordJumble"
-    SET INSTRUCTIONS "Search for the word elephant in this word jumble"
+    SET INSTRUCTIONS "Cherchez le mot éléphant dans ce mélimélo de lettres"
     SET CONTENT_ID "WORDJUMBLE"
 END
 
 DEF TASK "SearchWordJumble"
-    SET NAME "Recherche du mot 'éléphant' dans ce jeu de mot"
+    SET NAME "Chercher le mot 'éléphant' dans ces mots mêlés"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2692,12 +2692,12 @@ END
 
 REM : Search for thumbtack
 CLONE DEED "SearchID" "SearchThumbTack"
-    SET INSTRUCTIONS "Search for dropped thumbtack"
+    SET INSTRUCTIONS "Cherchez la punaise tombée par terre"
     SET CONTENT_ID "THUMBTACK"
 END
 
 DEF TASK "SearchThumbTack"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2710,12 +2710,12 @@ END
 
 REM : Search for state quarter collection
 CLONE DEED "SearchID" "SearchQuarters"
-    SET INSTRUCTIONS "Search for state quarter collection"
+    SET INSTRUCTIONS "Cherchez la collection de pièces de 2 euros commémoratives"
     SET CONTENT_ID "QUARTERS"
 END
 
 DEF TASK "SearchQuarters"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2728,12 +2728,12 @@ END
 
 REM : Search for the thingy we got to put on the keys so we wouldn't lose them
 CLONE DEED "SearchID" "SearchThingy"
-    SET INSTRUCTIONS "Search for the thingy we got to put on the keys so we wouldn't lose them"
+    SET INSTRUCTIONS "Cherchez le machin qu'on a acheté pour accrocher aux clés pour ne plus les perdre"
     SET CONTENT_ID "THINGY"
 END
 
 DEF TASK "SearchThingy"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2746,12 +2746,12 @@ END
 
 REM : Search for the 6th DVD from the special edition box set of "Time Mime"
 CLONE DEED "SearchID" "SearchTimeMime"
-    SET INSTRUCTIONS "Search for the 6th DVD from the special edition box set of 'Time Mime'"
+    SET INSTRUCTIONS "Cherchez le 6e DVD du coffret collector de « Time Mime »"
     SET CONTENT_ID "TIMEMIME"
 END
 
 DEF TASK "SearchTimeMime"
-    SET NAME "Où est cette chose ?"
+    SET NAME "Où est passé ce truc ?"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2764,12 +2764,12 @@ END
 
 REM : Search for embarrassing motivational note (it is VERY embarrassing!)
 CLONE DEED "SearchID" "SearchMotivationalNote"
-    SET INSTRUCTIONS "Search for embarrassing motivational note (it is VERY embarrassing!)"
+    SET INSTRUCTIONS "Cherchez le mot de motivation gênant (TRÈS gênant !)"
     SET CONTENT_ID "MOTIVATIONALNOTE"
 END
 
 DEF TASK "SearchMotivationalNote"
-    SET NAME "Cherche une note motivante embarrassante (c'est TRES embarrassant !)"
+    SET NAME "Chercher le mot de motivation gênant (TRÈS gênant !)"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2782,12 +2782,12 @@ END
 
 REM : Search for a place to bury the ruined salad
 CLONE DEED "SearchID" "SearchRuinedSalad"
-    SET INSTRUCTIONS "Search for a place to bury the ruined salad"
+    SET INSTRUCTIONS "Cherchez un endroit où enterrer la salade ratée"
     SET CONTENT_ID "RUINEDSALAD"
 END
 
 DEF TASK "SearchRuinedSalad"
-    SET NAME "Cherche une place pour enterrer une salade"
+    SET NAME "Chercher un endroit où enterrer la salade ratée"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "HIGH"
     SET THEME "SEARCH_FIND"
@@ -2800,14 +2800,14 @@ END
 
 REM : Travel groceries
 CLONE DEED "TravelCategory" "TravelGrocery"
-    SET INSTRUCTIONS "Go pick up groceries"
+    SET INSTRUCTIONS "Allez faire les courses"
     SET CATEGORY "GROCERY"
 END
 
 DEF TASK "TravelGrocery"
-    SET NAME "Aller à l'épicerie"
+    SET NAME "Faire les courses"
     SET ASKER_NAME "Faites-vous conduire à l'épicerie"
-    SET HELPER_NAME "Emmener <ASKER> à l'épicerie"
+    SET HELPER_NAME "Emmenez <ASKER> à l'épicerie"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "HIGH"

@@ -1,18 +1,18 @@
-MAIN(Voisin commère): Qu'on fait Han et Sean cette nuit dans leur propriété privée ?!
+MAIN(Voisine commère): Qu'ont fait Han et Sean cette nuit chez eux ?!
 -FIGHT-> Ils se sont battus
--SMOOCH-> Ils se sont aimés
--ASTRO-> Ils ont faire de l'astrophysique
+-SMOOCH-> Ils se sont embrassés
+-ASTRO-> Ils ont fait de l'astrophysique
 -NONE-> Je ne m'occupe pas de ça
 
 
-FIGHT(Voisin commère): Continuez !
+FIGHT(Voisine commère): Continuez !
 -SUCCESS-> Avec des mots !!!
 
-SMOOCH(Voisin commère): Continuez !
--SUCCESS-> Avec la lanque !!!
+SMOOCH(Voisine commère): Continuez !
+-SUCCESS-> Avec la langue !!!
 
-ASTRO(Voisin commère): De l'astrophysique romantique ?
--SUCCESS-> Est ce qu'il y a un autre type d'astrophysique ?
+ASTRO(Voisine commère): De l'astrophysique romantique ?
+-SUCCESS-> Il y a un autre type d'astrophysique ?
 
-NONE(Voisin commère): Vous n'êtes pas fun.
+NONE(Voisine commère): Vous n'êtes pas drôle.
 -FAILURE-> D'accord monsieur le voyeur.

@@ -2,9 +2,9 @@ DEF EPISODE "HousePest"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Nuisible d'outre-mondes"
-    SET DESCRIPTION "Mauvaise nouvelle ! La famille a un petit problème de rongeurs. Et par petit rongeur, on veut dire <font color='#AF0000'>une chauve-souris démoniaque</font>. Il semble que la créature se soit échappée du monde souterrain et soit cachée quelque part dans la maison. Bonne chance !"
-    SET SUCCESS_MESSAGE "Comme une chauve-souris sortie d'Hadès... la chauve-souris retourne chez Hadès ! Nous vous pardonnons d'avoir utilisé un peu de magie pour chasser cette maudite bestiole. Mais à partir de maintenant, nous vous encourageons à vous occuper des nuisibles comme les humains le font normalement : en lâchant une grosse enclume sur eux."
-    SET FAILURE_MESSAGE "Il semble que cette vile vermine ailée vive maintenant avec vous. Elle s'enfouira profondément dans vos murs, diminuant la valeur de revente de votre maison, hantant vos cauchemars et murmurant des insultes très personnelles lorsque vous êtes seul."
+    SET DESCRIPTION "Mauvaise nouvelle ! La famille a un petit problème de rongeur. Et par « petit rongeur », nous voulons dire « <font color='#AF0000'>chauve-souris démoniaque</font> ». La bestiole se serait échappée des enfers et se cacherait quelque part dans la maison. Bonne chance !"
+    SET SUCCESS_MESSAGE "Une chauve-souris sortie des enfers... retourne aux enfers ! Nous vous pardonnons d'avoir utilisé un peu de magie pour chasser cette maudite bestiole. Mais désormais, occupez-vous des nuisibles comme des humains normaux : en leur lâchant une grosse enclume dessus."
+    SET FAILURE_MESSAGE "Cette créature volante des enfers a élu domicile chez vous. Elle va faire son nid dans vos murs, faire baisser le prix de votre maison, s'inviter dans vos rêves et commenter tous vos défauts dès que vous serez seuls."
 
 
     REM : ------------------------------
@@ -45,11 +45,11 @@ REM : Define this episode's story tasks below
 
 REM : Get a morning snack
 CLONE DEED "SwipeUp" "BatSnack1"
-    SET INSTRUCTIONS "Prenez des chips de plantain frites"
+    SET INSTRUCTIONS "Prenez des chips de plantain"
 END
 
 CLONE DEED "Nothing3" "BatSnack2"
-    SET INSTRUCTIONS "Il y a de petites marques de morsure dans CHAQUE chips"
+    SET INSTRUCTIONS "Il y a de petites traces de morsure sur CHAQUE chips"
 END
 
 CLONE DEED "SwipeDown" "BatSnack3"
@@ -86,7 +86,7 @@ CLONE DEED "Tap1" "BatVacuum3"
 END
 
 DEF TASK "BatVacuum"
-    SET NAME "Try to vacuum"
+    SET NAME "Essayer de passer l'aspirateur"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -111,15 +111,15 @@ CLONE DEED "Rotate180" "SearchBat2"
 END
 
 CLONE DEED "Nothing3" "SearchBat3"
-    SET INSTRUCTIONS "...elle est juste derrière-vous"
+    SET INSTRUCTIONS "...elle est juste derrière vous"
 END
 
 CLONE DEED "QuickTap5" "SearchBat4"
-    SET INSTRUCTIONS "COURREZ!!!"
+    SET INSTRUCTIONS "COUREZ !!!"
 END
 
 DEF TASK "SearchBat"
-    SET NAME "Chercher la maison pour la chauve-souris"
+    SET NAME "Chercher la chauve-souris dans la maison"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -140,7 +140,7 @@ REM : ------------------------------------
 
 REM : Lay out bait for bat
 CLONE DEED "Tap3" "LayBatTrap1"
-    SET INSTRUCTIONS "Disposez des plantains frais frits"
+    SET INSTRUCTIONS "Disposez des bananes plantains tout juste frites"
 END
 
 CLONE DEED "Rotate90" "LayBatTrap2"
@@ -148,7 +148,7 @@ CLONE DEED "Rotate90" "LayBatTrap2"
 END
 
 CLONE DEED "Hold5" "LayBatTrap3"
-    SET INSTRUCTIONS "Jouez le jeu de l'attente"
+    SET INSTRUCTIONS "Prenez votre mal en patience"
 END
 
 DEF TASK "LayBatTrap"
@@ -275,7 +275,7 @@ CLONE DEED "ScrubShort" "WatchBatTrap4"
 END
 
 DEF TASK "WatchBatTrap"
-    SET NAME "Regardez le piège à chauve-souris en action"
+    SET NAME "Regarder le piège à chauve-souris en action"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -294,7 +294,7 @@ END
 
 REM : Call exterminator/exorcist
 CLONE DEED "PhoneID" "CallBatExterminator"
-    SET INSTRUCTIONS "Appelez Rodent Capture & Rapture"
+    SET INSTRUCTIONS "Appelez Capture et Ravissement de Rongeurs"
     SET CONTENT_ID "RODENT_RAP"
 END
 
@@ -317,7 +317,7 @@ CLONE DEED "DialogID" "TalkBatExterminator"
 END
 
 DEF TASK "TalkBatExterminator"
-    SET NAME "Expliquer à l'exterminateur paranormal le problème de 'chauve-souris' 'bat'"
+    SET NAME "Expliquer à l'exterminateur paranormal le problème de 'chauve-souris'"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

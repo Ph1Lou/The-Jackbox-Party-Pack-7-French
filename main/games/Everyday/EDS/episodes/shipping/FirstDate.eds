@@ -2,9 +2,9 @@ DEF EPISODE "FirstDate"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Le 4e cercle de l'engagement"
-    SET DESCRIPTION "L'amour est dans l'air ! L'adolescent préféré de tout le monde ramène à la maison sa <font color='#AF0000'>toute première moitié</font>. Et il est humain ! C'est à la famille de s'assurer que le rendez-vous se déroule sans accroc."
-    SET SUCCESS_MESSAGE "Selon nos sources, votre famille n'était pas trop embarrassante et Riley a dit que vous étiez 'Belzé-beau' ! Un crush qui est mignon et qui peut faire des jeux de mots ?! Jackpot !"
-    SET FAILURE_MESSAGE "Nous prévoyons que vous continuerez à voir Riley pendant un certain temps, mais que vous ne parlerez plus jamais de cette nuit embarrassante, embarrassante. Quand vous évoquerez le concept de parents, ses yeux se fermeront et il regardera au loin."
+    SET DESCRIPTION "Il y a de l'amour dans l'air ! Notre ado infernal préféré ramène à la maison sa <font color='#AF0000'>toute première conquête</font>. Et elle est humaine ! À la famille de faire en sorte que le rendez-vous se passe sans accroc."
+    SET SUCCESS_MESSAGE "D'après nos sources, votre famille n'a pas été TROP gênante, et Riley vous a trouvé « Belzé-beau » ! Mignon et doué en jeux de mots ? Jackpot !"
+    SET FAILURE_MESSAGE "Nous prédisons que vous continuerez à voir Riley quelque temps, mais sans jamais reparler de cette soirée terriblement, terriblement gênante. Dès qu'il sera question de parents, son regard se perdra dans le vide."
 
 
     REM : ------------------------------
@@ -81,7 +81,7 @@ END
 
 REM : Phone teen's dating friend
 CLONE DEED "PhoneID" "PhoneRiley"
-    SET INSTRUCTIONS "Téléphonez 'teen's dating friend'"
+    SET INSTRUCTIONS "Téléphonez à Riley"
     SET CONTENT_ID "RILEY"
 END
 
@@ -201,7 +201,7 @@ CLONE DEED "Hold5" "WaitSmile2"
 END
 
 CLONE DEED "Tap1" "TakeWhatYouGet"
-    SET INSTRUCTIONS "Prenez juste ce que vous pouvez avoir"
+    SET INSTRUCTIONS "Tant pis, prenez-la comme ça"
 END
 
 DEF TASK "CouplePhoto"

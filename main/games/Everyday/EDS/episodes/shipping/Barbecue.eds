@@ -2,9 +2,9 @@ DEF EPISODE "Barbecue"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Soleil et Barbecue"
-    SET DESCRIPTION "L'été est là et il est temps de se détendre autour d'un <font color='#AF0000'>barbecue</font> avec les voisins. La famille parviendra-t-elle à organiser une barbecue normale sans inviter tout le voisinage, ou bien sera-t-elle passée à la moulinette ?"
-    SET SUCCESS_MESSAGE "Nos informateurs rapportent que votre petite fiesta en plein air était juteuse, savoureuse, et assaisonnée ! Quand il s'agit de griller, votre famille a vraiment le coup de main. Je vous attends dans mon bureau pour organiser ce que vous savez faire le mieux."
-    SET FAILURE_MESSAGE "Nos grilleurs professionnels ont entendu dire que votre barbecue était surpeuplé, collant, et qu'il n'offrait même pas une option décente de kebab ! Amusez-vous bien à réhabiliter votre pelouse en ruine, avec un peu de salmonelle."
+    SET DESCRIPTION "L'été est là, et c'est l'heure d'un <font color='#AF0000'>barbecue tranquille</font> avec les voisins. La famille parviendra-t-elle à organiser un barbecue humain normal sans inviter tout le quartier, ou finira-t-elle sur le gril ?"
+    SET SUCCESS_MESSAGE "Selon nos informateurs, votre petite fiesta en plein air était juteuse, savoureuse et assaisonnée juste comme il faut ! Côté cuisson, votre famille est à point. Enfin, vous voyez l'idée."
+    SET FAILURE_MESSAGE "Nos critiques barbecue infiltrés rapportent que le vôtre était bondé, collant, et qu'il n'y avait même pas de brochettes dignes de ce nom ! Amusez-vous bien à réparer votre pelouse en ruine, avec un soupçon de salmonelle."
 
 
     REM : ------------------------------
@@ -71,7 +71,7 @@ CLONE DEED "QuickTap5" "SecretMarinade2"
 END
 
 CLONE DEED "Nothing3" "SecretMarinade3"
-    SET INSTRUCTIONS "Laissez la mariner"
+    SET INSTRUCTIONS "Laissez-la mariner"
 END
 
 CLONE DEED "Nothing4" "SecretMarinade4"

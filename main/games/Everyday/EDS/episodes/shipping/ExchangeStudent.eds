@@ -2,9 +2,9 @@ DEF EPISODE "ExchangeStudent"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Un échange équitable"
-    SET DESCRIPTION "Un <font color='#AF0000'>étudiant d'échange</font> de Pearly Gates, Iowa reste avec la famille pour le week-end. Essayez de faire en sorte qu'il se sente comme chez lui, n'est-ce pas ?"
-    SET SUCCESS_MESSAGE "Notre réseau de mamans nous a informés que l'étudiant s'est senti bien accueilli dans votre maison. Félicitations pour avoir appris comment les gens devraient s'entendre, une leçon que la plupart d'entre nous ont apprise au jardin d'enfants. Oh, et gardez cette recette de thé glacé !"
-    SET FAILURE_MESSAGE "Pas de chance, hôtes. Nous avons entendu dire que votre étudiant ne s'est pas du tout senti enveloppé dans l'amour de votre unité familiale ! Puisse chaque gorgée de thé glacé rafraîchissant être marquée par le souvenir de votre échec."
+    SET DESCRIPTION "Un étudiant de Pearly Gates, dans l'Iowa, vient passer le week-end dans la famille pour un <font color='#AF0000'>échange scolaire</font>. Faites en sorte qu'il se sente chez lui, d'accord ?"
+    SET SUCCESS_MESSAGE "Notre réseau de mamans nous informe que l'étudiant s'est senti le bienvenu chez vous. Bravo, vous avez appris à vivre avec les autres, une leçon que la plupart d'entre nous retiennent dès la maternelle. Oh, et gardez bien cette recette de thé glacé !"
+    SET FAILURE_MESSAGE "Pas de chance, les hôtes. Il paraît que votre étudiant ne s'est pas du tout senti entouré de l'amour de votre famille ! Que chaque gorgée de thé glacé bien frais vous brûle du souvenir de votre échec."
 
 
     REM : ------------------------------
@@ -214,7 +214,7 @@ END
 
 REM : Call student's parents
 CLONE DEED "DialogID" "CallExParents"
-    SET INSTRUCTIONS "Appelez 'Exchange student's parents'"
+    SET INSTRUCTIONS "Appelez les parents de l'élève étranger"
     SET CONTENT_ID "EXCHANGESTUDENT_PARENT"
 END
 

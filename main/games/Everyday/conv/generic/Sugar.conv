@@ -1,7 +1,7 @@
 MAIN(Voisin): Je peux vous emprunter du sucre ?
 -SURE-> Bien sûr
 -NOPE-> Non
--ONE-> Juste une pierre de sucre ?
+-ONE-> Un seul morceau ?
 -BORROW-> Emprunter ?
 
 SURE(Voisin): Vous êtes trop doux !
@@ -10,7 +10,7 @@ SURE(Voisin): Vous êtes trop doux !
 NOPE(Voisin): ...Désolé
 -FAILURE-> Ma réserve de sucre m'a fait perdre tellement d'amis.
 
-ONE(Voisin): Je vais prendre deux pierres si c'est possible
+ONE(Voisin): Deux morceaux, si c'est possible
 -SUCCESS-> Oui bien sûr !
 
 BORROW(Voisin): Oui je vous le rends à mon retour

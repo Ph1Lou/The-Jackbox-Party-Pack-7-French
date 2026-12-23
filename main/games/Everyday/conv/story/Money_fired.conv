@@ -1,4 +1,4 @@
-MAIN(Manager): Pourquoi n'avez-vous pas pris votre poste ?
+MAIN(Manager): Pourquoi n'êtes-vous pas venu travailler ?
 -CAR-> Problème de voiture....?
 -TIME-> Heure d'été...?
 -WOLF-> Des loups sauvages en fuite...?
@@ -10,8 +10,8 @@ CAR(Manager): Je respecte votre honnêteté, mais vous êtes viré.
 TIME(Manager): Je respecte votre honnêteté, mais vous êtes viré.
 -SUCCESS-> ...logique.
 
-WOLF(Kids): Vous êtes clairement en train de mentir... vous êtes viré!
+WOLF(Manager): Vous mentez, c'est évident... vous êtes viré !
 -SUCCESS-> Bien! Laissez les loups gagner!
 
-LIKE(Kids): Bonnes nouvelles! Vous n'aurez plus à le faire!
--SUCCESS-> ...J'me demande si ils vont continuer à me payer?
+LIKE(Manager): Bonnes nouvelles! Vous n'aurez plus à le faire!
+-SUCCESS-> ...Je me demande s'ils vont continuer à me payer.

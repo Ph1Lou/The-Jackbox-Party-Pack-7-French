@@ -2,9 +2,9 @@ DEF EPISODE "SchoolPlay"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Jouer le rôle"
-    SET DESCRIPTION "L'école primaire monte une production de 'Un tramway nommé tramway #124B'. La famille sera-t-elle les <font color='#AF0000'>vedettes du spectacle</font>, ou sera-t-elle obligée de 'quitter le train en marche' ?"
-    SET SUCCESS_MESSAGE "Nous avons entendu dire que quelques 'Bravos' et 'Bravissimos' étaient de mise ! Le spectacle était un spectacle transcendant de théâtre moderne. Merci d'avoir apporté au divertissement humain la classe dont il avait tant besoin."
-    SET FAILURE_MESSAGE "Il semble que les dizaines de critiques de théâtre que nous avons envoyés n'ont pas aimé votre 'production'. À cause de votre petit coup d'éclat, le club de théâtre a été obligé de se dissoudre complètement. Vous êtes contents ? C'est une école de FOOTBALL maintenant !"
+    SET DESCRIPTION "L'école primaire monte la pièce « Un tramway nommé Tramway n° 124B ». La famille sera-t-elle la <font color='#AF0000'>vedette du spectacle</font>, ou devra-t-elle descendre au prochain arrêt ?"
+    SET SUCCESS_MESSAGE "Il paraît que les « bravo » et les « bravissimo » sont de rigueur ! La représentation fut un sommet du théâtre moderne. Merci d'avoir apporté un peu de classe au divertissement humain, qui en avait bien besoin."
+    SET FAILURE_MESSAGE "Il semble que les dizaines de critiques de théâtre que nous avons envoyés n'aient PAS aimé votre « spectacle ». À cause de vos bêtises, le club de théâtre a dû fermer pour de bon. Vous êtes contents ? C'est une école de FOOTBALL maintenant !"
 
 
     REM : ------------------------------
@@ -112,7 +112,7 @@ CLONE DEED "Hold2" "CastSheet3"
 END
 
 CLONE DEED "QuickTap3" "CastSheet4"
-    SET INSTRUCTIONS "Courez vers l'avant de la ligne!"
+    SET INSTRUCTIONS "Foncez au début de la file !"
 END
 
 DEF TASK "CastSheet"
@@ -135,7 +135,7 @@ END
 
 REM : Long for lost days of stardom
 CLONE DEED "Hold3" "LongLostStar1"
-    SET INSTRUCTIONS "Dépoussiérez un vieux cliché"
+    SET INSTRUCTIONS "Dépoussiérez une vieille photo de vous"
 END
 
 CLONE DEED "SwipeBase" "LongLostStar2"
@@ -148,11 +148,11 @@ CLONE DEED "Nothing2" "LongLostStar3"
 END
 
 CLONE DEED "Tap3" "LongLostStar4"
-    SET INSTRUCTIONS "Vivez indirectement ce que vivent les enfants"
+    SET INSTRUCTIONS "Vivez votre rêve à travers les enfants"
 END
 
 DEF TASK "LongLostStar"
-    SET NAME "Devenir nostalgique des jours perdus de la célébrité"
+    SET NAME "Repenser à vos heures de gloire perdues"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -292,12 +292,12 @@ REM : ------------------------------------------------
 
 REM : Drive to opening night
 CLONE DEED "TravelCategory" "SchoolPlayTravel"
-    SET INSTRUCTIONS "Conduisez à la soirée d'ouverture !"
+    SET INSTRUCTIONS "Conduisez à la première !"
     SET CATEGORY "THEATER"
 END
 
 DEF TASK "SchoolPlayTravel"
-    SET NAME "Conduire à la soirée d'ouverture !"
+    SET NAME "Conduire à la première !"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -310,15 +310,15 @@ END
 
 REM : Impress cool theater kids
 CLONE DEED "Tap1" "ImpressTheater1"
-    SET INSTRUCTIONS "Discuter de la ville de New York"
+    SET INSTRUCTIONS "Parlez de New York"
 END
 
 CLONE DEED "SwipeUp" "ImpressTheater2"
-    SET INSTRUCTIONS "Montrer le casque"
+    SET INSTRUCTIONS "Montrez le casque"
 END
 
 CLONE DEED "Hold2" "ImpressTheater3"
-    SET INSTRUCTIONS "Faites une pause cool"
+    SET INSTRUCTIONS "Prenez une pose cool"
 END
 
 CLONE DEED "Nothing2" "ImpressTheater4"
@@ -346,7 +346,7 @@ END
 REM : Set up camcorder
 CLONE DEED "Gizmos3" "Camcorder"
     SET INSTRUCTIONS "Configurez le caméscope"
-    SET NAME "HOME CAM HD"
+    SET NAME "CAMÉRA MAISON HD"
 END
 
 DEF TASK "Camcorder"

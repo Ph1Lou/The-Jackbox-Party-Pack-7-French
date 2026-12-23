@@ -1,7 +1,7 @@
 REM : Cool Down in Front of Open Fridge
 
 CLONE DEED "SwipeLeft" "CoolFridgeStep1"
-    SET INSTRUCTIONS "Ouvrez la porte de frigo"
+    SET INSTRUCTIONS "Ouvrez la porte du frigo"
 END
 
 CLONE DEED "Nothing5" "CoolFridgeStep2"
@@ -13,7 +13,7 @@ CLONE DEED "Nothing5" "CoolFridgeStep3"
 END
 
 DEF TASK "CoolFridge"
-    SET NAME "Se raffraichir devant le frigo"
+    SET NAME "Se rafraîchir devant le frigo"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
     SET CANCELER "SelfishCanceler"
@@ -33,12 +33,12 @@ END
 
 REM : Call psychic hotline
 CLONE DEED "PhoneCategory" "PhonePsychic"
-    SET INSTRUCTIONS "Perdez de l'argent en appelant 'psychic hotline'"
+    SET INSTRUCTIONS "Gaspillez de l'argent en appelant un voyant"
     SET CATEGORY "PSYCHIC"
 END
 
 DEF TASK "PhonePsychic"
-    SET NAME "Perdre de l'argent en appelant 'psychic hotline'"
+    SET NAME "Gaspiller de l'argent en appelant un voyant"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "SELFISH"
     SET THEME "SELFISH"

@@ -2,9 +2,9 @@ DEF EPISODE "NewCar"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Imp My Ride"
-    SET DESCRIPTION "La famille a acheté une <font color='#AF0000'>voiture flambant neuve</font> et tout le monde en est amoureux. Mais pourra-t-elle survivre à sa première semaine à la résidence des Devils ?"
-    SET SUCCESS_MESSAGE "Grâce à votre entretien méticuleux, la nouvelle voiture sera un membre chéri de la famille pendant des années. Au moins jusqu'à ce que quelqu'un vomisse sur le siège arrière."
-    SET FAILURE_MESSAGE "Une voiture perd la moitié de sa valeur lorsqu'elle sort du parking, et toute sa valeur lorsque cette famille en a la charge."
+    SET DESCRIPTION "La famille a acheté une <font color='#AF0000'>voiture flambant neuve</font>, et tout le monde en est fou. Mais survivra-t-elle à sa première semaine chez les Devils ?"
+    SET SUCCESS_MESSAGE "Grâce à votre entretien méticuleux, la nouvelle voiture sera un membre chéri de la famille pendant des années. Du moins, jusqu'à ce que quelqu'un vomisse sur la banquette arrière."
+    SET FAILURE_MESSAGE "Une voiture perd la moitié de sa valeur en sortant de chez le concessionnaire, et le reste quand cette famille s'en occupe."
 
 
     REM : ------------------------------

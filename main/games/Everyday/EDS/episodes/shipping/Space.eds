@@ -2,9 +2,9 @@ DEF EPISODE "Space"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Les Devils dans l'espace"
-    SET DESCRIPTION "Des enfers jusqu'à <font color='#AF0000'>l'espace</font>, la famille va là où aucun diable n'est allé auparavant lorsqu'elle est choisie pour être lancée en orbite."
+    SET DESCRIPTION "Des enfers jusqu'à <font color='#AF0000'>l'espace</font>, la famille va là où aucun diable n'est jamais allé : elle a été choisie pour être envoyée en orbite."
     SET SUCCESS_MESSAGE "C'est un petit pas pour la banlieue, un pas de géant pour les démons. Et vous avez fait tout ça pour votre sponsor, la nourriture pour chiens Poocho ! Poocho, la première nourriture pour chien dans l'espace !"
-    SET FAILURE_MESSAGE "Nos espions de la NASA nous ont dit que le lancement était un échec cuisant. Si vous aviez pris votre mission au sérieux, vous auriez pu quitter l'atmosphère. Nous avons vu de meilleurs entraînements dans les vidéos de yoga de célébrités."
+    SET FAILURE_MESSAGE "D'après nos espions à la NASA, le lancement a été un échec lamentable. Si vous aviez pris votre mission au sérieux, vous auriez peut-être quitté l'atmosphère. Nous avons vu de meilleurs entraînements dans des vidéos de yoga de célébrités."
 
 
     REM : ------------------------------
@@ -142,14 +142,14 @@ END
 
 REM : Train in space simulator
 CLONE DEED "Gizmos6" "SpaceSim"
-    SET INSTRUCTIONS "Entraînez-vous dans un simulateur d'espace"
+    SET INSTRUCTIONS "Entraînez-vous dans un simulateur spatial"
     SET NAME "Space-O-Tron 99"
 END
 
 DEF TASK "SpaceSim"
-    SET NAME "S'entraîner dans un simulateur d'espace"
-    SET ASKER_NAME "Demandez de l'aide pour vous entraîner dans le simulateur d'espace"
-    SET HELPER_NAME "Aidez <ASKER> à s'entraîner dans le simulateur d'espace"
+    SET NAME "S'entraîner dans un simulateur spatial"
+    SET ASKER_NAME "Demandez de l'aide pour vous entraîner dans le simulateur spatial"
+    SET HELPER_NAME "Aidez <ASKER> à s'entraîner dans le simulateur spatial"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -165,14 +165,14 @@ REM : -----------------------------------------------------
 REM : Learn how to use space toilet
 CLONE DEED "Gizmos12" "SpaceToilet"
     SET INSTRUCTIONS "Apprenez à utiliser les toilettes de l'espace"
-    SET NAME "Space Toilet"
+    SET NAME "Toilettes spatiales"
     SET TEXT_GIZMO_CHANCE_RATIO 0
 END
 
 DEF TASK "SpaceToilet"
-    SET NAME "Apprendre à comment utiliser des toilettes de l'espace"
-    SET ASKER_NAME "Demandez de l'aide pour apprendre à comment utiliser les toilettes de l'espace"
-    SET HELPER_NAME "Aidez <ASKER> à apprendre à comment utiliser les toilerres de l'espace"
+    SET NAME "Apprendre à utiliser les toilettes de l'espace"
+    SET ASKER_NAME "Demandez de l'aide pour apprendre à utiliser les toilettes de l'espace"
+    SET HELPER_NAME "Aidez <ASKER> à apprendre à utiliser les toilettes de l'espace"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -203,7 +203,7 @@ END
 
 REM : Train in swimming pool
 CLONE DEED "SwipeDown" "SpaceSwim1"
-    SET INSTRUCTIONS "Mettrez votre casque"
+    SET INSTRUCTIONS "Mettez votre casque"
 END
 
 CLONE DEED "SwipeDown" "SpaceSwim2"
@@ -211,7 +211,7 @@ CLONE DEED "SwipeDown" "SpaceSwim2"
 END
 
 CLONE DEED "ScrubLong" "SpaceSwim3"
-    SET INSTRUCTIONS "Poussez dans l'eau"
+    SET INSTRUCTIONS "Avancez dans l'eau"
 END
 
 CLONE DEED "Tap3" "SpaceSwim4"
@@ -243,7 +243,7 @@ CLONE DEED "DialogID" "MeetSkip"
 END
 
 DEF TASK "MeetSkip"
-    SET NAME "Parlez avec le légendaire commandant Skip Moonley, astronaute"
+    SET NAME "Parler avec le légendaire commandant Skip Moonley, astronaute"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -274,7 +274,7 @@ END
 
 DEF TASK "OxygenScrubber"
     SET NAME "S'entraîner à réparer l'épurateur d'oxygène"
-    SET ASKER_NAME "Demandez de l'aide pour s'entraîner à réparer l'épurateur d'oxygène"
+    SET ASKER_NAME "Demandez de l'aide pour vous entraîner à réparer l'épurateur d'oxygène"
     SET HELPER_NAME "Aidez <ASKER> à s'entraîner à réparer l'épurateur d'oxygène"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
@@ -320,7 +320,7 @@ CLONE DEED "FindID" "AstroFindBook"
 END
 
 DEF TASK "AstroFindBook"
-    SET NAME "Trouver un livre d'astrophysique text book"
+    SET NAME "Trouver un livre d'astrophysique"
     SET ASKER_NAME "Demandez de l'aide pour trouver un livre d'astrophysique"
     SET HELPER_NAME "Aidez <ASKER> à trouver un livre d'astrophysique"
     SET CAPTAIN "EVERYONE"

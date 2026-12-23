@@ -2,9 +2,9 @@ DEF EPISODE "Pool"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "L'eau est bonne"
-    SET DESCRIPTION "Les jours deviennent de plus en plus chauds, alors notre famille en feu tente de se rafraîchir grâce à une <font color='#AF0000'>nouvelle piscine de jardin</font>. S'amuseront-ils au soleil ou feront-ils une crise dans le gouffre à argent ?"
-    SET SUCCESS_MESSAGE "Rafraîchissement atteint ! Vous êtes maintenant officiellement la famille cool avec une piscine. Rendez-vous tous les jours pour le reste de l'été !"
-    SET FAILURE_MESSAGE "Il semble qu'une construction de mauvaise qualité et des compétences sociales médiocres ont fait échouer votre mission de rafraîchissement. En quelques minutes, la piscine se fissure, inondant tout dans un rayon de trois pâtés de maisons. Le bon côté des choses, c'est que la maison entière est maintenant une piscine."
+    SET DESCRIPTION "Il fait de plus en plus chaud, alors notre famille de feu essaie de se rafraîchir avec une <font color='#AF0000'>nouvelle piscine</font> dans le jardin. Va-t-elle nager dans le bonheur, ou se noyer dans les factures ?"
+    SET SUCCESS_MESSAGE "Mission rafraîchissement accomplie ! Vous êtes maintenant officiellement la famille cool qui a une piscine. On passe vous voir tous les jours jusqu'à la fin de l'été !"
+    SET FAILURE_MESSAGE "On dirait qu'une construction bâclée et un piètre sens du contact ont fait couler votre mission rafraîchissement. En quelques minutes, la piscine se fissure et inonde trois pâtés de maisons à la ronde. Le bon côté, c'est que toute la maison est devenue une piscine."
 
 
     REM : ------------------------------
@@ -77,7 +77,7 @@ END
 
 REM : Order pool parts online
 CLONE DEED "Instructions5" "OrderPoolParts"
-    SET INSTRUCTIONS "Commander des parties de la piscine en ligne"
+    SET INSTRUCTIONS "Commandez des pièces de piscine en ligne"
 
     SET MECHANIC_0 "TAP_3"
     SET INSTRUCTIONS_0 "Allez sur le site de Bargain Ben's Discount Swimming Supplies"
@@ -93,8 +93,8 @@ END
 
 DEF TASK "OrderPoolParts"
     SET NAME "Commander des pièces de piscine en ligne"
-    SET ASKER_NAME "Demandez de l'aide pour commander des parties de la piscine en ligne"
-    SET HELPER_NAME "Aidez <ASKER> à commander des parties de la piscine en ligne"
+    SET ASKER_NAME "Demandez de l'aide pour commander des pièces de piscine en ligne"
+    SET HELPER_NAME "Aidez <ASKER> à commander des pièces de piscine en ligne"
     SET CAPTAIN "MATURE"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "STORY"
@@ -136,7 +136,7 @@ DEF TASK "SwimDryLand"
 END
 
 CLONE DEED "PhoneCategory" "InviteFriendsPool1"
-    SET INSTRUCTIONS "Appelez votre BFF"
+    SET INSTRUCTIONS "Appelez votre meilleur ami"
     SET CATEGORY "RESIDENCE"
 END
 
@@ -170,7 +170,7 @@ CLONE DEED "TapAll" "BuildPool1"
 END
 
 CLONE DEED "Nothing3" "BuildPool2"
-    SET INSTRUCTIONS "Vous avez fait un mauvais travail parce que vous n'êtes pas des constructeurs"
+    SET INSTRUCTIONS "C'est raté, parce que vous n'êtes pas des constructeurs"
     SET PARTICIPATION "ALL"
 END
 
@@ -244,7 +244,7 @@ CLONE DEED "QuickTap5" "KidContractor3"
 END
 
 CLONE DEED "Rotate360" "KidContractor4"
-    SET INSTRUCTIONS "Utilisez le foret"
+    SET INSTRUCTIONS "Utilisez la perceuse"
 END
 
 CLONE DEED "Nothing1" "KidContractor5"
@@ -303,7 +303,7 @@ CLONE DEED "ScrubMedium" "Sunscreen1"
 END
 
 CLONE DEED "Hold2" "Sunscreen2"
-    SET INSTRUCTIONS "Flex!"
+    SET INSTRUCTIONS "Contractez !"
 END
 
 CLONE DEED "Nothing2" "Sunscreen3"
@@ -311,7 +311,7 @@ CLONE DEED "Nothing2" "Sunscreen3"
 END
 
 CLONE DEED "Hold2" "Sunscreen4"
-    SET INSTRUCTIONS "Flex!!!"
+    SET INSTRUCTIONS "Contractez !!!"
 END
 
 DEF TASK "Sunscreen"
@@ -346,7 +346,7 @@ CLONE DEED "SwipeDown" "DivingMove3"
 END
 
 DEF TASK "DivingMove"
-    SET NAME "Montrer l'ultime mouvement de plongée"
+    SET NAME "Montrer le plongeon ultime"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"

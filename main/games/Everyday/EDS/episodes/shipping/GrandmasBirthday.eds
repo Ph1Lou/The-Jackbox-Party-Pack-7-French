@@ -2,9 +2,9 @@ DEF EPISODE "GrandmasBirthday"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Un démon pour le dîner"
-    SET DESCRIPTION "C'est le<font color='#AF0000'>666e anniversaire de Grand-mère Pazuzu</font>, et même si c'est un démon maléfique à trois têtes que personne n'aime, la famille lui organise une fête."
-    SET SUCCESS_MESSAGE "Nous avons été ravis d'apprendre que le 666e anniversaire de Grand-mère Pazuzu s'est déroulée sans accroc. Fêter l'anniversaire d'un parent ennuyeux est une tradition humaine de longue date, tout comme les pique-niques au bureau et le fait de prétendre aimer les pulls faits maison."
-    SET FAILURE_MESSAGE "Nous avons appris que l'anniversaire de Mamie Pazuzu a été un véritable désastre. Nos plantes dans sa maison de retraite nous ont dit qu'elle ne voulait pas se taire sur le fait qu'elle avait passé un moment terrible. Pour votre gouverne, ne vous attendez pas à voir l'un de vos noms sur le testament."
+    SET DESCRIPTION "C'est le <font color='#AF0000'>666e anniversaire de Grand-mère Pazuzu</font>, et même si c'est une démone à trois têtes que personne n'aime, la famille lui organise une fête."
+    SET SUCCESS_MESSAGE "Nous sommes ravis d'apprendre que le 666e anniversaire de Grand-mère Pazuzu s'est déroulé sans accroc. Fêter l'anniversaire d'une parente pénible est une vieille tradition humaine, tout comme les pique-niques d'entreprise et faire semblant d'aimer les pulls tricotés maison."
+    SET FAILURE_MESSAGE "Nous avons appris que l'anniversaire de Grand-mère Pazuzu avait été un désastre complet. Nos taupes à la maison de retraite racontent qu'elle n'arrête pas de s'en plaindre. Pour info, ne vous attendez pas à figurer sur le testament."
 
     REM : ------------------------------
 
@@ -109,18 +109,18 @@ END
 REM : Call Friend
 
 CLONE DEED "PhoneID" "CallHecuba"
-    SET INSTRUCTIONS "Appelez Aunt Hecuba"
+    SET INSTRUCTIONS "Appelez Tante Hécube"
     SET CONTENT_ID "HECUBA"
 END
 
 CLONE DEED "DialogBase" "GrandmaCallFriend"
-    SET INSTRUCTIONS "Parlez à Tante Hecuba"
+    SET INSTRUCTIONS "Parlez à Tante Hécube"
     SET CONTENT_ID "GRANDMAS_FRIEND"
 END
 
 DEF TASK "CallFriendGrandma"
     SET DURATION <8H>
-    SET NAME "Inviter Tante Hecuba à la fête"
+    SET NAME "Inviter Tante Hécube à la fête"
     SET CATEGORY "STORY"
     SET THEME "STORY"
 
@@ -142,7 +142,7 @@ END
 
 REM : Handmade present
 CLONE TASK "MakeSlimeMess" "GrandmaHandmadeGift"
-    SET NAME "Offrir à Grand-mère un cadeau fait maison"
+    SET NAME "Fabriquer un cadeau pour Grand-mère"
     SET CATEGORY "STORY"
     SET THEME "STORY"
     SET CAPTAIN "CHILDREN"

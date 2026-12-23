@@ -1,24 +1,24 @@
-MAIN(Marty): Vous êtes sur Marty and the Fuzz Drive-Time Radio ! Vous êtes à quelques questions de gagner un nouveau lave-linge séchant !
--EXCITED-> Woo, yeah !
--EXCITED-> Yeah, woo !
+MAIN(Marty): Vous écoutez La Matinale de Marty et la Flicaille ! Vous êtes à quelques questions de gagner un nouveau lave-linge séchant !
+-EXCITED-> Wouh, ouais !
+-EXCITED-> Ouais, wouh !
 
-EXCITED(Marty): Quel animal animal australien est connu pour sauté haut
+EXCITED(Marty): Quel animal australien est connu pour sauter haut ?
 -WRONG-> Facile, c'est un chien !
 -WRONG-> Cheval. Je pense que c'est un cheval.
 -KANGAROO-> Kangourou ?
 
-KANGAROO(Marty): Correcte ! Prochaine question, H20 est la fomule chimique pour
--WRONG-> Le ketcup !
+KANGAROO(Marty): Correct ! Question suivante : H2O est la formule chimique de
+-WRONG-> Le ketchup !
 -WRONG-> Hmm... Le vinaigre ?
 -WATER-> Oh... Heu... Je crois que c'est... L'eau !
 
-WATER(Marty): Dernière question ! D'après les mythes, quel monstre à corne vit dans les enfers ?
+WATER(Marty): Dernière question ! D'après les mythes, quel monstre à cornes vit aux enfers ?
 -WIN-> Les diables.
--WIN-> Oh, celle là est une bonne question. Peut-être que ce sont les démons ?
--WIN-> Juste comme ça, je vais dire que ce sont les démons.
+-WIN-> Oh, ça, c'est une bonne question. Peut-être les démons ?
+-WIN-> Au hasard, je vais dire les démons.
 
 WRONG(Marty): Wow, vous avez vraiment loupé cette question. Vous perdez.
 -FAILURE-> Mince, je voulais vraiment ce lave-linge séchant.
 
 WIN(Marty): Félicitations, nous avons un gagnant !
--SUCCESS-> Enfin, mon propre lave-linge que je ne vais pas avoir à partagé avec ma famille.
+-SUCCESS-> Enfin un lave-linge rien qu'à moi, que je n'aurai pas à partager avec ma famille.

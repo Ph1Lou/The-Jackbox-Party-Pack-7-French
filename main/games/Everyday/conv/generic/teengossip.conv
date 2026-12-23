@@ -1,30 +1,30 @@
 MAIN(Carl): Allons-y.
 -ETHEL-> Qu'avez-vous sur Ethel ?
--MITCH-> Des potins sur Mictch ?
--FRUMP-> Que fais Mr. Frump ?
+-MITCH-> Des potins sur Mitch ?
+-FRUMP-> Que fait M. Frump ?
 
 ETHEL(Carl): OH MON DIEU, mon préféré ! Vous savez que son père connait Al l'étrange ?
 -ETHEL2-> Oui...
 -ETHEL2-> Heu pas vraiment...
 
-ETHEL2(Carl): Et bien c'est un MENSONGE. Ils sont allés dans le même lycée mais avec plusieurs années d'intervale.
+ETHEL2(Carl): Eh bien, c'est un MENSONGE. Ils sont allés dans le même lycée, mais à plusieurs années d'intervalle.
 -ETHEL3-> SCANDALE !
--ETHEL3-> C'est tout ce que vous avait ?
--ETHEL3-> J'ai recontré Mad Mikkelsens.
+-ETHEL3-> C'est tout ce que vous avez ?
+-ETHEL3-> J'ai rencontré Mads Mikkelsen.
 
 ETHEL3(Carl): Et son incisive inférieure gauche ? Totalement fausse. Elle l'a perdue dans un accident de water-polo quand elle avait 15 ans et un dentiste l'a remplacée.
 -END-> C'EST. SUPER.
 -END-> Ce n'est pas... commun...
--END-> Mads était un amour. Comment on peut l'imaginer ?
+-END-> Mads était un amour. Qui l'aurait cru ?
 
-MITCH(Carl): Mitch ? On entend dire qu'il est sur une banane.
--MITCH2-> Dis moi !
+MITCH(Carl): Mitch ? Il paraît qu'il suit un régime banane.
+-MITCH2-> Dis-moi !
 -MITCH2-> Attends, quoi ?
 
 MITCH2(Carl): Pas d'autre nourriture que des bananes. Et pas de liquide sauf le jus de poulet.
 -MITCH3-> Il faut que j'essaie ça.
 -MITCH3-> Et ça marche, Mitch est trop beau
--MITCH3-> C'est degoutant.
+-MITCH3-> C'est dégoûtant.
 
 MITCH3(Carl): Bien sûr, il ne s'y tiendra jamais. C'est comme la mode de la gélatine et du jus de palourde de l'année dernière.
 -END-> C'est vrai.
@@ -33,18 +33,18 @@ MITCH3(Carl): Bien sûr, il ne s'y tiendra jamais. C'est comme la mode de la gé
 
 FRUMP(Carl): Tu vas adorer ça. Hier, dans la classe de Frump, Bobby Qualidee a lâché toutes les grenouilles ! Elles sautaient partout comme des folles et Frump était tellement en colère qu'il a commencé à faire ce cri aigu qu'il fait tant !
 -FRUMP2-> LA FARCE DU SIÈCLE
--FRUMP2-> Bobby est si drôle ! Il devrait sérieusement être sur SNL.
+-FRUMP2-> Bobby est si drôle ! Il devrait vraiment passer à la télé.
 -FRUMP2-> Attendez... les grenouilles de dissection ?
 
-FRUMP2(Carl): Tout le monde savait que Bobby l'a fait mais Frump ne l'a pas vu. Alors il courait partout en demandant à tout le monde d'avouer. J'ai presque perdu la tête !
+FRUMP2(Carl): Tout le monde savait que c'était Bobby, mais Frump n'avait rien vu. Alors il courait partout en exigeant des aveux. J'ai failli craquer !
 -FRUMP3-> Je ne peux pas croire que j'ai manqué ça !
 -FRUMP3-> Bobby et moi devrions sortir ensemble, non ? Est-ce que c'est fou ?
--FRUMP32-> Les grenouilles de la dissection auraient été mortes, non ?
+-FRUMP3-> Des grenouilles de dissection, elles devraient être mortes, non ?
 
-FRUMP3(Carl): Il a essayé de coller toute la classe jusqu'à ce que le vice principal dise qu'il ne pouvait pas. Il avait l'air si triste...
+FRUMP3(Carl): Il a voulu coller toute la classe, mais le proviseur adjoint a dit qu'il n'avait pas le droit. Il avait l'air si triste...
 -END-> Cela s'est terminé sur une note mélancolique mais je suis quand même ravi.
 -END-> Je dois inviter Bobby à danser ? Je rigole bien sûr, hahahaha
--END-> Est ce que Bobby est un nécromancié ?
+-END-> Est-ce que Bobby est un nécromancien ?
 
 
 END(Carl): Bref, voilà les dernières nouvelles.

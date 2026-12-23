@@ -1,18 +1,18 @@
-MAIN(Voisin): Est ce que je peux récupérer mon frisbee ?
+MAIN(Voisin): Est-ce que je peux récupérer mon frisbee ?
 -NEVER-> Jamais !
 -YEP-> Ouais !
--MAYBE-> Peur-être !
+-MAYBE-> Peut-être !
 -PLEASE-> Le voici ! Il est maudit !
 
 
-NEVER(Voisin): WAHHH!!!!
+NEVER(Voisin): OUINNN !!!!
 -FAILURE-> Pourquoi je fais pleurer tout le monde ?
 
 YEP(Voisin): Merci !
 -SUCCESS-> Je suis un héros.
 
 MAYBE(Voisin): Vous pouvez jouer avec nous.
--SUCCESS-> C'est un deal !
+-SUCCESS-> Marché conclu !
 
 PLEASE(Voisin): Je ne crois pas qu'il est maudit.
 -SUCCESS-> Alors comment il défie la gravité ?!?!

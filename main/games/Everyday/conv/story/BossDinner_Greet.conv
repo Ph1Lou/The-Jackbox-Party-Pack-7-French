@@ -5,21 +5,21 @@ MAIN(Boss): Bonsoir.
 
 POLITE(Boss): Où dois-je mettre mon manteau ?
 -TAKECOAT-> Je vous le prends!
--WHOCARES-> Qui s'en soucie.
+-WHOCARES-> On s'en fiche.
 -WHOCARES-> Jetez-le par terre.
 
-TAKECOAT(Boss): Et bien, merci!
--SUCCESS-> Je suis en train de gérer ça!
+TAKECOAT(Boss): Eh bien, merci !
+-SUCCESS-> Je gère à fond !
 
 WHOCARES(Boss): Hum... Je vais juste l'accrocher ?
--SOUNDSGOOD-> Très bien!
+-SOUNDSGOOD-> Très bien !
 -WHOCARES2-> J'AI DIT : ON S'EN FICHE.
 
 WHOCARES2(Boss): Je regrette déjà d'avoir accepté ça.
 -SUCCESS-> Je ne sais pas ce que j'ai fait de mal.
 
 SOUNDSGOOD(Boss): Super, je suppose.
--SUCCESS-> Je suis en train de gérer ça!
+-SUCCESS-> Je gère à fond !
 
 PARK(Boss): Oui, quelque chose ne va pas ?
 -WHOCARES2-> Ouais, votre stupide voiture bloque ma vue sur la belle rue.

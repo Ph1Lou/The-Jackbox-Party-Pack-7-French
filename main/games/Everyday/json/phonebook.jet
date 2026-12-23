@@ -10,7 +10,7 @@
             {
                 "id": "ACTLIKE",
                 "category": "ACTIVITY",
-                "name": "Act Like You've Been There Drama School",
+                "name": "Cours de théâtre Fais Comme Si de Rien",
                 "number": "9795678"
             },
             {
@@ -40,7 +40,7 @@
             {
                 "id": "DOCAJAY",
                 "category": "DOCTOR",
-                "name": "Ajay Gilderoy, MD",
+                "name": "Dr Ajay Gilderoy, médecin",
                 "number": "5376976"
             },
             {
@@ -52,13 +52,13 @@
             {
                 "id": "ALFRED_J._CH",
                 "category": "POSTOFFICE",
-                "name": "Alfred J. Charon Post Office",
+                "name": "Bureau de poste Alfred J. Charon",
                 "number": "6423217"
             },
             {
                 "id": "ALL-IS-FROST",
                 "category": "DESSERT",
-                "name": "All-Is-Frost Ice Cream",
+                "name": "Glacier Tout Givré",
                 "number": "4564567"
             },
             {
@@ -70,25 +70,25 @@
             {
                 "id": "ANGRY_GEESE_",
                 "category": "PARK",
-                "name": "Angry Geese Park",
+                "name": "Parc des Oies Furax",
                 "number": "3737322"
             },
             {
                 "id": "ANIMAL_CONTR",
                 "category": "ANIMALCONTROL",
-                "name": "Animal Control",
+                "name": "Fourrière",
                 "number": "8856663"
             },
             {
                 "id": "ANNEK",
                 "category": "SHOPPING",
-                "name": "Anne's House of Door Keys",
+                "name": "La Maison des Clés d'Anne",
                 "number": "9812681"
             },
             {
                 "id": "ANTENNA_RIPP",
                 "category": "ERRAND",
-                "name": "Antenna Rippers Car Wash",
+                "name": "Station de lavage Arrache-Antenne",
                 "number": "8227788"
             },
             {
@@ -118,37 +118,37 @@
             {
                 "id": "ASTERTRAIN",
                 "category": "TRAIN",
-                "name": "Aster Roth Train Station",
+                "name": "Gare d'Aster Roth",
                 "number": "9873000"
             },
             {
                 "id": "FLEMM",
                 "category": "STORY",
-                "name": "Aunt Flemm",
+                "name": "Tante Flemm",
                 "number": "8815432"
             },
             {
                 "id": "HECUBA",
                 "category": "STORY",
-                "name": "Aunt Hecuba",
+                "name": "Tante Hécube",
                 "number": "2105999"
             },
             {
                 "id": "THE_BACON_BA",
                 "category": "FOOD",
-                "name": "The Bacon Barn",
+                "name": "La Grange à Bacon",
                 "number": "5676789"
             },
             {
                 "id": "BASKETS_OF_R",
                 "category": "FOOD",
-                "name": "Baskets of Robins",
+                "name": "Corbeilles de Rouges-gorges",
                 "number": "9693587"
             },
             {
                 "id": "BASS_INSTINC",
                 "category": "ACTIVITY",
-                "name": "Bass Instincts Guitar Lessons",
+                "name": "Cours de guitare Basse Instinct",
                 "number": "4566229"
             },
             {
@@ -166,25 +166,25 @@
             {
                 "id": "BESHAVE_YOUR",
                 "category": "BARBER",
-                "name": "Beshave Yourself",
+                "name": "Rase-toi Bien",
                 "number": "9812681"
             },
             {
                 "id": "BIGBAND_INTE",
                 "category": "UTILITIES",
-                "name": "BigBand Internet Service",
+                "name": "Fournisseur internet BigBand",
                 "number": "8498765"
             },
             {
                 "id": "BIGROCK",
                 "category": "MUSEUM",
-                "name": "Big Rock Astronomical Observatory",
+                "name": "Observatoire astronomique du Gros Caillou",
                 "number": "2225577"
             },
             {
                 "id": "BIG_SNAKE_PO",
                 "category": "PARK",
-                "name": "Big Snake Pond",
+                "name": "Étang du Grand Serpent",
                 "number": "2522345"
             },
             {
@@ -196,19 +196,19 @@
             {
                 "id": "BILLS_BANKRU",
                 "category": "THEATER",
-                "name": "Bill's Bankrupt Independent Theater",
+                "name": "Cinéma d'art et d'essai En Faillite de Bill",
                 "number": "9556665"
             },
             {
                 "id": "BOBO’S:_HOME",
                 "category": "FOOD",
-                "name": "Bobo’s: Home of the Thrown Kebabs",
+                "name": "Chez Bobo : le temple du kebab volant",
                 "number": "9878484"
             },
             {
                 "id": "BOB_ROBSON’S",
                 "category": "CAR",
-                "name": "Bob Robson’s Single-Use Autos",
+                "name": "Voitures jetables de Bob Robson",
                 "number": "7895432"
             },
             {
@@ -226,7 +226,7 @@
             {
                 "id": "BRASSY_BREND",
                 "category": "ACTIVITY",
-                "name": "Brassy Brenda's Trumpet Lessons",
+                "name": "Cours de trompette de Brenda la Cuivrée",
                 "number": "3635678"
             },
             {
@@ -238,7 +238,7 @@
             {
                 "id": "BROKEN_SEAT_",
                 "category": "THEATER",
-                "name": "Broken Seat Cinemas",
+                "name": "Cinémas Siège Cassé",
                 "number": "5678888"
             },
             {
@@ -250,13 +250,13 @@
             {
                 "id": "BUG-B-BYE-BY",
                 "category": "EXTERMINATOR",
-                "name": "Bug-B-Bye-Bye Exterminators",
+                "name": "Désinsectisation Bye Bye Bébêtes",
                 "number": "5024242"
             },
             {
                 "id": "BUILD-A-BRA-",
                 "category": "SHOPPING",
-                "name": "Build-A-Bra-Workshop",
+                "name": "L'Atelier du Soutien-Gorge",
                 "number": "8580099"
             },
             {
@@ -268,19 +268,19 @@
             {
                 "id": "THE_BUTTER_T",
                 "category": "FOOD",
-                "name": "The Butter Trough",
+                "name": "L'Auge à Beurre",
                 "number": "9650000"
             },
             {
                 "id": "BUYNFOOD",
                 "category": "GROCERY",
-                "name": "Buy 'n Food",
+                "name": "Achète 'n Bouffe",
                 "number": "8631010"
             },
             {
                 "id": "BY-THE-POUND",
                 "category": "FOOD",
-                "name": "By-The-Pound Buffet",
+                "name": "Buffet au Kilo",
                 "number": "6784444"
             },
             {
@@ -292,7 +292,7 @@
             {
                 "id": "CAKED_N_LOAD",
                 "category": "DESSERT",
-                "name": "Caked n' Loaded",
+                "name": "Gâteaux et Gâtés",
                 "number": "6662345"
             },
             {
@@ -304,7 +304,7 @@
             {
                 "id": "CANDOKENDU",
                 "category": "ACTIVITY",
-                "name": "Can-Do Kendo",
+                "name": "Kendo Toujours",
                 "number": "8762220"
             },
             {
@@ -322,13 +322,13 @@
             {
                 "id": "THE_CAR_SIDE",
                 "category": "CAR",
-                "name": "The Car Side",
+                "name": "Le Côté Auto",
                 "number": "3203339"
             },
             {
                 "id": "CASH_4_GOLD_",
                 "category": "ERRAND",
-                "name": "Cash 4 Gold 4 Seeds 4 Less",
+                "name": "Cash 4 Or 4 Graines 4 Moins",
                 "number": "4443894"
             },
             {
@@ -340,7 +340,7 @@
             {
                 "id": "CAVE_O’_SAVI",
                 "category": "SHOPPING",
-                "name": "Cave O’ Savings",
+                "name": "La Caverne aux Économies",
                 "number": "4321554"
             },
             {
@@ -352,13 +352,13 @@
             {
                 "id": "CERAMIC",
                 "category": "ACTIVITY",
-                "name": "Ceramic Panic",
+                "name": "Céramique Panique",
                 "number": "9312929"
             },
             {
                 "id": "CHAP_PIER",
                 "category": "ERRAND",
-                "name": "Chap-Pier-One",
+                "name": "Chap-Pier-Un",
                 "number": "5432220"
             },
             {
@@ -382,43 +382,43 @@
             {
                 "id": "CHIKN_4_U",
                 "category": "FOOD",
-                "name": "Chikn 4 U",
+                "name": "Pou-Lait 4 U",
                 "number": "6788881"
             },
             {
                 "id": "THE_CHILI_FO",
                 "category": "FOOD",
-                "name": "The Chili Fountain",
+                "name": "La Fontaine à Chili",
                 "number": "7890001"
             },
             {
                 "id": "CHOIRBEWARE",
                 "category": "ACTIVITY",
-                "name": "Choir Beware Singing Lessons",
+                "name": "Cours de chant Gare au Chœur",
                 "number": "3764440"
             },
             {
                 "id": "CIRQUE_DU_SQ",
                 "category": "ENTERTAINMENT",
-                "name": "Cirque du Squirrel",
+                "name": "Cirque de l'Écureuil",
                 "number": "5954554"
             },
             {
                 "id": "CITYHALL",
                 "category": "GOV",
-                "name": "City Hall",
+                "name": "Mairie",
                 "number": "9876543"
             },
             {
                 "id": "C.J._O’BALLY",
                 "category": "FOOD",
-                "name": "C.J. O’Ballyhoo’s American Eatery",
+                "name": "Le Grill Américain de C.J. O'Boucan",
                 "number": "5357777"
             },
             {
                 "id": "CLEARANCE-ME",
                 "category": "TELEMARKETING",
-                "name": "Clearance-Meat Jerky Club",
+                "name": "Club du Bœuf Séché en Promo",
                 "number": "7877740"
             },
             {
@@ -436,25 +436,25 @@
             {
                 "id": "CLOVERTONS_R",
                 "category": "ACTIVITY",
-                "name": "Cloverton's Rec Center",
+                "name": "Centre de loisirs de Cloverton",
                 "number": "3218666"
             },
             {
                 "id": "CONTAINER",
                 "category": "SHOPPING",
-                "name": "Container Contentment",
+                "name": "Le Bonheur du Bocal",
                 "number": "7652222"
             },
             {
                 "id": "CONTEMPORARY",
                 "category": "MUSEUM",
-                "name": "Contemporary Art Museum For Dads",
+                "name": "Musée d'art contemporain pour papas",
                 "number": "9841234"
             },
             {
                 "id": "CORAL’S_JR._",
                 "category": "FOOD",
-                "name": "Coral’s Jr. Seafood",
+                "name": "Fruits de mer de Corail Junior",
                 "number": "7121234"
             },
             {
@@ -466,7 +466,7 @@
             {
                 "id": "DOCCORKY",
                 "category": "DOCTOR",
-                "name": "Corky Zigzag, MD",
+                "name": "Dr Corky Zigzag, médecin",
                 "number": "9870123"
             },
             {
@@ -526,7 +526,7 @@
             {
                 "id": "KITTY_CARE",
                 "category": "VET",
-                "name": "Decent Kitty Care",
+                "name": "Soins Félins Corrects",
                 "number": "9374999"
             },
             {
@@ -544,13 +544,13 @@
             {
                 "id": "DEVILS_FAMIL",
                 "category": "HOME",
-                "name": "Devils Family",
+                "name": "Famille Devils",
                 "number": "5529481"
             },
             {
                 "id": "DIRT_PILE_PA",
                 "category": "PARK",
-                "name": "Dirt Pile Park",
+                "name": "Parc du Tas de Terre",
                 "number": "5433939"
             },
             {
@@ -562,37 +562,37 @@
             {
                 "id": "DOG_CAT",
                 "category": "VET",
-                "name": "Dog & Cat Repair",
+                "name": "Réparation de Chiens et Chats",
                 "number": "4390000"
             },
             {
                 "id": "DONNA_CHAFFI",
                 "category": "ACTIVITY",
-                "name": "Donna Chaffington's Dance Studio",
+                "name": "Studio de danse de Donna Chaffington",
                 "number": "7379876"
             },
             {
                 "id": "DOUG’S_YOGA_",
                 "category": "SHOPPING",
-                "name": "Doug’s Yoga and Bait",
+                "name": "Yoga et Appâts chez Doug",
                 "number": "4328222"
             },
             {
                 "id": "DRAWING-A-BL",
                 "category": "SHOPPING",
-                "name": "Drawing-A-Blank Art Supplies",
+                "name": "Fournitures d'art Page Blanche",
                 "number": "3727799"
             },
             {
                 "id": "MEOWSKI",
                 "category": "VET",
-                "name": "Dr. Meowski DVM",
+                "name": "Dr Miaouski, vétérinaire",
                 "number": "4327069"
             },
             {
                 "id": "DUMPY’S_DISC",
                 "category": "SHOPPING",
-                "name": "Dumpy’s Discount Cargo Pants",
+                "name": "Pantacourts Cargo à Prix Cassés de Dumpy",
                 "number": "5671356"
             },
             {
@@ -604,7 +604,7 @@
             {
                 "id": "EERIEACRES",
                 "category": "NURSINGHOME",
-                "name": "Eerie Acres Retirement Home",
+                "name": "Maison de retraite Les Lugubres Prairies",
                 "number": "5275550"
             },
             {
@@ -616,7 +616,7 @@
             {
                 "id": "EMILY",
                 "category": "SHOPPING",
-                "name": "Emily's Slightly Corrupted Gems",
+                "name": "Les Bijoux Légèrement Maudits d'Emily",
                 "number": "7770999"
             },
             {
@@ -628,7 +628,7 @@
             {
                 "id": "E.ROY_FINLEY",
                 "category": "DENTIST",
-                "name": "E.Roy Finley, DDS",
+                "name": "E. Roy Finley, dentiste",
                 "number": "9658104"
             },
             {
@@ -640,13 +640,13 @@
             {
                 "id": "FANCIFUL_AUN",
                 "category": "SHOPPING",
-                "name": "Fanciful Aunt Home Decor",
+                "name": "Déco Tata Fantaisie",
                 "number": "3457018"
             },
             {
                 "id": "FANCY_PANTS_",
                 "category": "THEATER",
-                "name": "Fancy Pants Cinemas",
+                "name": "Cinémas Chic Choc",
                 "number": "3891450"
             },
             {
@@ -664,19 +664,19 @@
             {
                 "id": "FERGUSONS_DI",
                 "category": "ACTIVITY",
-                "name": "Ferguson's Discount Piano Lessons",
+                "name": "Cours de piano au rabais de Ferguson",
                 "number": "4440123"
             },
             {
                 "id": "FINEAID",
                 "category": "PHARMACY",
-                "name": "Fine Aid Pharmacy",
+                "name": "Pharmacie Bien Aidé",
                 "number": "7955678"
             },
             {
                 "id": "FIXISIN",
                 "category": "CONTRACTOR",
-                "name": "The-Fix-Is-In Construction",
+                "name": "Construction C'est Dans la Poche",
                 "number": "8768765"
             },
             {
@@ -694,7 +694,7 @@
             {
                 "id": "FOGGY_LAGOON",
                 "category": "PARK",
-                "name": "Foggy Lagoon Park",
+                "name": "Parc du Lagon Brumeux",
                 "number": "4341234"
             },
             {
@@ -706,13 +706,13 @@
             {
                 "id": "FRAGRANTPHIL",
                 "category": "TAXI",
-                "name": "Fragrant Phil's Taxi Service",
+                "name": "Taxis de Phil le Parfumé",
                 "number": "9872224"
             },
             {
                 "id": "DOCFRANK",
                 "category": "DOCTOR",
-                "name": "Frank Spongeman, MD",
+                "name": "Dr Frank Spongeman, médecin",
                 "number": "9230001"
             },
             {
@@ -724,7 +724,7 @@
             {
                 "id": "THE_GABERDIN",
                 "category": "SHOPPING",
-                "name": "The Gaberdine Joey: Aussie Kids Clothing",
+                "name": "Le Kangourou Chic : vêtements australiens pour enfants",
                 "number": "7896271"
             },
             {
@@ -754,19 +754,19 @@
             {
                 "id": "GAS_N_SUSHI",
                 "category": "FOOD",
-                "name": "Gas N’ Sushi",
+                "name": "Essence 'n Sushi",
                 "number": "5654443"
             },
             {
                 "id": "GEARS_N_BEER",
                 "category": "CAR",
-                "name": "Gears N Beers Autoshop and Brewery",
+                "name": "Garage-brasserie Pignons et Pressions",
                 "number": "6782512"
             },
             {
                 "id": "GENTLYUSED",
                 "category": "GROCERY",
-                "name": "Gently Used Produce",
+                "name": "Fruits et Légumes de Seconde Main",
                 "number": "7433535"
             },
             {
@@ -802,7 +802,7 @@
             {
                 "id": "THE_GREASY_F",
                 "category": "FOOD",
-                "name": "The Greasy Fork",
+                "name": "La Fourchette Grasse",
                 "number": "2625757"
             },
             {
@@ -814,7 +814,7 @@
             {
                 "id": "THE_GRISTLE_",
                 "category": "FOOD",
-                "name": "The Gristle Spot",
+                "name": "Le Coin du Cartilage",
                 "number": "9391234"
             },
             {
@@ -826,19 +826,19 @@
             {
                 "id": "HAM_BY_THE_F",
                 "category": "FOOD",
-                "name": "Ham By The Foot",
+                "name": "Jambon au Mètre",
                 "number": "2471082"
             },
             {
                 "id": "HAND_TURKEY_",
                 "category": "MUSEUM",
-                "name": "Hand Turkey Art Museum",
+                "name": "Musée de la Dinde en Forme de Main",
                 "number": "9347654"
             },
             {
                 "id": "THE_HAPPY_BO",
                 "category": "FOOD",
-                "name": "The Happy Bowel Vegan Buffet",
+                "name": "Buffet végan L'Intestin Heureux",
                 "number": "7655049"
             },
             {
@@ -850,7 +850,7 @@
             {
                 "id": "HAPPY_SCALES",
                 "category": "ERRAND",
-                "name": "Happy Scales Lizard Salon",
+                "name": "Salon pour lézards Écailles Heureuses",
                 "number": "7653210"
             },
             {
@@ -862,7 +862,7 @@
             {
                 "id": "HEAPIN’_HEAP",
                 "category": "CAR",
-                "name": "Heapin’ Heaps o’ Heaps",
+                "name": "Des Tas et des Tas de Tas",
                 "number": "4185000"
             },
             {
@@ -892,31 +892,31 @@
             {
                 "id": "IMP_FANCY",
                 "category": "MAGAZINE",
-                "name": "Imp Fancy",
+                "name": "Diablotin Magazine",
                 "number": "4447722"
             },
             {
                 "id": "INFERNAL_AFF",
                 "category": "MAGAZINE",
-                "name": "Infernal Affairs",
+                "name": "Affaires Infernales",
                 "number": "7221333"
             },
             {
                 "id": "INSECT_RELOC",
                 "category": "EXTERMINATOR",
-                "name": "Insect Relocation Services",
+                "name": "Relogement d'Insectes",
                 "number": "5676999"
             },
             {
                 "id": "THE_INTERNAT",
                 "category": "MUSEUM",
-                "name": "The International Museum of Corn Dogs",
+                "name": "Musée International du Corn Dog",
                 "number": "4237676"
             },
             {
                 "id": "INVESTINAL_F",
                 "category": "ERRAND",
-                "name": "Investinal Fortitude Savings and Loan",
+                "name": "Caisse d'épargne Courage Intestinal",
                 "number": "3339988"
             },
             {
@@ -934,7 +934,7 @@
             {
                 "id": "JANET_BORGLE",
                 "category": "DENTIST",
-                "name": "Janet Borgleman, DDS",
+                "name": "Janet Borgleman, dentiste",
                 "number": "3218765"
             },
             {
@@ -958,13 +958,13 @@
             {
                 "id": "JEN’S_VEGAN_",
                 "category": "SHOPPING",
-                "name": "Jen’s Vegan Bathmats",
+                "name": "Tapis de bain végans de Jen",
                 "number": "4695599"
             },
             {
                 "id": "JIM_JAMES_JO",
                 "category": "DENTIST",
-                "name": "Jim James Jonatheux, DDS",
+                "name": "Jim James Jonatheux, dentiste",
                 "number": "6788281"
             },
             {
@@ -1006,7 +1006,7 @@
             {
                 "id": "JOHN’S_IRREG",
                 "category": "SHOPPING",
-                "name": "John’s Irregular Casket Shop",
+                "name": "Cercueils Irréguliers de John",
                 "number": "5551747"
             },
             {
@@ -1018,19 +1018,19 @@
             {
                 "id": "JOS_JOSKENS_",
                 "category": "SHOPPING",
-                "name": "Jos Joskens Yo-Yo's",
+                "name": "Les Yo-Yo de Jos Joskens",
                 "number": "9871111"
             },
             {
                 "id": "JUST_OLD_CAL",
                 "category": "SHOPPING",
-                "name": "Just Old Calendars",
+                "name": "Que des Vieux Calendriers",
                 "number": "2423636"
             },
             {
                 "id": "KAREN’S_NON-",
                 "category": "SHOPPING",
-                "name": "Karen’s Non-Possessed Doll Shop",
+                "name": "Poupées Non Possédées de Karen",
                 "number": "6638880"
             },
             {
@@ -1054,7 +1054,7 @@
             {
                 "id": "KEVIN_PULLMA",
                 "category": "DENTIST",
-                "name": "Kevin Pullman, DDS",
+                "name": "Kevin Pullman, dentiste",
                 "number": "9797575"
             },
             {
@@ -1066,7 +1066,7 @@
             {
                 "id": "KISS_PISTAS_",
                 "category": "SHOPPING",
-                "name": "Kiss Pista's Pistachio Kisses",
+                "name": "Les Bisous Pistache de Kiss Pista",
                 "number": "9593456"
             },
             {
@@ -1078,13 +1078,13 @@
             {
                 "id": "LACEY’S_TABL",
                 "category": "SHOPPING",
-                "name": "Lacey’s Tablecloths & Gowns",
+                "name": "Nappes et Robes de Lacey",
                 "number": "7657222"
             },
             {
                 "id": "LEFTY’S_UNPA",
                 "category": "SHOPPING",
-                "name": "Lefty’s Unpaired Gloves",
+                "name": "Gants Dépareillés de Lefty",
                 "number": "5674445"
             },
             {
@@ -1108,7 +1108,7 @@
             {
                 "id": "LIGHTLY_STOL",
                 "category": "CAR",
-                "name": "Lightly Stolen Cars",
+                "name": "Voitures Légèrement Volées",
                 "number": "9920005"
             },
             {
@@ -1126,7 +1126,7 @@
             {
                 "id": "LITTLE_LORD_",
                 "category": "ACTIVITY",
-                "name": "Little Lord Little League Fields",
+                "name": "Terrains de baseball Petit Lord",
                 "number": "2343333"
             },
             {
@@ -1162,7 +1162,7 @@
             {
                 "id": "MADAM_HARRIE",
                 "category": "PSYCHIC",
-                "name": "Madam Harriet's Psychic Hotline",
+                "name": "Voyance par téléphone de Madame Harriet",
                 "number": "9486565"
             },
             {
@@ -1186,7 +1186,7 @@
             {
                 "id": "RADIO_SHOW2",
                 "category": "RADIO",
-                "name": "Marty and the Fuzz Drive-Time Radio",
+                "name": "La Matinale de Marty et la Flicaille",
                 "number": "4837654"
             },
             {
@@ -1210,25 +1210,25 @@
             {
                 "id": "MID-LIFE_CRI",
                 "category": "CAR",
-                "name": "Mid-life Crisis Sports Cars",
+                "name": "Sportives de la Crise de la Quarantaine",
                 "number": "3330777"
             },
             {
                 "id": "MILESAISLES",
                 "category": "GROCERY",
-                "name": "Miles of Aisles Discount Market",
+                "name": "Supermarché discount Des Rayons à l'Infini",
                 "number": "7541152"
             },
             {
                 "id": "MIND_YOUR_OW",
                 "category": "ENTERTAINMENT",
-                "name": "Mind Your Own Beeswax Candlemaking Studio",
+                "name": "Atelier de bougies Occupe-toi de Ta Cire",
                 "number": "7128889"
             },
             {
                 "id": "MISC._RIB_SH",
                 "category": "FOOD",
-                "name": "Misc. Rib Shack",
+                "name": "Cabane à Côtes Diverses",
                 "number": "2591112"
             },
             {
@@ -1252,7 +1252,7 @@
             {
                 "id": "MOSTLY_NO-KI",
                 "category": "EXTERMINATOR",
-                "name": "Mostly No-Kill Pest Removal",
+                "name": "Dératisation Presque Sans Victimes",
                 "number": "5402288"
             },
             {
@@ -1264,43 +1264,43 @@
             {
                 "id": "MUSEUM_ART",
                 "category": "MUSEUM",
-                "name": "The Museum of “Art”",
+                "name": "Le Musée de l'« Art »",
                 "number": "9105959"
             },
             {
                 "id": "MUSEUM_BENCHES",
                 "category": "MUSEUM",
-                "name": "The Museum of Benches",
+                "name": "Le Musée des Bancs",
                 "number": "2288909"
             },
             {
                 "id": "MUSEUM_OF_CL",
                 "category": "MUSEUM",
-                "name": "Museum of Clever Bumper Stickers",
+                "name": "Musée des Autocollants de Pare-chocs Malins",
                 "number": "3459999"
             },
             {
                 "id": "MUSEUM_OF_PO",
                 "category": "MUSEUM",
-                "name": "Museum of Potato Chips That Look Like Things",
+                "name": "Musée des Chips qui Ressemblent à des Trucs",
                 "number": "8803300"
             },
             {
                 "id": "MUSEUM_OF_SC",
                 "category": "MUSEUM",
-                "name": "Museum of Science and Hearsay",
+                "name": "Musée des Sciences et des On-dit",
                 "number": "3063333"
             },
             {
                 "id": "MYSTERIOUS_C",
                 "category": "PARK",
-                "name": "Mysterious Crevice Park",
+                "name": "Parc de la Crevasse Mystérieuse",
                 "number": "2724237"
             },
             {
                 "id": "MYSTIC_PHILI",
                 "category": "PSYCHIC",
-                "name": "Mystic Philip's High Quality Medium Service",
+                "name": "Médium de Qualité Moyenne de Philippe le Mystique",
                 "number": "7307774"
             },
             {
@@ -1312,55 +1312,55 @@
             {
                 "id": "NASA",
                 "category": "NASA",
-                "name": "National Aeronautics and Space Administration",
+                "name": "NASA (Administration nationale de l'aéronautique et de l'espace)",
                 "number": "5675642"
             },
             {
                 "id": "NINE_CIRCLES",
                 "category": "MAGAZINE",
-                "name": "Nine Circles Circular",
+                "name": "Le Neuf Cercles Circulaire",
                 "number": "6366688"
             },
             {
                 "id": "NOTHING_BUT_",
                 "category": "SHOPPING",
-                "name": "Nothing But Toilet Seats",
+                "name": "Rien que des Abattants de WC",
                 "number": "6197878"
             },
             {
                 "id": "OLD_BONES_CR",
                 "category": "DESSERT",
-                "name": "Old Bones Creamery",
+                "name": "Crèmerie des Vieux Os",
                 "number": "9877079"
             },
             {
                 "id": "OLD_RAISIN_W",
                 "category": "FOOD",
-                "name": "Old Raisin Winery",
+                "name": "Domaine du Vieux Raisin Sec",
                 "number": "2343444"
             },
             {
                 "id": "OL’_HAMBONE’",
                 "category": "MUSEUM",
-                "name": "Ol’ Hambone’s Pig Petting Zoo",
+                "name": "Ferme pédagogique de cochons du Vieux Jambonneau",
                 "number": "5393555"
             },
             {
                 "id": "OMNI",
                 "category": "FILMSTUDIO",
-                "name": "Omnipresent Studios",
+                "name": "Studios Omniprésents",
                 "number": "3791444"
             },
             {
                 "id": "PARTYTOWNSHIP",
                 "category": "PARTY",
-                "name": "Party Township",
+                "name": "Commune de la Fête",
                 "number": "2089494"
             },
             {
                 "id": "PAY-BY-THE-M",
                 "category": "ENTERTAINMENT",
-                "name": "Pay-By-The-Minute Roller Coasters",
+                "name": "Montagnes russes payées à la minute",
                 "number": "3457711"
             },
             {
@@ -1372,7 +1372,7 @@
             {
                 "id": "PENSCRAFTERS",
                 "category": "ERRAND",
-                "name": "PensCrafters 1-Hour Pens",
+                "name": "Stylos Minute",
                 "number": "9495454"
             },
             {
@@ -1384,37 +1384,37 @@
             {
                 "id": "PEPPER-VEGAN",
                 "category": "FOOD",
-                "name": "Pepper-Phonies Vegan Pizza",
+                "name": "Pizza Végé'Teuf",
                 "number": "6465555"
             },
             {
                 "id": "PET_VET",
                 "category": "VET",
-                "name": "The Pet Vet",
+                "name": "Le Véto des Toutous",
                 "number": "6545555"
             },
             {
                 "id": "PHO-GETTA_BO",
                 "category": "FOOD",
-                "name": "Pho-getta Bout It!",
+                "name": "Pho-rget About It !",
                 "number": "9435432"
             },
             {
                 "id": "PINCO_PALLIN",
                 "category": "SHOPPING",
-                "name": "Pinco Pallino's Pastry Palace",
+                "name": "Le Palais Pâtissier de Pinco Pallino",
                 "number": "6564321"
             },
             {
                 "id": "PIZZA_FUN_TI",
                 "category": "FOOD",
-                "name": "Pizza Fun Time",
+                "name": "Pizza Récré",
                 "number": "6788883"
             },
             {
                 "id": "PLANETARIUM_",
                 "category": "MUSEUM",
-                "name": "Planetarium of the Apes",
+                "name": "La Planète des Singes Planétarium",
                 "number": "5677000"
             },
             {
@@ -1426,25 +1426,25 @@
             {
                 "id": "POORLY_LABEL",
                 "category": "ERRAND",
-                "name": "Poorly Labelled Salt and/or Sugar Supply",
+                "name": "Sel et/ou Sucre Mal Étiqueté",
                 "number": "8384422"
             },
             {
                 "id": "POPSICLE_STI",
                 "category": "MUSEUM",
-                "name": "Popsicle Stick Louvre",
+                "name": "Le Louvre en Bâtons de Glace",
                 "number": "6266818"
             },
             {
                 "id": "PORCH_DEBRIS",
                 "category": "SHOPPING",
-                "name": "Porch Debris Warehouse",
+                "name": "Entrepôt de Débris de Perron",
                 "number": "4445389"
             },
             {
                 "id": "PRETENTIOUS_",
                 "category": "MAGAZINE",
-                "name": "Pretentious Home & Yard",
+                "name": "Maison & Jardin Prétentieux",
                 "number": "3500123"
             },
             {
@@ -1456,19 +1456,19 @@
             {
                 "id": "PSYCHIC_ENEM",
                 "category": "PSYCHIC",
-                "name": "Psychic Enemies Network",
+                "name": "Réseau des Ennemis Voyants",
                 "number": "6783131"
             },
             {
                 "id": "FIX_A_VAC",
                 "category": "UTILITIES",
-                "name": "Quik Fix-A-Vac",
+                "name": "Kik Répar'Aspi",
                 "number": "4713210"
             },
             {
                 "id": "QUITE-A-REPA",
                 "category": "UTILITIES",
-                "name": "Quite-A-Repair",
+                "name": "Répar'Plutôt Bien",
                 "number": "4652222"
             },
             {
@@ -1480,7 +1480,7 @@
             {
                 "id": "RIDEDONT",
                 "category": "TAXI",
-                "name": "Ride or Don't Taxi Service",
+                "name": "Taxis Monte ou Monte Pas",
                 "number": "3077555"
             },
             {
@@ -1492,19 +1492,19 @@
             {
                 "id": "RIVERS_BANK",
                 "category": "ERRAND",
-                "name": "Rivers Bank",
+                "name": "Banque des Berges",
                 "number": "2747722"
             },
             {
                 "id": "ROB_CAMITTI’",
                 "category": "CAR",
-                "name": "Rob Camitti’s Superfluous Cars",
+                "name": "Voitures Superflues de Rob Camitti",
                 "number": "3677154"
             },
             {
                 "id": "RODENT_RAP",
                 "category": "EXTERMINATOR",
-                "name": "Rodent Capture & Rapture",
+                "name": "Capture et Ravissement de Rongeurs",
                 "number": "9048444"
             },
             {
@@ -1522,13 +1522,13 @@
             {
                 "id": "RYDASH",
                 "category": "SHOPPING",
-                "name": "Rye Dash: Fastest Bread in Town",
+                "name": "Seigle Express : le pain le plus rapide du coin",
                 "number": "3230444"
             },
             {
                 "id": "SALON_AND_HA",
                 "category": "BARBER",
-                "name": "Salon And Hair-Well",
+                "name": "Salon Coiffe et Coffre",
                 "number": "4321554"
             },
             {
@@ -1546,7 +1546,7 @@
             {
                 "id": "SCENIC_UNDER",
                 "category": "PARK",
-                "name": "Scenic Underlook",
+                "name": "Belvédère d'en Bas",
                 "number": "6343355"
             },
             {
@@ -1564,7 +1564,7 @@
             {
                 "id": "SHIRT-OUTTA-",
                 "category": "ERRAND",
-                "name": "Shirt-Outta-Luck Dry Cleaners",
+                "name": "Pressing Pressé Comme un Citron",
                 "number": "3450006"
             },
             {
@@ -1576,19 +1576,19 @@
             {
                 "id": "SLOW_AND_STE",
                 "category": "ERRAND",
-                "name": "Slow and Steady Pigeon Messaging Service",
+                "name": "Messagerie par Pigeon Lent mais Sûr",
                 "number": "9760001"
             },
             {
                 "id": "SMARMTABLE",
                 "category": "GROCERY",
-                "name": "Smarm to Table Sarcastic Grocers",
+                "name": "Épicerie Sarcastique De la Ferme à la Frime",
                 "number": "7381234"
             },
             {
                 "id": "SNARF_&_HURL",
                 "category": "FOOD",
-                "name": "Snarf & Hurl",
+                "name": "Bâfre et Gerbe",
                 "number": "5775432"
             },
             {
@@ -1600,25 +1600,25 @@
             {
                 "id": "SPEEDYGET",
                 "category": "TRAVELAGENT",
-                "name": "Speedy Getaway Travel Agency",
+                "name": "Agence de voyages Fuite Express",
                 "number": "6933399"
             },
             {
                 "id": "SPOONS_‘R_WE",
                 "category": "SHOPPING",
-                "name": "Spoons ‘R We",
+                "name": "Cuillères 'R' Nous",
                 "number": "3453355"
             },
             {
                 "id": "SREDNESTATIS",
                 "category": "CAR",
-                "name": "Srednestatisticheskiy Sedans",
+                "name": "Berlines Srednestatisticheskiy",
                 "number": "2104444"
             },
             {
                 "id": "MODSTAD",
                 "category": "SHOPPING",
-                "name": "Stad's Thawed Pre-Jawed Scrod",
+                "name": "Cabillaud Décongelé Prémâché de Stad",
                 "number": "2772227"
             },
             {
@@ -1642,7 +1642,7 @@
             {
                 "id": "TAKEMERIDE",
                 "category": "TAXI",
-                "name": "Take Me for a Ride Cab Co.",
+                "name": "Taxis Emmène-Moi Faire un Tour",
                 "number": "5651333"
             },
             {
@@ -1654,19 +1654,19 @@
             {
                 "id": "TEENAGE_WAIS",
                 "category": "SHOPPING",
-                "name": "Teenage Waistline",
+                "name": "Tour de Taille Ado",
                 "number": "6545063"
             },
             {
                 "id": "TGIH_YEAR-RO",
                 "category": "SHOPPING",
-                "name": "TGIH Year-Round Halloween Depot",
+                "name": "Halloween Toute l'Année",
                 "number": "3266190"
             },
             {
                 "id": "THREE_MINUTE",
                 "category": "ENTERTAINMENT",
-                "name": "Three Minute Escape Rooms",
+                "name": "Escape Games en Trois Minutes",
                 "number": "6549876"
             },
             {
@@ -1678,19 +1678,19 @@
             {
                 "id": "TIM_SIMIAN_C",
                 "category": "ERRAND",
-                "name": "Tim Simian Chimp Mechanic",
+                "name": "Tim Simian, Garagiste Chimpanzé",
                 "number": "6034000"
             },
             {
                 "id": "TIPSYTUNE",
                 "category": "CAR",
-                "name": "Tipsy Tune's Unsteady Autos",
+                "name": "Voitures Bancales de Tipsy Tune",
                 "number": "4566229"
             },
             {
                 "id": "MODTOAD",
                 "category": "SHOPPING",
-                "name": "Toadboy's Slightly Used Reptiles",
+                "name": "Reptiles Peu Servis de Crapaudin",
                 "number": "6782512"
             },
             {
@@ -1714,13 +1714,13 @@
             {
                 "id": "TV_ADDICTS_G",
                 "category": "MAGAZINE",
-                "name": "TV Addict's Guide",
+                "name": "Le Guide du Téléphage",
                 "number": "3385544"
             },
             {
                 "id": "UNDERCOUNTER",
                 "category": "PHARMACY",
-                "name": "Under the Counter Pharmacy",
+                "name": "Pharmacie Sous le Comptoir",
                 "number": "6373210"
             },
             {
@@ -1732,7 +1732,7 @@
             {
                 "id": "VANCE_VANVAN",
                 "category": "CAR",
-                "name": "Vance VanVan’s Van Lot",
+                "name": "Les Vans de Vance VanVan",
                 "number": "2935971"
             },
             {
@@ -1744,7 +1744,7 @@
             {
                 "id": "VESTWORLD",
                 "category": "SHOPPING",
-                "name": "Vestworld",
+                "name": "Gilet-World",
                 "number": "7871111"
             },
             {
@@ -1756,13 +1756,13 @@
             {
                 "id": "VIVIAN_STICK",
                 "category": "DENTIST",
-                "name": "Vivian Stickler, DDS",
+                "name": "Vivian Stickler, dentiste",
                 "number": "2102555"
             },
             {
                 "id": "THE_WALKEN_C",
                 "category": "MUSEUM",
-                "name": "The Walken Clinic",
+                "name": "La Clinique Walken",
                 "number": "5670007"
             },
             {
@@ -1780,13 +1780,13 @@
             {
                 "id": "WELCOME_TO_Y",
                 "category": "ERRAND",
-                "name": "Welcome to Yarnia",
+                "name": "Bienvenue en Lainie",
                 "number": "9355511"
             },
             {
                 "id": "WE_R_TOYS",
                 "category": "SHOPPING",
-                "name": "We 'R Toys",
+                "name": "Jouets 'R' Nous",
                 "number": "5025678"
             },
             {
@@ -1804,7 +1804,7 @@
             {
                 "id": "WRECKIN_CREW",
                 "category": "THEATER",
-                "name": "Wreckin' Crew Theatre",
+                "name": "Théâtre de la Troupe Casse-Tout",
                 "number": "3996444"
             },
             {
@@ -1816,13 +1816,13 @@
             {
                 "id": "RADIO_SHOW1",
                 "category": "RADIO",
-                "name": "Yakkin' Zack AM Radio Show",
+                "name": "L'émission de Zack le Bavard",
                 "number": "3834222"
             },
             {
                 "id": "YAKKITY",
                 "category": "ACTIVITY",
-                "name": "Yakkity Kayak Whitewater Rafting",
+                "name": "Rafting Kayak Blabla",
                 "number": "9491112"
             },
             {
@@ -1834,7 +1834,7 @@
             {
                 "id": "MODYOSUP",
                 "category": "SHOPPING",
-                "name": "Yosup's To-Go Cups",
+                "name": "Gobelets à Emporter de Yosup",
                 "number": "3330777"
             },
             {
@@ -1846,19 +1846,19 @@
             {
                 "id": "DOCZHANG",
                 "category": "DOCTOR",
-                "name": "Zhang Pérez, MD",
+                "name": "Dr Zhang Pérez, médecin",
                 "number": "8416804"
             },
             {
                 "id": "ZIPPY",
                 "category": "POSTOFFICE",
-                "name": "Zippy Zip Memorial Post Office",
+                "name": "Bureau de poste du Souvenir de Zippy Zip",
                 "number": "9876551"
             },
             {
                 "id": "ZUZU’S_KETTL",
                 "category": "SHOPPING",
-                "name": "Zuzu’s Kettles",
+                "name": "Les Bouilloires de Zuzu",
                 "number": "2484949"
             }
         ]

@@ -2,9 +2,9 @@ DEF EPISODE "BossDinner"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Stresser pour impressionner"
-    SET DESCRIPTION "La <font color='#AF0000'>patronne vient dîner</font> et une promotion juteuse est en jeu. La famille doit être sur son 31 pour s'attirer les faveurs de la grande patronne."
-    SET SUCCESS_MESSAGE "Tous les rapports indiquent que la patronne a beaucoup apprécié sa soirée. Il pourrait y avoir une promotion au poste de Vice-président des Choses Importantes dans votre futur."
-    SET FAILURE_MESSAGE "Le bruit court que la patronne a eu une visite affreusement pénible. La nourriture était mauvaise, et la compagnie encore pire. Commencez à acheter des raquettes, parce que vous êtes sur le point d'être transféré en Sibérie."
+    SET DESCRIPTION "La <font color='#AF0000'>patronne vient dîner</font>, et une belle promotion est en jeu. La famille doit se montrer irréprochable pour se mettre la grande chef dans la poche."
+    SET SUCCESS_MESSAGE "Tous les rapports indiquent que la patronne a passé une excellente soirée. Une promotion au poste de vice-président des Choses Importantes vous attend peut-être."
+    SET FAILURE_MESSAGE "D'après les bruits de couloir, la patronne a passé une soirée atroce. Le repas était mauvais, et la compagnie encore pire. Achetez-vous des raquettes, parce que vous allez être muté à la succursale de Sibérie."
 
     REM : ------------------------------
 
@@ -272,7 +272,7 @@ END
 
 REM : Sing a song
 CLONE DEED "Tap3" "TapToes"
-    SET INSTRUCTIONS "Tapotez vos orteils"
+    SET INSTRUCTIONS "Tapez du pied"
 END
 
 CLONE DEED "SwipeLeft" "SashayLeft"

@@ -2,9 +2,9 @@ DEF EPISODE "Money"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Emploi pénible"
-    SET DESCRIPTION "<font color='#AF0000'>L'argent</font> fait tourner le monde, et la famille en veut plus. Cette semaine, tout le monde fait tout ce qu'il peut pour trouver un emploi, obtenir une augmentation, ou avoir de la chance avec de l'argent."
-    SET SUCCESS_MESSAGE "Nous avons été heureux d'apprendre que vous êtes passé à une tranche d'imposition supérieure. La sécurité financière est la clé de la survie dans le monde des humains. Mais rappelez-vous, l'argent ne peut pas acheter le bonheur. Je plaisante. Il le peut totalement !"
-    SET FAILURE_MESSAGE "Il n'y a pas que l'argent dans la vie, mais il faut de l'argent pour l'obtenir. Si vous ne pouvez pas ramener le bacon à la maison, vous devrez compter sur le concept abstrait de l'amour familial pour vous combler. Et nous savons tous à quel point ce sera décevant."
+    SET DESCRIPTION "<font color='#AF0000'>L'argent</font> fait tourner le monde, et la famille en veut plus. Cette semaine, chacun fait tout son possible pour trouver un emploi, décrocher une augmentation, ou tomber par chance sur un peu d'argent."
+    SET SUCCESS_MESSAGE "Nous sommes ravis d'apprendre que vous avez changé de tranche d'imposition. La sécurité financière est la clé de la survie chez les humains. Mais n'oubliez pas : l'argent ne fait pas le bonheur. Je plaisante. Bien sûr que si !"
+    SET FAILURE_MESSAGE "Il n'y a pas que l'argent dans la vie, mais pour en profiter, il faut de l'argent. Si vous n'êtes pas capables de faire bouillir la marmite, il faudra vous contenter du concept abstrait de l'amour familial. Et nous savons tous à quel point ce sera décevant."
 
 
     REM : ------------------------------
@@ -55,7 +55,7 @@ CLONE DEED "Tap3" "RaiseTips2"
 END
 
 CLONE DEED "Nothing3" "RaiseTips3"
-    SET INSTRUCTIONS "Soez distrait par une vidéo d'écureuil"
+    SET INSTRUCTIONS "Soyez distrait par une vidéo d'écureuil"
 END
 
 CLONE DEED "SwipeBase" "RaiseTips4"
@@ -290,14 +290,14 @@ END
 
 REM : Drive to car dealership and ogle car you'll buy with raise money
 CLONE DEED "TravelCategory" "OgleCars"
-    SET INSTRUCTIONS "Allez reluquer la nouvelle voiture"
+    SET INSTRUCTIONS "Allez admirer la nouvelle voiture"
     SET CATEGORY "CAR"
 END
 
 DEF TASK "OgleCars"
-    SET NAME "Aller reluquer la nouvelle voiture que vous achèterez avec l'argent collecté"
-    SET ASKER_NAME "Allez avec un adulte pour reluquer la voiture chez le concessionnaire"
-    SET HELPER_NAME "Prenez <ASKER> pour reluquer la voiture que vous achèterez avec l'argent collecté"
+    SET NAME "Aller admirer la voiture que vous achèterez avec l'argent gagné"
+    SET ASKER_NAME "Allez avec un adulte admirer la voiture chez le concessionnaire"
+    SET HELPER_NAME "Emmenez <ASKER> admirer la voiture que vous achèterez avec l'argent gagné"
     SET CAPTAIN "ADULTS"
     SET PARTICIPANT "YOUNG"
     SET CATEGORY "STORY"
@@ -327,11 +327,11 @@ CLONE DEED "Hold3" "LemonadeCustomer4"
 END
 
 CLONE DEED "Nothing3" "LemonadeCustomer5"
-    SET INSTRUCTIONS "C'est un nickel rare à tête de buffle ! Vous êtes riche !"
+    SET INSTRUCTIONS "C'est une pièce de collection très rare ! Vous êtes riche !"
 END
 
 DEF TASK "LemonadeCustomer"
-    SET NAME "Serve your first lemonade customer"
+    SET NAME "Servir votre premier client de limonade"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"

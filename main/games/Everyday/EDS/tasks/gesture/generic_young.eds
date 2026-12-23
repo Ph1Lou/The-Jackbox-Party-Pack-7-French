@@ -1,7 +1,7 @@
 REM : Take Out Trash
 
 CLONE DEED "Tap2" "CrushBags"
-    SET INSTRUCTIONS "Ecrasez les sacs"
+    SET INSTRUCTIONS "Écrasez les sacs"
 END
 
 CLONE DEED "SwipeDown" "Squash"
@@ -35,7 +35,7 @@ CLONE DEED "ScrubMedium" "Scrub"
 END
 
 CLONE DEED "SwipeBase" "Dry"
-    SET INSTRUCTIONS "Séchez la"
+    SET INSTRUCTIONS "Séchez-la"
     SET DIRECTION "LEFT,RIGHT,LEFT,RIGHT"
 END
 
@@ -43,7 +43,7 @@ DEF TASK "WashTheCar2"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
     SET THEME "CLEANING"
-    SET NAME "Lavez la voiture"
+    SET NAME "Laver la voiture"
     SET CAPTAIN "YOUNG"
 
     STEP "HOSE" "Hose"
@@ -66,11 +66,11 @@ CLONE DEED "SwipeLeft" "FlipPage2"
 END
 
 CLONE DEED "SwipeRight" "FlipPageBack"
-    SET INSTRUCTIONS "Attendez, qu'est ce que je viens de lire ?"
+    SET INSTRUCTIONS "Attendez, qu'est-ce que je viens de lire ?"
 END
 
 CLONE DEED "SwipeUp" "HomeworkFlipTable"
-    SET INSTRUCTIONS "Retournez la table en colère"
+    SET INSTRUCTIONS "Renversez la table de colère"
 END
 
 DEF TASK "DoHomework"
@@ -141,7 +141,7 @@ CLONE DEED "SwipeRight" "Rake2Step3"
 END
 
 CLONE DEED "SwipeDown" "Rake2Step4"
-    SET INSTRUCTIONS "Jetez-vous dans la pile de feuille"
+    SET INSTRUCTIONS "Jetez-vous dans le tas de feuilles"
 END
 
 DEF TASK "RakeLeaves2"
@@ -255,7 +255,7 @@ CLONE DEED "SwipeLeft" "OrigamiCrane4"
 END
 
 CLONE DEED "Hold5" "OrigamiCrane5"
-    SET INSTRUCTIONS "... Contentez vous d'un oiseau en papier"
+    SET INSTRUCTIONS "...Contentez-vous d'une boule de papier"
 END
 
 DEF TASK "OrigamiCrane"
@@ -319,7 +319,7 @@ CLONE DEED "SwipeUp" "NewPants3"
 END
 
 CLONE DEED "QuickTap5" "NewPants4"
-    SET INSTRUCTIONS "Sautez un peu pour les faire monter"
+    SET INSTRUCTIONS "Sautez un peu pour le faire monter"
 END
 
 CLONE DEED "Nothing3" "NewPants5"
@@ -327,7 +327,7 @@ CLONE DEED "Nothing3" "NewPants5"
 END
 
 CLONE DEED "Hold3" "NewPants6"
-    SET INSTRUCTIONS "Ca vous va bien !"
+    SET INSTRUCTIONS "Ça vous va bien !"
 END
 
 DEF TASK "NewPants"

@@ -2,9 +2,9 @@ DEF EPISODE "Band"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Se Serrer Les Coudes"
-    SET DESCRIPTION "Comme des générations de familles qui se sont ennuyés avant eux, les Devils ont décidé de former un groupe de <font color='#AF0000'>folk-rock</font>. C'est l'heure du rock et/ou du roll !"
-    SET SUCCESS_MESSAGE "On dirait que cette histoire de groupe s'est bien passé. Félicitations pour avoir traversé les hauts et les bas de l'industrie musicale. Nous vous reverrons dans 20 ans quand on fera un concert avec vous."
-    SET FAILURE_MESSAGE "Nos recruteurs ont été assez mécontents de votre performance. Avez-vous essayé d'être bon en musique ? En tout cas, bonne chance pour vos carrières solo. On a hâte d'utiliser vos CD comme des dessous de verre."
+    SET DESCRIPTION "Comme des générations de familles désœuvrées avant eux, les Devils ont décidé de former un groupe de <font color='#AF0000'>folk-rock</font>. C'est l'heure du rock, et peut-être même du roll !"
+    SET SUCCESS_MESSAGE "On dirait que le documentaire sur ce groupe ne sera pas très croustillant. Félicitations, vous avez survécu aux hauts et aux bas de l'industrie musicale. Rendez-vous dans 20 ans pour la tournée des retrouvailles, histoire de ramasser de l'argent. Enfin, de faire de la musique."
+    SET FAILURE_MESSAGE "Votre prestation a beaucoup déplu à nos dénicheurs de talents. Vous avez essayé d'être doués en musique ? Bref, bonne chance pour vos carrières solo. Vos CD feront de merveilleux dessous de verre kitsch."
 
 
     REM : ------------------------------

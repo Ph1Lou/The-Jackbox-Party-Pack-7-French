@@ -1,10 +1,10 @@
 DEF EPISODE "EndOfTheWorld"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
-    SET NAME "Le Bigger Bang"
-    SET DESCRIPTION "En étudiant l'astronomie, le plus jeune membre de la famille découvre qu'un <font color='#AF0000'>astéroïde géant</font> est sur le point d'entrer en collision avec la Terre. La famille pourra-t-elle l'arrêter à temps, tout en accomplissant ses tâches quotidiennes ?"
-    SET SUCCESS_MESSAGE "Nous sommes légèrement heureux d'apprendre que le monde des humains n'a pas été détruit par un astéroïde. La ville a une grande dette envers vous, qu'elle ne manquera pas de rembourser avec un petit livre de coupons pour les commerces locaux."
-    SET FAILURE_MESSAGE "Eh bien, la Terre a été détruite. J'espère que vous ne vous étiez pas trop attachés !"
+    SET NAME "Le plus gros Bang"
+    SET DESCRIPTION "En étudiant l'astronomie, le plus jeune membre de la famille découvre qu'un <font color='#AF0000'>astéroïde géant</font> fonce droit sur la Terre. La famille pourra-t-elle l'arrêter à temps, sans négliger ses tâches quotidiennes ?"
+    SET SUCCESS_MESSAGE "Nous sommes modérément ravis d'apprendre que le monde des humains n'a pas été détruit par un astéroïde. La ville a une énorme dette envers vous, qu'elle remboursera sûrement avec un petit carnet de bons de réduction chez les commerçants du coin."
+    SET FAILURE_MESSAGE "Bon, la Terre a été détruite. J'espère que vous ne vous y étiez pas trop attachés !"
 
 
     REM : ------------------------------
@@ -111,7 +111,7 @@ END
 REM : Calculate asteroid's trajectory
 CLONE DEED "Gizmos6" "AsteroidTrajectory"
     SET INSTRUCTIONS "Calculez la trajectoire de l'astéroïde"
-    SET NAME "TRAJECTORY CALCULATOR"
+    SET NAME "CALCULATEUR DE TRAJECTOIRE"
     SET TEXT_GIZMO_CHANCE_RATIO 0
 END
 
@@ -323,7 +323,7 @@ END
 REM : Program asteroid-destroying laser
 CLONE DEED "Gizmos12" "ProgramLaser"
     SET INSTRUCTIONS "Programmez le laser"
-    SET NAME "ASTEROID LASER"
+    SET NAME "LASER ANTI-ASTÉROÏDE"
     SET TEXT_GIZMO_CHANCE_RATIO 0
 END
 

@@ -2,9 +2,9 @@ DEF EPISODE "DangerousTrend"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "C'est la tendance du Monde"
-    SET DESCRIPTION "Terribles nouvelles ! Il y a une <font color='#AF0000'>nouvelle mode chez les adolescents appelée 'gronking'</font>, une activité si obscène et rebelle que nous ne pouvons même pas la décrire ici. Dans cet épisode très spécial, la famille doit empêcher les enfants de devenir la proie de cette tendance alléchante tout en respectant leur autonomie."
-    SET SUCCESS_MESSAGE "Nous avons tous appris une précieuse leçon cette semaine. Comme de vrais humains, vous avez brièvement succombé à une activité populaire, mais vous avez vite compris qu'elle était en fait stupide. N'oubliez pas : une famille unie est une 'folie' qui ne se démode jamais."
-    SET FAILURE_MESSAGE "Apparemment, vous avez dû choisir entre la peste et le 'gronk'. On va peut-être devoir vous relocaliser dans une ville qui ne connaît même pas le sens du mot 'tendance'. Cleveland, nous voilà !"
+    SET DESCRIPTION "Terrible nouvelle ! Les ados ont une <font color='#AF0000'>nouvelle mode, le « gronking »</font>, une activité si obscène et si rebelle que nous ne pouvons même pas la décrire ici. Dans cet épisode très spécial, la famille doit empêcher les enfants de céder à cette tentation, tout en respectant leur autonomie."
+    SET SUCCESS_MESSAGE "Nous avons tous appris une précieuse leçon cette semaine. Comme de vrais humains, vous avez cédé un temps à une activité à la mode, avant de comprendre qu'elle était stupide. N'oubliez pas : une famille unie, c'est une mode qui ne se démode jamais."
+    SET FAILURE_MESSAGE "Apparemment, vous avez dû choisir entre la peste et le « gronk ». Nous allons peut-être devoir vous reloger dans une ville qui ignore jusqu'au sens du mot « tendance ». Cleveland, nous voilà !"
 
 
     REM : ------------------------------

@@ -1,10 +1,10 @@
 DEF EPISODE "Politics"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
-    SET NAME "Une Route Rocheuse vers la liberté"
-    SET DESCRIPTION "Dans un souci de santé publique, la ville a déclaré illégale <font color='#AF0000'>toute crème glacée</font>. Cette violation de la justice entraîne la famille dans la politique locale, juste à temps pour la <font color='#AF0000'>prochaine course au conseil municipal</font>."
-    SET SUCCESS_MESSAGE "Le Super Mardi dit 'Oui' aux sundaes. La crème glacée est à nouveau légale et votre nouveau pouvoir politique parmi les humains est la cerise sur le gâteau."
-    SET FAILURE_MESSAGE "En raison de votre lamentable manque 'd'éligibilité', la crème glacée reste illégale dans cette ville déprimante. Votre famille se noie dans le goût amer de la défaite et du yaourt glacé."
+    SET NAME "La glace et la liberté"
+    SET DESCRIPTION "Croyant bien faire pour la santé publique, la ville a <font color='#AF0000'>interdit toute crème glacée</font>. Cette injustice pousse la famille à se lancer dans la politique locale, juste à temps pour les élections municipales."
+    SET SUCCESS_MESSAGE "Le peuple a dit « oui » aux coupes glacées. La crème glacée est de nouveau légale, et votre nouveau pouvoir politique chez les humains, c'est la cerise sur le gâteau."
+    SET FAILURE_MESSAGE "Faute de charisme électoral, vous n'avez pas sauvé la crème glacée, toujours illégale dans cette triste ville. Votre famille se console avec le goût amer de la défaite et du yaourt glacé."
 
 
     REM : ------------------------------
@@ -46,7 +46,7 @@ REM : ------------------------------
 REM : Define this episode's story tasks below
 REM : Call to declare candidacy
 CLONE DEED "PhoneID" "Declare1"
-    SET INSTRUCTIONS "Appelez le City Hall"
+    SET INSTRUCTIONS "Appelez la mairie"
     SET CONTENT_ID "CITYHALL"
 END
 
@@ -82,7 +82,7 @@ END
 DEF TASK "TextCampaign"
     SET DURATION <8H>
     SET NAME "Trouver un hashtag de campagne 'cool'"
-    SET ASKER_NAME "Demandez de l'aide pour trouver un hastag de campagne COOL"
+    SET ASKER_NAME "Demandez de l'aide pour trouver un hashtag de campagne COOL"
     SET HELPER_NAME "Aidez <ASKER> à trouver un hashtag de campagne 'cool'"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -108,11 +108,11 @@ CLONE DEED "Rotate360" "PowerOutfit3"
 END
 
 CLONE DEED "SwipeUp" "PowerOutfit4"
-    SET INSTRUCTIONS "Finissez avec un bonnet ÉPICÉ"
+    SET INSTRUCTIONS "Finissez avec un chapeau qui a du PIQUANT"
 END
 
 DEF TASK "PowerOutfit"
-    SET NAME "S'habiller avec un costume puissant"
+    SET NAME "Enfiler un costume qui en impose"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -139,7 +139,7 @@ CLONE DEED "Nothing5" "IceCreamProtest2"
 END
 
 CLONE DEED "Nothing3" "IceCreamProtest3"
-    SET INSTRUCTIONS "Faites discuter tout le monde!"
+    SET INSTRUCTIONS "Faites chanter tout le monde !"
 END
 
 DEF TASK "IceCreamProtest"
@@ -186,7 +186,7 @@ CLONE DEED "Rotate720" "ChurnIceCream"
 END
 
 DEF TASK "ChurnIceCream"
-    SET NAME "Barrater de la crème glacée de contrebande"
+    SET NAME "Baratter de la crème glacée de contrebande"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -204,7 +204,7 @@ CLONE DEED "DialogID" "Petition"
 END
 
 DEF TASK "Petition"
-    SET NAME "Demandez à votre voisin de signer la pétition en faveur de la crème glacée"
+    SET NAME "Demander à votre voisin de signer la pétition en faveur de la crème glacée"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -313,7 +313,7 @@ CLONE DEED "SwipeUp" "SneakStash3"
 END
 
 CLONE DEED "Hold5" "SneakStash4"
-    SET INSTRUCTIONS "Trop froid! Gel du cerveau!"
+    SET INSTRUCTIONS "Trop froid ! Ça monte au cerveau !"
 END
 
 CLONE DEED "Nothing3" "SneakStash5"

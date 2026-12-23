@@ -1,10 +1,10 @@
 DEF EPISODE "Treehouse"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
-    SET NAME "Le directeur de la branche"
-    SET DESCRIPTION "La famille a décidé de <font color='#AF0000'>construire une cabane dans les arbres</font> dans le jardin. Pourront-ils construire une demeure arboricole sans déraciner leur routine habituelle ?"
-    SET SUCCESS_MESSAGE "Eh bien, il semble que le marché du logement est définitivement EN HAUSSE ! Parce que vous avez construit une maison en hauteur. Vous comprenez ? En tout cas, c'est une très belle addition à votre jardin."
-    SET FAILURE_MESSAGE "Vos voisins ont signalé un grand fracas au milieu de la nuit. On dirait que votre nouveau projet est comme un arbre qui a été tronçonné. À l'avenir, vous devriez peut-être utiliser des matériaux de construction plus solides que le ruban adhésif en toile et fournir un minimum d'efforts."
+    SET NAME "Le chef de branche"
+    SET DESCRIPTION "La famille a décidé de <font color='#AF0000'>construire une cabane</font> dans un arbre du jardin. Pourra-t-elle bâtir ce nid douillet sans déraciner son train-train quotidien ?"
+    SET SUCCESS_MESSAGE "Eh bien, on dirait que le marché immobilier est en pleine HAUSSE ! Parce que vous avez construit une maison en hauteur. Vous l'avez ? Bref, elle fait très bien dans votre jardin."
+    SET FAILURE_MESSAGE "Vos voisins ont signalé un grand fracas au milieu de la nuit. On dirait que votre nouveau projet s'est planté. À l'avenir, prévoyez des matériaux plus solides que du ruban adhésif et un minimum d'efforts."
 
 
     REM : ------------------------------
@@ -151,7 +151,7 @@ CLONE DEED "QuickTap3" "HammerBoards2"
 END
 
 CLONE DEED "Tap1" "HammerBoards3"
-    SET INSTRUCTIONS "Et une autre pour progresser"
+    SET INSTRUCTIONS "Et encore un coup pour la route"
 END
 
 DEF TASK "HammerBoards"
@@ -213,7 +213,7 @@ CLONE DEED "Hold5" "SpyTree3"
 END
 
 DEF TASK "SpyTree"
-    SET NAME "Espionner les voisins de la cabane"
+    SET NAME "Espionner les voisins depuis la cabane"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -230,12 +230,12 @@ END
 
 REM : Lie to zoning board
 CLONE DEED "DialogID" "ZoningBoard"
-    SET INSTRUCTIONS "Mentez au comité de zonage"
+    SET INSTRUCTIONS "Mentez au service d'urbanisme"
     SET CONTENT_ID "TREEHOUSE_ZONING"
 END
 
 DEF TASK "ZoningBoard"
-    SET NAME "Mentir au comité de zonage"
+    SET NAME "Mentir au service d'urbanisme"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -258,7 +258,7 @@ CLONE DEED "Hold3" "MakeOutBooTree2"
 END
 
 CLONE DEED "ScrubMedium" "MakeOutBooTree3"
-    SET INSTRUCTIONS "Coller vos visages l'un contre l'autre... C'est un baiser, non?"
+    SET INSTRUCTIONS "Collez vos visages l'un contre l'autre... C'est un baiser, non ?"
 END
 
 DEF TASK "MakeOutBooTree"
@@ -287,7 +287,7 @@ CLONE DEED "Hold3" "MakeOutPartnerTree2"
 END
 
 CLONE DEED "Nothing5" "MakeOutPartnerTree3"
-    SET INSTRUCTIONS "Réalisez que vous avez besoin de vous reposer après avoir monté à l'échelle"
+    SET INSTRUCTIONS "Réalisez que monter à l'échelle vous a épuisé"
 END
 
 DEF TASK "MakeOutPartnerTree"

@@ -1,11 +1,11 @@
 REM : Replace Furnace Filter
 
 CLONE DEED "SwipeLeft" "FilterStep1"
-    SET INSTRUCTIONS "Faites glisser l'ancien écran"
+    SET INSTRUCTIONS "Retirez l'ancien filtre"
 END
 
 CLONE DEED "SwipeRight" "FilterStep2"
-    SET INSTRUCTIONS "Insérez un nouvel écran"
+    SET INSTRUCTIONS "Insérez un nouveau filtre"
 END
 
 CLONE DEED "Rotate180" "FilterStep3"
@@ -53,7 +53,7 @@ CLONE DEED "Rotate360" "LotionStep2"
 END
 
 CLONE DEED "Rotate720" "LotionStep3"
-    SET INSTRUCTIONS "Frottez la vraiment"
+    SET INSTRUCTIONS "Frottez vraiment"
 END
 
 DEF TASK "LotionLegs"
@@ -204,7 +204,7 @@ END
 REM : set NUM_TAPS to equal number of young players (aka dependents)? is that a thing? ya know... to prevent tax fraud!
 
 CLONE DEED "SwipeDown" "HideIncome"
-    SET INSTRUCTIONS "Oubliez 'involontairement' de déclarer certains revenus"
+    SET INSTRUCTIONS "Oubliez 'sans faire exprès' de déclarer certains revenus"
 END
 
 CLONE DEED "Hold5" "SignTaxes"
@@ -248,11 +248,11 @@ CLONE DEED "Nothing5" "BirdCoward"
 END
 
 CLONE DEED "Tap1" "BirdLease"
-    SET INSTRUCTIONS "Signez un baille avec les oiseaux"
+    SET INSTRUCTIONS "Signez un bail avec les oiseaux"
 END
 
 DEF TASK "AtticBirds"
-    SET NAME "Sortez les oiseaux du grenier"
+    SET NAME "Sortir les oiseaux du grenier"
     SET THEME "FIXING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -324,12 +324,12 @@ CLONE DEED "ScrubBase" "ScrubJelly2"
 END
 
 CLONE DEED "ScrubBase" "ScrubJelly3"
-    SET INSTRUCTIONS "Quand avons-nous acheter de la gelée ?"
+    SET INSTRUCTIONS "Depuis quand on achète de la confiture ?"
     SET DISTANCE "LONG"
 END
 
 DEF TASK "ScrubJelly"
-    SET NAME "Tout est couvert de gelée pour une raison inconnue"
+    SET NAME "Tout est couvert de confiture, allez savoir pourquoi"
     SET THEME "CLEANING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -369,11 +369,11 @@ CLONE DEED "Hold5" "LivingRoomStep5"
 END
 
 CLONE DEED "SwipeRight" "LivingRoomStep6"
-    SET INSTRUCTIONS "En fait non, remettez le à sa disposition initiale"
+    SET INSTRUCTIONS "En fait non, remettez tout comme avant"
 END
 
 DEF TASK "RearrangeLivingRoom"
-    SET NAME "Rearranger les meubles du salon"
+    SET NAME "Réarranger les meubles du salon"
     SET THEME "DECORATING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -410,7 +410,7 @@ CLONE DEED "Tap5" "Grilling1Step3"
 END
 
 CLONE DEED "SwipeUp" "Grilling1Step4"
-    SET INSTRUCTIONS "Retournez les"
+    SET INSTRUCTIONS "Retournez-les"
 END
 
 DEF TASK "Grilling1"
@@ -436,7 +436,7 @@ END
 REM : Let's Do Some Grilling
 
 CLONE DEED "Rotate90" "Grilling2Step1"
-    SET INSTRUCTIONS "Ouvrir le gaz"
+    SET INSTRUCTIONS "Ouvrez le gaz"
 END
 
 CLONE DEED "QuickTap4" "Grilling2Step2"
@@ -444,7 +444,7 @@ CLONE DEED "QuickTap4" "Grilling2Step2"
 END
 
 CLONE DEED "QuickTap6" "Grilling2Step3"
-    SET INSTRUCTIONS "Ca ne marche pas..."
+    SET INSTRUCTIONS "Ça ne marche pas..."
 END
 
 CLONE DEED "Tap1" "Grilling2Step4"
@@ -492,7 +492,7 @@ CLONE DEED "Rotate90" "FamPhotoStep3"
 END
 
 CLONE DEED "Nothing5" "FamPhotoStep4"
-    SET INSTRUCTIONS "Tout le monde se rassemble"
+    SET INSTRUCTIONS "Rassemblez tout le monde"
     SET PARTICIPATION "ALL"
 
 END
@@ -524,7 +524,7 @@ CLONE DEED "Tap3" "AlcoholBottles"
 END
 
 CLONE DEED "SwipeUp" "HideBottles"
-    SET INSTRUCTIONS "Placez les bien haut sur l'étagère"
+    SET INSTRUCTIONS "Placez-les bien haut sur l'étagère"
 END
 
 DEF TASK "HideLiquor1"
@@ -584,7 +584,7 @@ END
 REM : Pay the bills
 
 CLONE DEED "SwipeRight" "PayBills1"
-    SET INSTRUCTIONS "Ouvrez la boite aux lettres"
+    SET INSTRUCTIONS "Ouvrez la boîte aux lettres"
 END
 
 CLONE DEED "SwipeBase" "PayBills2"
@@ -597,7 +597,7 @@ CLONE DEED "Tap3" "PayBills3"
 END
 
 CLONE DEED "Hold3" "PayBills4"
-    SET INSTRUCTIONS "Criez avec frustration"
+    SET INSTRUCTIONS "Hurlez de frustration"
 END
 
 CLONE DEED "ScrubShort" "PayBills5"

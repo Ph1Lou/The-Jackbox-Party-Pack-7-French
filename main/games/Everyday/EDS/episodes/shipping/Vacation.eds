@@ -2,9 +2,9 @@ DEF EPISODE "Vacation"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Les Devils prennent des vacances"
-    SET DESCRIPTION "La famille a gagné de luxueuses <font color='#AF0000'>vacances à San Francisco</font> ! Il y a juste un hic : Ils n'ont qu'une semaine pour préparer le voyage."
-    SET SUCCESS_MESSAGE "Nous avons été heureux d'apprendre que vous avez pris San Francisco d'assaut. Survivre à des vacances avec sa famille proche est une étape critique pour l'être humain. N'oubliez pas d'ennuyer vos voisins avec les diapositives !"
-    SET FAILURE_MESSAGE "San Francisco est si belle à cette époque de l'année. Probablement. Vous ne le saurez jamais puisque votre mauvaise planification vous a fait manquer votre vol."
+    SET DESCRIPTION "La famille a gagné des <font color='#AF0000'>vacances de luxe à San Francisco</font> ! Il y a juste un hic : elle n'a qu'une semaine pour préparer le voyage."
+    SET SUCCESS_MESSAGE "Nous sommes ravis d'apprendre que vous avez conquis San Francisco. Survivre à des vacances en famille est une étape cruciale dans la vie d'un humain. N'oubliez pas d'assommer vos voisins avec les diapos !"
+    SET FAILURE_MESSAGE "San Francisco est si belle à cette époque de l'année. Sans doute. Vous n'en saurez rien, puisque votre mauvaise organisation vous a fait rater l'avion."
 
 
     REM : ------------------------------
@@ -71,9 +71,9 @@ CLONE DEED "FindCategory" "FindBeret"
 END
 
 DEF TASK "FindBeret"
-    SET NAME "Trouver votre casquette favorie"
+    SET NAME "Trouver votre casquette favorite"
     SET ASKER_NAME "Demandez de l'aide pour trouver votre casquette préférée"
-    SET HELPER_NAME "Aidez <ASKER> à trouver leur casquette préférée"
+    SET HELPER_NAME "Aidez <ASKER> à trouver sa casquette préférée"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -133,12 +133,12 @@ REM : ------------------------------
 
 REM : Call the cat sitter
 CLONE DEED "PhoneCategory" "CallCatSitter"
-    SET INSTRUCTIONS "Appelez la nourrice du chat"
+    SET INSTRUCTIONS "Appelez le cat-sitter"
     SET CATEGORY "RESIDENCE"
 END
 
 DEF TASK "CallCatSitter"
-    SET NAME "Appeler la nourrice du chat"
+    SET NAME "Appeler le cat-sitter"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -262,7 +262,7 @@ END
 DEF TASK "PackParisSuitcase"
     SET NAME "Préparer soigneusement la valise"
     SET ASKER_NAME "Demandez de l'aide pour préparer soigneusement votre valise"
-    SET HELPER_NAME "Aidez <ASKER> à préparer soigneusement leur valise"
+    SET HELPER_NAME "Aidez <ASKER> à préparer soigneusement sa valise"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -275,12 +275,12 @@ END
 
 REM : Call a cab to the airport
 CLONE DEED "PhoneCategory" "CallTaxiParis"
-    SET INSTRUCTIONS "Appelez Taxi Company"
+    SET INSTRUCTIONS "Appelez une compagnie de taxi"
     SET CATEGORY "TAXI"
 END
 
 DEF TASK "CallTaxiParis"
-    SET NAME "Appelez un taxi pour l'aéroport"
+    SET NAME "Appeler un taxi pour l'aéroport"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

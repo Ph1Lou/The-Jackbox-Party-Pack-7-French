@@ -5,7 +5,7 @@ CLONE DEED "SwipeUp" "BugsStep1"
 END
 
 CLONE DEED "Tap1" "BugsStep2"
-    SET INSTRUCTIONS "Il y a un insecte ! Attrapez le !"
+    SET INSTRUCTIONS "Il y a un insecte ! Attrapez-le !"
 END
 
 CLONE DEED "Tap1" "BugsStep3"
@@ -13,7 +13,7 @@ CLONE DEED "Tap1" "BugsStep3"
 END
 
 CLONE DEED "Nothing4" "BugsStep4"
-    SET INSTRUCTIONS "C'est un raisin... Laissez le tranquille"
+    SET INSTRUCTIONS "C'est un raisin sec... Laissez-le tranquille"
     SET PARTICIPATION "SOLO"
 END 
 
@@ -94,7 +94,7 @@ CLONE DEED "Tap2" "PickUpLitter"
 END
 
 CLONE DEED "SwipeBase" "TieKnots"
-    SET INSTRUCTIONS "Faites des noeuds"
+    SET INSTRUCTIONS "Faites des nœuds"
     SET DIRECTION "LEFT,UP,DOWN,RIGHT"
 END
 
@@ -104,7 +104,7 @@ CLONE DEED "Nothing4" "WearBadge"
 END
 
 DEF TASK "EarnMeritBadge"
-    SET NAME "Obtenir l'insigne du mérite"
+    SET NAME "Gagner un badge scout"
     SET THEME "PLAYING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -136,7 +136,7 @@ CLONE DEED "TapBase" "SquishAntsFast"
 END
 
 DEF TASK "SquishAnts"
-    SET NAME "Ecraser les fourmis"
+    SET NAME "Écraser les fourmis"
     SET THEME "PLAYING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -275,7 +275,7 @@ CLONE DEED "HoldBase" "ReturnToyBox"
 END
 
 DEF TASK "PickUpToys"
-    SET NAME "Enlever ces jouets des marches !"
+    SET NAME "Enlever ces jouets de l'escalier !"
     SET THEME "CLEANING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -295,7 +295,7 @@ END
 REM : Take a Bath
 
 CLONE DEED "SwipeDown" "BathStep1"
-    SET INSTRUCTIONS "Jetez vous dans le bain"
+    SET INSTRUCTIONS "Jetez-vous dans le bain"
 END
 
 CLONE DEED "QuickTap4" "BathStep2"
@@ -329,7 +329,7 @@ END
 REM : Fire slingshot
 
 CLONE DEED "Tap1" "PickupMarble"
-    SET INSTRUCTIONS "Prendre la bille"
+    SET INSTRUCTIONS "Prenez la bille"
 END
 
 CLONE DEED "SwipeLeft" "PullSling"
@@ -341,7 +341,7 @@ CLONE DEED "Tap1" "LetGo"
 END
 
 CLONE DEED "Tap5" "VaseRun"
-    SET INSTRUCTIONS "Vous avez cassé un vase ! Courrez !"
+    SET INSTRUCTIONS "Vous avez cassé un vase ! Courez !"
 END
 
 DEF TASK "FireSlingShot"
@@ -379,12 +379,12 @@ CLONE DEED "SwipeDown" "GlueVase"
 END
 
 CLONE DEED "HoldBase" "HoldVase"
-    SET INSTRUCTIONS "Tenez le en place"
+    SET INSTRUCTIONS "Tenez-le en place"
     SET DURATION 5S
 END
 
 DEF TASK "FixVase"
-    SET NAME "Reparer le vase cassé"
+    SET NAME "Réparer le vase cassé"
     SET THEME "FIXING"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "LOW"
@@ -412,7 +412,7 @@ CLONE DEED "Tap3" "JumpRopeStep2"
 END
 
 CLONE DEED "QuickTap6" "JumpRopeStep3"
-    SET INSTRUCTIONS "NE VOUS ARRETEZ PAS DE SAUTER !"
+    SET INSTRUCTIONS "NE VOUS ARRÊTEZ PAS DE SAUTER !"
 END
 
 CLONE DEED "SwipeUp" "JumpRopeStep4"
@@ -441,7 +441,7 @@ END
 REM : Get Toy Out of Cereal Box
 
 CLONE DEED "SwipeDown" "ToyCereal1Step1"
-    SET INSTRUCTIONS "Mettez votre main dans la boite"
+    SET INSTRUCTIONS "Mettez votre main dans la boîte"
 END
 
 CLONE DEED "ScrubMedium" "ToyCereal1Step2"
@@ -449,7 +449,7 @@ CLONE DEED "ScrubMedium" "ToyCereal1Step2"
 END
 
 CLONE DEED "ScrubMedium" "ToyCereal1Step3"
-    SET INSTRUCTIONS "Laissez tomber, jettez tout ça."
+    SET INSTRUCTIONS "Laissez tomber, jetez tout ça."
 END
 
 CLONE DEED "Tap1" "ToyCereal1Step4"
@@ -457,7 +457,7 @@ CLONE DEED "Tap1" "ToyCereal1Step4"
 END
 
 DEF TASK "ToyCereal1"
-    SET NAME "Sortir le jouet de la boite de cereales"
+    SET NAME "Sortir le jouet de la boîte de céréales"
     SET THEME "KITCHEN"
     SET CAPTAIN "CHILDREN"
     SET DURATION <3H>
@@ -478,7 +478,7 @@ END
 REM : Get Toy Out of Cereal Box
 
 CLONE DEED "SwipeDown" "ToyCereal2Step1"
-    SET INSTRUCTIONS "Mettez votre main dans la boite"
+    SET INSTRUCTIONS "Mettez votre main dans la boîte"
 END
 
 CLONE DEED "ScrubMedium" "ToyCereal2Step2"
@@ -486,7 +486,7 @@ CLONE DEED "ScrubMedium" "ToyCereal2Step2"
 END
 
 CLONE DEED "ScrubLong" "ToyCereal2Step3"
-    SET INSTRUCTIONS "Laissez tomber, jettez tout ça."
+    SET INSTRUCTIONS "Laissez tomber, jetez tout ça."
 END
 
 CLONE DEED "Nothing5" "ToyCereal2Step4"
@@ -494,7 +494,7 @@ CLONE DEED "Nothing5" "ToyCereal2Step4"
 END
 
 DEF TASK "ToyCereal2"
-    SET NAME "Sortir le jouet de la boite de cereales"
+    SET NAME "Sortir le jouet de la boîte de céréales"
     SET THEME "KITCHEN"
     SET CAPTAIN "MATURE"
     SET DURATION <3H>
@@ -593,7 +593,7 @@ CLONE DEED "Tap2" "PackBackpack3"
 END
 
 CLONE DEED "Tap1" "PackBackpack4"
-    SET INSTRUCTIONS "Ajoutez des feux d'artifices"
+    SET INSTRUCTIONS "Ajoutez des feux d'artifice"
 END
 
 CLONE DEED "SwipeRight" "PackBackpack5"
@@ -860,7 +860,7 @@ CLONE DEED "Tap1" "PaperLantern2Step3"
 END
 
 CLONE DEED "ScrubMedium" "PaperLantern2Step4"
-    SET INSTRUCTIONS "Eteignez le feu"
+    SET INSTRUCTIONS "Éteignez le feu"
 END
 
 DEF TASK "PaperLantern2"
@@ -888,11 +888,11 @@ CLONE DEED "Hold3" "JuiceBox1"
 END
 
 CLONE DEED "ScrubMedium" "JuiceBox2"
-    SET INSTRUCTIONS "Secouez le !"
+    SET INSTRUCTIONS "Secouez-le !"
 END
 
 CLONE DEED "SwipeDown" "JuiceBox3"
-    SET INSTRUCTIONS "Faites entrez la paille"
+    SET INSTRUCTIONS "Enfoncez la paille"
 END
 
 CLONE DEED "SwipeDown" "JuiceBox4"
@@ -942,7 +942,7 @@ CLONE DEED "Rotate360Counter" "LittleWagon4"
 END
 
 CLONE DEED "Nothing4" "LittleWagon5"
-    SET INSTRUCTIONS "Relaxez vous après une journée de dur labeur"
+    SET INSTRUCTIONS "Reposez-vous après une journée de dur labeur"
 END
 
 DEF TASK "LittleWagon"
@@ -968,7 +968,7 @@ END
 REM : Try on grownup clothes
 
 CLONE DEED "SwipeLeft" "GrownupClothes1"
-    SET INSTRUCTIONS "Ouvrir le placard des parents"
+    SET INSTRUCTIONS "Ouvrez le placard des parents"
 END
 
 CLONE DEED "Tap1" "GrownupClothes2"
@@ -990,7 +990,7 @@ CLONE DEED "SwipeBase" "GrownupClothes5"
 END
 
 DEF TASK "GrownupClothes"
-    SET NAME "Essayer des vetements plus grands"
+    SET NAME "Essayer des vêtements plus grands"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "MEDIUM"
     SET THEME "CLOTHES"
@@ -1012,15 +1012,15 @@ END
 REM : Feed the fish v1
 
 CLONE DEED "QuickTap4" "FeedFish1Step1"
-    SET INSTRUCTIONS "Saupoudrer de nourriture"
+    SET INSTRUCTIONS "Saupoudrez de nourriture"
 END
 
 CLONE DEED "Tap3" "FeedFish1Step2"
-    SET INSTRUCTIONS "Faites un calin au poisson"
+    SET INSTRUCTIONS "Faites un câlin au poisson"
 END
 
 CLONE DEED "ScrubShort" "FeedFish1Step3"
-    SET INSTRUCTIONS "Se sécher les mains sur une serviette"
+    SET INSTRUCTIONS "Séchez-vous les mains avec une serviette"
 END
 
 DEF TASK "FeedFish1"
@@ -1042,7 +1042,7 @@ END
 REM : Feed the fish v2
 
 CLONE DEED "QuickTap4" "FeedFish2Step1"
-    SET INSTRUCTIONS "Saupoudrer de nourriture"
+    SET INSTRUCTIONS "Saupoudrez de nourriture"
 END
 
 CLONE DEED "QuickTap4" "FeedFish2Step2"
@@ -1054,7 +1054,7 @@ CLONE DEED "SwipeUp" "FeedFish2Step3"
 END
 
 DEF TASK "FeedFish2"
-    SET NAME "Nourrir le poison"
+    SET NAME "Nourrir le poisson"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "MEDIUM"
     SET THEME "MISC"
@@ -1126,7 +1126,7 @@ CLONE DEED "QuickTap5" "PuppetShow4"
 END
 
 CLONE DEED "Nothing3" "PuppetShow5"
-    SET INSTRUCTIONS "Organisez un débat avec les réalisateurs"
+    SET INSTRUCTIONS "Répondez aux questions du public"
 END
 
 DEF TASK "PuppetShow"
@@ -1181,7 +1181,7 @@ CLONE DEED "QuickTap3" "MakeCollage1"
 END
 
 CLONE DEED "ScrubMedium" "MakeCollage2"
-    SET INSTRUCTIONS "Trouver l'emplacement idéal pour des images"
+    SET INSTRUCTIONS "Trouvez l'emplacement idéal pour les images"
 END
 
 CLONE DEED "Hold5" "MakeCollage3"
@@ -1193,7 +1193,7 @@ CLONE DEED "SwipeUp" "MakeCollage4"
 END
 
 DEF TASK "MakeCollage"
-    SET NAME "Faire un montage"
+    SET NAME "Faire un collage"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "MEDIUM"
     SET THEME "DECORATING"

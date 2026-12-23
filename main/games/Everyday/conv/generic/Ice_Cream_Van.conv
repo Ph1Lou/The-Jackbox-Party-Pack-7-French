@@ -1,4 +1,4 @@
-MAIN(Vendeur): Bonjour ! Quel gout voulez-vous ? Les options sont sur le côté du van.
+MAIN(Vendeur): Bonjour ! Quel parfum voulez-vous ? La carte est sur le côté du camion.
 -VANILLA-> Vanille
 -CHOCO-> Choco-splosion
 -GRAPE-> Raisin
@@ -8,16 +8,16 @@ VANILLA(Vendeur): Et voici !
 -SUCCESS-> Merci !
 
 CHOCO(Vendeur): Et voilà !
--SUCCESS-> Choco-stastique !
+-SUCCESS-> Choco-tastique !
 
 GRAPE(Vendeur): Le voilà !
--SUCCESS-> Dommage que ça n'a pas totalement le gout du vin
+-SUCCESS-> Dommage que ça n'ait pas vraiment le goût du vin
 
 NONE(Vendeur): Dernière chance ?
 -FAILURE-> Jamais !
 -TRYAGAIN-> Peut-être....
 
-TRYAGAIN(Vendeur): Regardez de nouveau ?
+TRYAGAIN(Vendeur): Vous regardez encore ?
 -VANILLA-> Vanille
 -CHOCO-> Choco-splosion
 -GRAPE-> Raisin

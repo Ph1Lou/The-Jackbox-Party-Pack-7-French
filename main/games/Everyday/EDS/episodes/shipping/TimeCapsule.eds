@@ -2,9 +2,9 @@ DEF EPISODE "TimeCapsule"
     SET CHOOSABLE TRUE
     SET EMERGENCY "EmergencyTasks"
     SET NAME "Le temps fait de nous tous des goules"
-    SET DESCRIPTION "<font color='#AF0000'>Les capsules temporelles</font> aident votre futur vous-même à se souvenir du passé en mettant vos intérêts passés dans un tube pour le futur. Cette semaine, la famille se fait un cadeau qu'elle ne pourra pas ouvrir avant 15 ans."
-    SET SUCCESS_MESSAGE "Non seulement nous avons été ravis de la capsule temporelle que vous avez assemblée, mais l'ancienne que vous avez déterrée contenait des centaines d'actions de Pear Computers ! Nous sommes riches ! On vous enverra une commission de 2%."
-    SET FAILURE_MESSAGE "Il semble que vous ayez deux fois plus d'ordures qu'avant, des trous partout dans le jardin, et quelque chose que vous avez déterré est mort depuis des décennies."
+    SET DESCRIPTION "<font color='#AF0000'>Une capsule temporelle</font> aide votre futur vous à se souvenir du passé, en enfermant vos goûts d'autrefois dans un tube pour plus tard. Cette semaine, la famille se fait un cadeau qu'elle n'ouvrira que dans 15 ans."
+    SET SUCCESS_MESSAGE "Non seulement votre capsule temporelle nous a ravis, mais celle que vous avez déterrée contenait des centaines d'actions Pear Computers ! Nous sommes riches ! Nous vous enverrons une commission de 2 %."
+    SET FAILURE_MESSAGE "On dirait que vous avez deux fois plus de déchets qu'avant, des trous partout dans le jardin, et que vous avez déterré quelque chose qui est mort il y a des décennies."
 
 
     REM : ------------------------------
@@ -110,11 +110,11 @@ END
 
 REM : Hide incriminating tax papers in time capsule
 CLONE DEED "Hold2" "HideTaxPapers1"
-    SET INSTRUCTIONS "Hmmm, l'IRS ne doit pas voir ça"
+    SET INSTRUCTIONS "Hmmm, le fisc ne doit pas voir ça"
 END
 
 CLONE DEED "Tap3" "HideTaxPapers2"
-    SET INSTRUCTIONS "Ce serait vraiment dommage qu'ils soient enterrés pour la prochaine décennie"
+    SET INSTRUCTIONS "Ce serait vraiment dommage qu'ils finissent enterrés pendant dix ans"
 END
 
 CLONE DEED "SwipeDown" "HideTaxPapers3"
@@ -122,7 +122,7 @@ CLONE DEED "SwipeDown" "HideTaxPapers3"
 END
 
 CLONE DEED "SwipeDown" "HideTaxPapers4"
-    SET INSTRUCTIONS "Oups, quel maladroit je fais! Je l'ai refait!"
+    SET INSTRUCTIONS "Oups, quel maladroit je fais ! J'ai recommencé !"
 END
 
 DEF TASK "HideTaxPapers"
@@ -145,7 +145,7 @@ END
 
 REM : Complain that this is stupid
 CLONE DEED "Tap4" "ComplainTC1"
-    SET INSTRUCTIONS "Argumentez que c'est idiot d'enterrer vos affaires dans un trou"
+    SET INSTRUCTIONS "Expliquez que c'est idiot d'enterrer vos affaires dans un trou"
 END
 
 CLONE DEED "Nothing2" "ComplainTC2"
@@ -334,7 +334,7 @@ CLONE DEED "SwipeUp" "SlapBracelet1"
 END
 
 CLONE DEED "SwipeDown" "SlapBracelet2"
-    SET INSTRUCTIONS "Slap!"
+    SET INSTRUCTIONS "Clac !"
 END
 
 CLONE DEED "Rotate180" "SlapBracelet3"
@@ -342,7 +342,7 @@ CLONE DEED "Rotate180" "SlapBracelet3"
 END
 
 DEF TASK "SlapBracelet"
-    SET NAME "Utilisez un bracelet slap"
+    SET NAME "Essayer un bracelet clic-clac"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -396,7 +396,7 @@ CLONE DEED "SwipeDown" "Chew90sGum2"
 END
 
 CLONE DEED "Tap4" "Chew90sGum3"
-    SET INSTRUCTIONS "Mâchez des tessons secs"
+    SET INSTRUCTIONS "Mâchez les éclats secs"
 END
 
 CLONE DEED "SwipeDown" "Chew90sGum4"

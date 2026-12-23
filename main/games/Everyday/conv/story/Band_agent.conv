@@ -1,10 +1,10 @@
-MAIN(Agent): Vous avez une belle chanson, comment vous appelez-vous ?
+MAIN(Agent): Vous avez un sacré son, comment s'appelle votre groupe ?
 -SIN-> "Les rockeurs des laves"
 -HECK-> "La maison des enfers"
 -PITCH-> "Les rockeurs démoniaques"
 -BRIM-> "La famille démon"
 
-SIN(Agent): Ca me va, signez ça
+SIN(Agent): Ça me va, signez ça
 -SUCCESS-> Allons utiliser cet argent dès maintenant !
 
 HECK(Agent): D'accord, signez juste là

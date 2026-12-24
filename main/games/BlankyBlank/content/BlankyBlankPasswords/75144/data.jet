@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le Parc Astérix",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "lieu",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "brand",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "parc asterix|Parc Astérix|Le Parc Asterix",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

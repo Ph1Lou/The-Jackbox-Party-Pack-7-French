@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Stargate SG-1",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "tv",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "stargate|stargate sg1|Stargate SG 1",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

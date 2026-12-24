@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "L'île de Pâques",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "lieu",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "country",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "ile de paques|île de Pâques|L'ile de Paques",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

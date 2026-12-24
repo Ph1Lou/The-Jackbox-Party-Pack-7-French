@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Une lampe à lave",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "chose",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "lampe à lave|lampe a lave|Une lampe a lave",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

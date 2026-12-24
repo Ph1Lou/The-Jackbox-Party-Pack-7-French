@@ -1,0 +1,29 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le Wi-Fi",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "chose",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "easy",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "wifi|wi fi|Wi-Fi|Le Wi Fi",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

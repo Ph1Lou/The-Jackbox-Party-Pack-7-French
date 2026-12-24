@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "La Brioche dorée",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "lieu",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "brand",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "brioche dorée|La Brioche doree|brioche doree",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

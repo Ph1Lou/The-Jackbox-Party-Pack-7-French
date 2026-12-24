@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le Fabuleux Destin d'Amélie Poulain",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "amélie poulain|amelie|Fabuleux Destin d'Amélie Poulain|Le Fabuleux Destin d'Amelie Poulain|amelie poulain|Fabuleux Destin d'Amelie Poulain",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

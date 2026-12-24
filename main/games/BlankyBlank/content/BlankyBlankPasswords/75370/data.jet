@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le Géant vert",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "personne",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "mascot",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "géant vert|Le Geant vert|geant vert",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

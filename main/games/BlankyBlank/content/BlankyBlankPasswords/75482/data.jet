@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Les Mystérieuses Cités d'or",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "animation",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "cités d'or|mysterieuses cites dor|Mystérieuses Cités d'or|Les Mysterieuses Cites d'or|cites d'or|Mysterieuses Cites d'or",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

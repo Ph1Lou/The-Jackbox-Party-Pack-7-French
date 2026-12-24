@@ -11,7 +11,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | The Devils and the Details  | ✅ | ✅ | ✅ | ✅ | ✅ (IA) | [Alexis](https://github.com/AlexisL61) (Voix, textes, Fichiers internes, Site internet), MisterShaokahn (Textes), Pachat (Textes) |
 | Talking Points  | ✅ | ✅ | ✅ | ❌ | ✅ (IA) | [Alexis](https://github.com/AlexisL61) |
 | Champ'd Up  | ✅ | ✅ | ✅ | ❌ | ✅ (IA) | CubicOtter |
-| Blather Round | ❌ | ❌ | ❌ | ❌ | ❌ | |
+| Blather Round | ✅ | ✅ | ✅ | ❌ | ✅ (IA) | [Ph1Lou](https://github.com/Ph1Lou) |
 
 ✅ Terminé</br>
 ⚪ Commencé mais non terminé</br>

@@ -1,0 +1,8174 @@
+{
+ "content": [
+  {
+   "amount": "",
+   "id": "70577",
+   "maxChoices": "1",
+   "name": "article-1",
+   "optional": true,
+   "placeholder": "un",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "un"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "une"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "le"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "la"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "l'"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "ton"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "ta"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "son"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "plein de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70580",
+   "maxChoices": "3",
+   "name": "thing-adjective-simple",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70582",
+   "maxChoices": "",
+   "name": "size",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "grand"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "petit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gigantesque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "minuscule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "épais"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "massif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "court"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "haut"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70584",
+   "maxChoices": "",
+   "name": "age",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "jeune"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "antique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "juvénile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "récent"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70585",
+   "maxChoices": "",
+   "name": "good",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "bon"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "génial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incroyable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "merveilleux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fantastique"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70586",
+   "maxChoices": "",
+   "name": "bad",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "mauvais"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "horrible"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "affreux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cruel"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70587",
+   "maxChoices": "",
+   "name": "texture",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "dur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gluant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bosselé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "brillant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "plat"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tiède"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "froid"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70588",
+   "maxChoices": "",
+   "name": "taste",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "délicieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dégoûtant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "acidulé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "beurk"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "miam"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70589",
+   "maxChoices": "",
+   "name": "emotion-good",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "heureux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "joyeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "positif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "glorieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gentil"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70590",
+   "maxChoices": "",
+   "name": "emotion-bad",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "en colère"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "déchirant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "triste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terrifiant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ennuyeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "contrariant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "méchant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "malpoli"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cruel"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70591",
+   "maxChoices": "",
+   "name": "color",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "coloré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "éclatant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "multicolore"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70592",
+   "maxChoices": "2",
+   "name": "thing-noun-simple",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<tool>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70593",
+   "maxChoices": "",
+   "name": "thing",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "chose"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "objet"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "truc"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "entité"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70594",
+   "maxChoices": "",
+   "name": "shape",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "forme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rectangle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cercle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cube"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "silhouette"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corps"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70595",
+   "maxChoices": "",
+   "name": "creature",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "créature"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bête"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "spécimen"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "être"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70596",
+   "maxChoices": "",
+   "name": "tool",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "outil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "machin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bidule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "appareil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gadget"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ustensile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "machine"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mécanisme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "électroménager"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70597",
+   "maxChoices": "",
+   "name": "material",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "matériau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tissu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "surface"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "substance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "liquide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "matière"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70598",
+   "maxChoices": "",
+   "name": "building",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "structure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "établissement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "construction"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bâtiment"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70599",
+   "maxChoices": "",
+   "name": "problem",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "souci"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dilemme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ennui"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "obstacle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crise"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70600",
+   "maxChoices": "",
+   "name": "idea",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "idée"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "théorie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "croyance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "concept"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70601",
+   "maxChoices": "",
+   "name": "event",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "événement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "circonstance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "expérience"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "situation"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incident"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "phénomène"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "occasion"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70602",
+   "maxChoices": "",
+   "name": "person",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "personne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "humain"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "individu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "quelqu'un"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70603",
+   "maxChoices": "1",
+   "name": "article-2",
+   "optional": true,
+   "placeholder": "le",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "le"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "un"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "une"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "la"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "l'"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "ton"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "son"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "des"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "plein de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70604",
+   "maxChoices": "1",
+   "name": "thing-verb-simple",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "est"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "a"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "fait"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is in relation to>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<wants>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<loves>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<hates>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<symbolizes>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-verb-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<makes>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "sert pour"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70605",
+   "maxChoices": "",
+   "name": "is-in-relation-to",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "a un lien avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est bon pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est inclus dans"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est connu pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est en couple avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70606",
+   "maxChoices": "",
+   "name": "wants",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "veut"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "convoite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nécessite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "réclame"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exige"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70607",
+   "maxChoices": "",
+   "name": "loves",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "aime"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "apprécie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adore"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70608",
+   "maxChoices": "",
+   "name": "hates",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "déteste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "n'aime pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "méprise"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exècre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désapprouve"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70609",
+   "maxChoices": "",
+   "name": "is",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "incarne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "contient"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se compose de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "implique"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70610",
+   "maxChoices": "",
+   "name": "symbolizes",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "symbolise"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "illustre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "représente"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "signifie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exprime"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70611",
+   "maxChoices": "1",
+   "name": "general-verb-dump",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "a sa place dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vit avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "aide"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "connaît"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "rate"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "change"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "va vers"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70613",
+   "maxChoices": "",
+   "name": "makes",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "fabrique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crée"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "génère"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "produit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "accomplit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "construit"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70614",
+   "maxChoices": "3",
+   "name": "thing-adjective-complex",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-adjective-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70615",
+   "maxChoices": "",
+   "name": "size-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "colossal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "démesuré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "titanesque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "géant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "microscopique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à petite échelle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mini"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "menu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "miniature"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "format poche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rabougri"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "élancé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "filiforme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maigrichon"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "grassouillet"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "trapu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rondouillard"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "musclé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "baraqué"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70616",
+   "maxChoices": "",
+   "name": "age-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adolescent"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nouveau-né"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moderne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "puéril"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de petite fille"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pubère"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inexpérimenté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "âgé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mûr"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "poupon"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gériatrique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sur le déclin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vieux jeu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à l'ancienne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dernier cri"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "d'un autre temps"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ancien"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fossilisé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "périmé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "d'âge mûr"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70617",
+   "maxChoices": "",
+   "name": "good-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "formidable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "phénoménal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "prodigieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "époustouflant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hors du commun"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nickel"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de première classe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impeccable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "au top"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "supérieur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "suprême"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "extra"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parfait"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "transcendant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "juste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "correct"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "remarquable"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70618",
+   "maxChoices": "",
+   "name": "normal-weird",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "ordinaire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "habituel"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "traditionnel"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moyen"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "classique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "banal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "particulier"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "farfelu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "étrange"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bizarre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chelou"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "insolite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "loufoque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "excentrique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ridicule"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70619",
+   "maxChoices": "",
+   "name": "bad-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "atroce"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "épouvantable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "minable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nul"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pourri"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bof"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "décevant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bestial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "merdique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fallacieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "erroné"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "défectueux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "négatif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "insuffisant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "immoral"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désagréable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "malfaisant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "offensant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désastreux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "misérable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pathétique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "idiot"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "agaçant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "furibond"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ignoble"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70620",
+   "maxChoices": "",
+   "name": "texture-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rugueux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bas de gamme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chauve"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "humide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "déshydraté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dégoulinant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sec comme un biscuit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "trempé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "incrusté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "plumeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pétillant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sans défaut"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "glacial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "brûlant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "friable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pelucheux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mousseux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crasseux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "plat comme une crêpe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "duveteux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gélatineux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "granuleux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vitreux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "encrassé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lustré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "poilu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "qui gratte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enflammé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dentelé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "en couches"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "flasque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "spongieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "malléable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "métallique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mat"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rembourré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pointu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "imprimé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "poli"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à motifs"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pulpeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "balafré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "raide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "soyeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mal rasé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sculpté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "détrempé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "râpeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "glissant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "propre comme un sou neuf"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sirupeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hirsute"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "épineux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "velouté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "visqueux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gorgé d'eau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "laineux"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70621",
+   "maxChoices": "",
+   "name": "taste-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aromatique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "salé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "oh si delizioso"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "âcre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "acide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amer"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aigre-doux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "épicé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aigre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corsé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "riche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terreux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sucré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à la levure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "relevé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mielleux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "beurré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moelleux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "croustillant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crémeux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "croquant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "juteux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "succulent"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tendre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caramélisé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "carbonisé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "frit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "glacé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "en sauce"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "infusé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mariné"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "poché"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rôti"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fumé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fouetté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "appétissant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "savoureux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "délicieux à mort"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "alléchant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exquis"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pâteux"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70622",
+   "maxChoices": "",
+   "name": "emotion-good-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gai"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "optimiste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "béat"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enjoué"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aux anges"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "guilleret"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bienveillant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "confiant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "réjoui"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "précieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bien-aimé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jovial"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "lumineux"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70623",
+   "maxChoices": "",
+   "name": "emotion-bad-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "outré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impatient"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "irritable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "agacé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hostile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "agressif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "manipulateur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "furieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vexé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exaspéré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bouleversé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désespéré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inquiet"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "déprimé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "anxieux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "épuisé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "blasé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jaloux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "effrayé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "craintif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "abattu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "coupable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "blasphématoire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sarcastique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "barbare"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vengeur"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70624",
+   "maxChoices": "",
+   "name": "color-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<color>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "rouge"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "orange"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "jaune"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vert"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "bleu"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "violet"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "clair"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "arc-en-ciel"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "beige"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "pailleté"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "argenté"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "doré"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "translucide"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70650",
+   "maxChoices": "",
+   "name": "shape-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bloc"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "boîte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "masse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "monticule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gros bout"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "morceau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "motte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tout"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pavé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "polygone"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70651",
+   "maxChoices": "2",
+   "name": "thing-noun-complex",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<tool-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<food>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<parts-of-body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70652",
+   "maxChoices": "",
+   "name": "problem-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "catastrophe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "casse-tête"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "question"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "embarras"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pétrin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sac de nœuds"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "énigme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "colle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "charade"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mystère total"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "question à un million"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "puzzle"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70653",
+   "maxChoices": "",
+   "name": "idea-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "position"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "philosophie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "proposition"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hypothèse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "point de vue"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jugement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doctrine"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70654",
+   "maxChoices": "",
+   "name": "event-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "célébration"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cérémonie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jour férié"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "accident"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "étape clé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jeu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "festivité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "grande fiesta"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rituel"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70656",
+   "maxChoices": "",
+   "name": "creature-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "animal de compagnie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bestiole"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vermine"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cabot"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vertébré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "monstre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mammifère"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "reptile"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70657",
+   "maxChoices": "",
+   "name": "tool-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<tool>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dispositif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "engin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "invention"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "attrape-nigaud"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moteur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ordinateur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "véhicule"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70658",
+   "maxChoices": "",
+   "name": "material-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "textile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "étoffe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "peau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fourrure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "métal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bois"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "plastique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fluide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bouillon"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nectar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pâte visqueuse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sécrétion"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "argile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "papier"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "brique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pierre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70659",
+   "maxChoices": "",
+   "name": "building-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<building>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cabane"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maison"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "foyer"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "architecture"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pièce"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bureau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "logement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "merveille architecturale"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chambre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70660",
+   "maxChoices": "",
+   "name": "person-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nana"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mortel"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "personnalité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "machin-chose"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gars"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dame"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "monsieur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "madame"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "demoiselle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "âme"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70661",
+   "maxChoices": "",
+   "name": "food",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "gourmandise"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "repas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "festin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pique-nique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "souper"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "en-cas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bouffe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "miam-miam"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70662",
+   "maxChoices": "",
+   "name": "body-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "carcasse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "torse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "anatomie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sac d'os"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cadavre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ombre chinoise"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70663",
+   "maxChoices": "",
+   "name": "body",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "corps"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "allure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "silhouette"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70664",
+   "maxChoices": "",
+   "name": "group",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "groupe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "équipe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "famille"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "foule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "horde"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bande"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "équipage"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70665",
+   "maxChoices": "",
+   "name": "nature-places",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "jungle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "forêt"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désert"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cours d'eau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "étendue d'eau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "toundra"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "récif de corail"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "montagne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "colline"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vallée"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fond marin"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70715",
+   "maxChoices": "3",
+   "name": "place-adjective-simple",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70716",
+   "maxChoices": "2",
+   "name": "place-noun-simple-s1",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "lieu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<society>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<area>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<land>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70718",
+   "maxChoices": "",
+   "name": "society",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "société"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "civilisation"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "communauté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "culture"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70719",
+   "maxChoices": "",
+   "name": "land",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "terre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "terrain"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "environnement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "paysage"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70720",
+   "maxChoices": "",
+   "name": "area",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "secteur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "zone"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "espace"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "région"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "territoire"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70722",
+   "maxChoices": "1",
+   "name": "place-verb-simple",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "est"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "a"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "fait"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-see-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-touch-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-like-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-dislike-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-meet-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-feel-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-talk-to-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-go-towards-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-general-verb-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70724",
+   "maxChoices": "",
+   "name": "place-see-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "voit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "regarde"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "visionne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aperçoit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "contemple"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "observe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "examine"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "remarque"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70725",
+   "maxChoices": "",
+   "name": "place-touch-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "touche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "manipule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "caresse"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70726",
+   "maxChoices": "",
+   "name": "place-like-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "aime bien"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "savoure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aime"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "adore"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se délecte avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se passionne pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "apprécie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "kiffe"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70727",
+   "maxChoices": "",
+   "name": "place-dislike-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "n'aime pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "déteste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "méprise"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "exècre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ne supporte pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "regarde de haut"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70728",
+   "maxChoices": "",
+   "name": "place-meet-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "rencontre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "croise"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fait connaissance avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70729",
+   "maxChoices": "",
+   "name": "place-feel-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "sent"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perçoit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "subit"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70731",
+   "maxChoices": "2",
+   "name": "place-noun-simple-s2",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gadget>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<nature-places>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70733",
+   "maxChoices": "",
+   "name": "place-talk-to-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "communique avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "discute avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "contacte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parle avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70734",
+   "maxChoices": "",
+   "name": "place-go-towards-simple",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "vient pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "voyage pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bouge pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se déplace pour"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70735",
+   "maxChoices": "",
+   "name": "abstract-concept",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "amusement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "temps"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "éducation"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ego"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "échec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "foi"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fragilité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "liberté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "anxiété"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "beauté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "espoir"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "folie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "intelligence"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gentillesse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "indépendance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "perte"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "luxe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "patience"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "confort"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "courage"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "curiosité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "succès"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "talent"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sagesse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pouvoir"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sacrifice"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "féminité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "magie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sécurité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "honte"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70736",
+   "maxChoices": "",
+   "name": "period-of-time",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "période"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ère"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moment"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "saison"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nuit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "heure"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70739",
+   "maxChoices": "3",
+   "name": "place-adjective-complex",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-adjective-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70740",
+   "maxChoices": "2",
+   "name": "place-noun-complex",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<tool-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<food>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70741",
+   "maxChoices": "",
+   "name": "place-complex",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<place>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "coin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "recoin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "quartier"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "repaire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "domaine"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "république"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "champ"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "royaume"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enclos"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "voisinage"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70744",
+   "maxChoices": "3",
+   "name": "person-adjective-simple",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<alive-dead>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70745",
+   "maxChoices": "",
+   "name": "alive-dead",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "décédé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "disparu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "défunt"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "expiré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "éteint"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "en train de reposer en paix"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "conscient"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "en vie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "qui respire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "éveillé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vivant"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70746",
+   "maxChoices": "2",
+   "name": "person-noun-simple",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<society>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70747",
+   "maxChoices": "1",
+   "name": "person-verb-simple",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "est"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "a"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "fait"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<are-known-for>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-talk-to-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-feel-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-like-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-dislike-simple>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-general-verb-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<are-in-relation-to>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70748",
+   "maxChoices": "",
+   "name": "are-known-for",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "est connu pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est célèbre pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est réputé pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est acclamé pour"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70749",
+   "maxChoices": "2",
+   "name": "person-noun-simple-s2",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-status>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<family-role>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-type>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70750",
+   "maxChoices": "",
+   "name": "general-career-sector",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "art"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "science"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sport"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maths"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enseignement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cuisine"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nature"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "droit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "informatique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "politique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "industrie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "religion"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "musique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "guerre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70752",
+   "maxChoices": "",
+   "name": "general-career-status",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "superstar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "célébrité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "personnage public"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "leader"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "disciple"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "héros"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "VIP"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pointure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "boss"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "inconnu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "loser"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "outsider"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "raté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "has-been"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "numéro un"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70754",
+   "maxChoices": "",
+   "name": "family-role",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "papa"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maman"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "enfant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fille"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fils"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mamie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "papi"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ado"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bambin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mari"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "épouse"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70755",
+   "maxChoices": "2",
+   "name": "person-noun-complex",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<family-role>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<people-types>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<parts-of-body>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70756",
+   "maxChoices": "",
+   "name": "people-types",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "drama queen"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "délinquant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "reine du bal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gothique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "roi du barbecue"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "casse-cou"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "puceau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sportif"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "imbécile"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "clown de la classe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ronchon"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fonceur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "je-sais-tout"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chou à la crème"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70757",
+   "maxChoices": "3",
+   "name": "person-adjective-complex",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<taste-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<alive-dead>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70759",
+   "maxChoices": "3",
+   "name": "story-adjective-simple",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70760",
+   "maxChoices": "2",
+   "name": "story-noun-simple",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<protagonist>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<villain>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<journey>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70761",
+   "maxChoices": "",
+   "name": "involves",
+   "optional": false,
+   "placeholder": "implique",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "implique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parle de"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "a"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "concerne"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parle un peu de"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70762",
+   "maxChoices": "2",
+   "name": "story-noun-simple-s2",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<thing>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<protagonist>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<villain>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<genre>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<issues>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<creature>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70763",
+   "maxChoices": "",
+   "name": "media-type",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "film"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "long-métrage"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "livre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comédie musicale"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cinéma"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "théâtre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70764",
+   "maxChoices": "",
+   "name": "journey",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "périple"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aventure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "histoire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "récit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "traversée"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "expédition"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70765",
+   "maxChoices": "",
+   "name": "protagonist",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "protagoniste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "héros"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "personnage"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gentil"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70766",
+   "maxChoices": "",
+   "name": "villain",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "méchant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ennemi"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sale type"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "scélérat"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "diable"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crapule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ennemi juré"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70767",
+   "maxChoices": "",
+   "name": "genre",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "policier"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "romance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "thriller"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fantasy"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fiction"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "documentaire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comédie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tragédie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "horreur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "science-fiction"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70769",
+   "maxChoices": "",
+   "name": "gerund",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "chant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "danse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "comédie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cri"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "saut"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vomi"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "pleurs"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vol"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mort"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "écriture"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "réflexion"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70771",
+   "maxChoices": "3",
+   "name": "story-adjective-complex",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<size-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<age-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<texture-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-good-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<emotion-bad-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<color-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<normal-weird>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<alive-dead>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-adjective-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-style-adjective>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70772",
+   "maxChoices": "2",
+   "name": "story-noun-complex",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<idea-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<problem-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<family-role>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<body-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<group>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<creature-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<tool-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<material-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<building-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gerund>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<nature-places>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<issues>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<people-types>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-type>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<parts-of-body>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70805",
+   "maxChoices": "",
+   "name": "parts-of-body",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "dent"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cheveu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jambe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "buste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bras"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "doigt"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "œil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "oreille"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bouche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "nez"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "devant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dos"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "côté"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "70938",
+   "maxChoices": "",
+   "name": "issues",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "violence"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crime"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corruption"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cliché"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "crise de nerfs"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "cauchemar"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "miracle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "malentendu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "corvée"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "grabuge"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maladie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "destin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "arnaque"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "implosion"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "commotion"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "trouble"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hypocrisie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "conflit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "querelle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faillite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "deux poids deux mesures"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "culpabilité"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "préjugé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faim"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "traumatisme"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71168",
+   "maxChoices": "1",
+   "name": "response-sentence",
+   "optional": false,
+   "placeholder": "C'est presque comme",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71187",
+   "maxChoices": "1",
+   "name": "story-verb-simple",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "est"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "a"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "fait"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "va vers"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<wants>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<loves>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<hates>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-verb-dump>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<is-in-relation-to>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71735",
+   "maxChoices": "",
+   "name": "place",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "lieu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "endroit"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71745",
+   "maxChoices": "1",
+   "name": "place-general-verb-dump",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "a sa place dans"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vit avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "aide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "connaît"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rate"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "change"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "71749",
+   "maxChoices": "",
+   "name": "general-noun-dump",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "disgrâce"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "affaire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "douleur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "désastre"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "moment à soi"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "purgatoire"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "gestion du temps"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "culture d'entreprise"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "soulèvement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amour perdu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "influenceur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "addiction"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fléau"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "propagande"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "faux pas"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "duel final"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sérum"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parodie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "émoustillement"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bizarrerie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "jackpot"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "âme sœur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "petit truc en plus"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "orgueil"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "preuve"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "destinée"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "buzz"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rumeur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chronologie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "ambiance"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tête-à-tête"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "eurêka"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "geste"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "métamorphose"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "prix"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "garantie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "amour-propre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "72729",
+   "maxChoices": "",
+   "name": "are-in-relation-to",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "a un lien avec"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est inclus dans"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est connu pour"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "est en couple avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73473",
+   "maxChoices": "1",
+   "name": "response-sentence-chose",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "On le trouve au même endroit que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73474",
+   "maxChoices": "1",
+   "name": "response-sentence-personne",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73475",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73476",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "4",
+   "id": "73477",
+   "maxChoices": "1",
+   "name": "response-sentence-clue",
+   "optional": false,
+   "placeholder": "Ça commence par la même lettre que",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "Ça commence par la même lettre que"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "La réponse sonne comme"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Oh, je sais ! Décris"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "C'est complètement faux, mais drôle :"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73527",
+   "maxChoices": "1",
+   "name": "gets-something-good",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "se bourre la gueule"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se marie"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se lâche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fait le pitre"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73528",
+   "maxChoices": "1",
+   "name": "general-verb-dump-story-end",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "pleure"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hurle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rêve"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sourit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "va se coucher"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "chante"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "prend tout son sens"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "a la classe"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73529",
+   "maxChoices": "1",
+   "name": "story-verb-ending",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "meurt"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fait la fête"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gets-something-good>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "vit heureux pour toujours"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-verb-dump-story-end>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<gets-something-bad>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "gagne"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "perd"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "survit"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "73530",
+   "maxChoices": "1",
+   "name": "gets-something-bad",
+   "optional": false,
+   "placeholder": "machine",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "se fâche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se venge"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se fait mal"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se blesse"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "finit le cœur brisé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "se fait tuer"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74032",
+   "maxChoices": "",
+   "name": "general-adjective-dump",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "déroutant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "douloureux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "toc"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "toxique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "poli"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "louche"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "minaudant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sensuel"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "compliqué"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "simple"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "dégueu"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "déprimant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à casquette"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à tendance chevaline"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "coquin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "maudit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "surcoté"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "mécanique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "à froufrous"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "de fortune"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "fortuit"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "parfumé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "hypocrite"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tiré par les cheveux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "non réglementé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vendeur"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "frêle"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "turbulent"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "vaniteux"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "multifonction"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "bénin"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "impuissant"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rétrograde"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "sentimental"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "rentable"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74400",
+   "maxChoices": "1",
+   "name": "person-pronoun-1",
+   "optional": false,
+   "placeholder": "Truc, c'est",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "Eux, c'est"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Lui, c'est"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Elle, c'est"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "Ça, c'est"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74472",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-actor",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Partage l'écran avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Joue dans le même genre de films que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Inspire plus de respect que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "En fait plus des tonnes que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait plus rire que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74473",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-athlete",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Ne fait pas le même sport que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait le même sport que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait de la compétition contre"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A percé avant"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74474",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-fictional",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version imaginaire de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version dessin animé de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Son rôle est joué par quelqu'un comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74475",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-historical",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "N'a pas vécu à la même époque que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A vécu à la même époque que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A plus de puissance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A plus de cervelle que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A connu la gloire bien avant"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74476",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-tv",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Certains épisodes sont un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version télé de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Il y a le même acteur que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74477",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-movie",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est le même genre de film que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça a coûté plus cher que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Il y a le même acteur que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74478",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-animation",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version animée de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version pour enfants de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74479",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-book",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un livre plus ancien que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est le même genre de livre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74480",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-comic",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version illustrée de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Il y a plus d'images que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74481",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-musical",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version musicale de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça chante plus que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74482",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-state",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version américaine de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus conservateur que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est moins peuplé que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74483",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-city",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est sur le même continent que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas dans le même pays que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus urbain que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74484",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-country",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Ça partage une frontière avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est sur le même continent que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74485",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-cultural",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un lieu très précis, comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça compte plus dans la culture que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus vieux que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74486",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-brand",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version de marque de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est pour les gens qui aiment aussi"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus branché que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus cher que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "On s'y perd comme dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74487",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-nature",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est beauuuucoup plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus mouillé que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Il y fait plus froid que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus touristique que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74488",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-fictional",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version imaginaire de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version magique de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74572",
+   "maxChoices": "2",
+   "name": "story-noun-s3",
+   "optional": false,
+   "placeholder": "truc",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "<media-type>"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "<genre>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<media-sensation>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-career-sector>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<person-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<place-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<period-of-time>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<shape-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<abstract-concept>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<event-complex>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<issues>"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "<general-noun-dump>"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74573",
+   "maxChoices": "",
+   "name": "media-sensation",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "bide"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "blockbuster"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "triomphe"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "flop"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "best-seller"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "film primé"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74574",
+   "maxChoices": "",
+   "name": "media-style-adjective",
+   "optional": false,
+   "placeholder": "",
+   "words": [
+    {
+     "alwaysChoose": false,
+     "word": "comique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "tragique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "historique"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "animé"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "illustré"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "en prises de vues réelles"
+    },
+    {
+     "alwaysChoose": false,
+     "word": "musical"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74586",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-celebrity",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74587",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-famous",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand public que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est moins actuel que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A plus de talent que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A plus de cervelle que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74588",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-artist",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "A vu le jour avant"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version créative de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait de l'art sur"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Peint mieux que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74589",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-musician",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version musicale de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Chante mieux que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait de la moins bonne musique que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus old school que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus actuel que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74590",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-play",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est joué plus souvent que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est une histoire plus ancienne que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74591",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-water",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est beauuuucoup plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus mouillé que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Il y fait plus froid que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus touristique que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74592",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-author",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "Ses livres ont plus de succès que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A plus de mystère que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Écrit sur des sujets comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "74607",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-leader",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "A plus de pouvoir que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version politique de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75282",
+   "maxChoices": "1",
+   "name": "response-sentence-personne-mascot",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version animée de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait de la pub pour"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est moins humain que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Fait plus flipper que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "N'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus célèbre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Dégage la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Mesure plus que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "A moins de bougies sur son gâteau que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Pourrait être pote avec"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75306",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-myth",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est une histoire plus ancienne que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus emblématique que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75307",
+   "maxChoices": "1",
+   "name": "response-sentence-lieu-website",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus numérique que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est pour les gens qui aiment aussi"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est tout près de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75513",
+   "maxChoices": "1",
+   "name": "response-sentence-histoire-boovie",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est le même genre de film que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un livre plus ancien que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça a coûté plus cher que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est le même genre de livre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Il y a le même acteur que dans"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même genre que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ce n'est pas le même format que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75514",
+   "maxChoices": "1",
+   "name": "response-sentence-chose-toy",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version pour enfants de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus rétro que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu la version de marque de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Les enfants préfèrent ça à"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75515",
+   "maxChoices": "1",
+   "name": "response-sentence-chose-game",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version jeu vidéo de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version jeu de société de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Les enfants préfèrent ça à"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75516",
+   "maxChoices": "1",
+   "name": "response-sentence-chose-edible",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est meilleur que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus cher que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça se vend au même endroit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la version à boire de"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  },
+  {
+   "amount": "",
+   "id": "75517",
+   "maxChoices": "1",
+   "name": "response-sentence-chose-animal",
+   "optional": false,
+   "placeholder": "bidule",
+   "words": [
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus vivant que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Les humains préfèrent ça à"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça vit au même endroit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est presque comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est un peu comme"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "Ça n'a rien à voir avec"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est la même ambiance que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus grand que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus petit que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus général que"
+    },
+    {
+     "alwaysChoose": true,
+     "word": "C'est plus précis que"
+    }
+   ]
+  }
+ ]
+}

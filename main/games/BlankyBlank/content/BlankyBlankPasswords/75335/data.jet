@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "L'Étrange Histoire de Benjamin Button",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "movie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "benjamin button|Étrange Histoire de Benjamin Button|L'Etrange Histoire de Benjamin Button|Etrange Histoire de Benjamin Button",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

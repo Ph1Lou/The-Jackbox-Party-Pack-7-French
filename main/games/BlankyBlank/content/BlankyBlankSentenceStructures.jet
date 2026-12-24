@@ -1,0 +1,57 @@
+{
+ "content": [
+  {
+   "category": "chose",
+   "id": "70571",
+   "structures": [
+    "C'est <article-1> <thing-noun-simple> plutôt <thing-adjective-simple>.",
+    "Ce truc <thing-verb-simple> <article-2> <thing-noun-simple>.",
+    "C'est vraiment <thing-adjective-complex> !",
+    "Ce truc <thing-verb-simple> <article-2> <thing-noun-complex>.",
+    "Oh, <thing-noun-complex> !",
+    "En gros, c'est <article-1> <thing-noun-complex> plutôt <thing-adjective-complex>."
+   ]
+  },
+  {
+   "category": "lieu",
+   "id": "70714",
+   "structures": [
+    "C'est <article-1> <place-noun-simple-s1> plutôt <place-adjective-simple>.",
+    "C'est là qu'on <place-verb-simple> <article-2> <place-noun-simple-s2>.",
+    "Ici, c'est <place-noun-complex> à gogo !",
+    "Il y a <article-1> <place-noun-complex> plutôt <place-adjective-complex>.",
+    "C'est là qu'on <place-verb-simple> <article-2> <place-noun-complex>."
+   ]
+  },
+  {
+   "category": "personne",
+   "id": "70743",
+   "structures": [
+    "C'est <article-1> <person-noun-simple> plutôt <person-adjective-simple>.",
+    "C'est quelqu'un qui <person-verb-simple> <article-2> <person-noun-simple-s2>.",
+    "<person-pronoun-1> vraiment <person-adjective-complex> !",
+    "Célèbre pour son côté <person-noun-complex> plutôt <person-adjective-complex>.",
+    "Et c'est quelqu'un qui <person-verb-simple> <article-2> <person-noun-complex>."
+   ]
+  },
+  {
+   "category": "histoire",
+   "id": "70758",
+   "structures": [
+    "C'est l'histoire avec <article-1> <story-noun-simple> plutôt <story-adjective-simple>.",
+    "Et aussi avec <story-noun-simple-s2> plutôt <story-adjective-simple>.",
+    "Ouah ! <story-noun-complex> vraiment <story-adjective-complex>.",
+    "Le héros <story-verb-simple> <article-2> <story-noun-complex>.",
+    "Plus tard, il y a <story-noun-complex> plutôt <story-adjective-complex>.",
+    "À la fin, <article-2> <story-noun-complex> <story-verb-ending>."
+   ]
+  },
+  {
+   "category": "response",
+   "id": "71167",
+   "structures": [
+    "<response-sentence> <PLAYERGUESS>"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "L'Étrange Cas du docteur Jekyll et de M. Hyde",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "medium",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "jekyll et hyde|dr jekyll et mr hyde|docteur jekyll et mister hyde|Étrange Cas du docteur Jekyll et de M. Hyde|L'Etrange Cas du docteur Jekyll et de M. Hyde|Etrange Cas du docteur Jekyll et de M. Hyde",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

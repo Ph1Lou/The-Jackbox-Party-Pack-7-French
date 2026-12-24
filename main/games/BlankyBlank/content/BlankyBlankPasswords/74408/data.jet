@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Le Tour du monde en quatre-vingts jours",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "book",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "le tour du monde en 80 jours|tour du monde en 80 jours|Tour du monde en quatre-vingts jours|Le Tour du monde en quatre vingts jours|Tour du monde en quatre vingts jours",
+   "n": "AlternateSpellings"
+  }
+ ]
+}

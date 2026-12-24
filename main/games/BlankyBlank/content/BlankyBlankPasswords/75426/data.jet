@@ -1,0 +1,34 @@
+{
+ "fields": [
+  {
+   "t": "S",
+   "v": "Les Désastreuses Aventures des orphelins Baudelaire",
+   "n": "Password"
+  },
+  {
+   "t": "S",
+   "v": "histoire",
+   "n": "Category"
+  },
+  {
+   "t": "S",
+   "v": "boovie",
+   "n": "Subcategory"
+  },
+  {
+   "t": "S",
+   "v": "hard",
+   "n": "Difficulty"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "ForbiddenWords"
+  },
+  {
+   "t": "S",
+   "v": "orphelins baudelaire|désastreuses aventures des orphelins baudelaire|Les Desastreuses Aventures des orphelins Baudelaire|desastreuses aventures des orphelins baudelaire",
+   "n": "AlternateSpellings"
+  }
+ ]
+}
